@@ -1,0 +1,2207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sharper Standard — Own the staging kit. Use it on every listing.</title>
+<meta name="description" content="Listing agents: buy the staging kit once and own it. Coordinated room collections with a placement card — used on listing after listing, no $1,500 staging bill each time and no rentals to return. Renters welcome too.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>">
+<meta property="og:title" content="Sharper Standard — Own the staging kit.">
+<meta property="og:description" content="Pick the rooms, pick the style. Coordinated collections with a placement card — decor, soft goods and essentials, everything but furniture — bought once, owned outright, and used on listing after listing.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.sglifeinsurance.com/sharperstandard/">
+<meta property="og:image" content="https://www.sglifeinsurance.com/sharperstandard/images/hero-flatlay.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --cream:#faf6ee;
+    --cream-2:#f3ecdd;
+    --ink:#22271f;
+    --ink-soft:#4c554b;
+    --teal:#0e5a50;
+    --teal-dark:#093f38;
+    --teal-tint:#dcebe4;
+    --line:#e3dcc9;
+    --card:#fffdf8;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(34,39,31,.10);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Nunito","Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{line-height:1.2;font-weight:800;letter-spacing:-.01em}
+  h2{font-size:1.9rem;margin-bottom:.5rem}
+  .kicker{text-transform:uppercase;letter-spacing:.16em;font-size:.75rem;font-weight:800;color:var(--teal);margin-bottom:.6rem}
+  .sub{color:var(--ink-soft);font-size:1.08rem;max-width:640px}
+  section{padding:64px 0}
+  .btn{
+    display:inline-block;background:var(--teal);color:#fff;text-decoration:none;
+    font-weight:800;font-size:1.05rem;padding:15px 32px;border-radius:999px;
+    box-shadow:0 8px 20px rgba(14,90,80,.30);transition:background .2s,transform .2s;
+  }
+  .btn:hover{background:var(--teal-dark);transform:translateY(-2px)}
+  .btn.ghost{background:transparent;color:var(--teal);border:2px solid var(--teal);box-shadow:none}
+  .btn.ghost:hover{background:var(--teal-tint)}
+
+  /* header */
+  header{position:sticky;top:0;z-index:10;background:rgba(250,246,238,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:8px 0}
+  .wordmark{font-weight:900;letter-spacing:.06em;font-size:.95rem;text-transform:uppercase;color:var(--ink);text-decoration:none}
+  .wordmark span{color:var(--teal)}
+  .nav .btn{padding:8px 18px;font-size:.9rem}
+
+  /* hero */
+  .hero{padding:56px 0 72px}
+  .hero-grid{display:grid;gap:36px;align-items:center}
+  .hero h1{font-size:2.7rem;margin-bottom:1rem}
+  .hero h1 em{font-style:normal;color:var(--teal)}
+  .hero .sub{margin-bottom:1.6rem}
+  .hero-note{margin-top:1rem;font-size:.92rem;color:var(--ink-soft);font-weight:600}
+  .hero img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;height:100%;object-fit:cover}
+  .hero-badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:1.4rem}
+  .badge{background:var(--teal-tint);color:var(--teal-dark);font-weight:700;font-size:.85rem;padding:6px 14px;border-radius:999px}
+
+  /* steps */
+  .steps{display:grid;gap:18px;margin-top:36px}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+  .step .num{display:flex;align-items:center;gap:12px;margin-bottom:.6rem}
+  .step .icon{width:46px;height:46px;border-radius:14px;background:var(--teal-tint);color:var(--teal);display:flex;align-items:center;justify-content:center;flex:none}
+  .step .icon svg{width:26px;height:26px}
+  .step h3{font-size:1.15rem}
+  .step p{color:var(--ink-soft)}
+
+  /* room menu */
+  .menu-grid{display:grid;gap:16px;margin-top:34px}
+  .room{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.3rem}
+  .room h3{font-size:1.15rem}
+  .room .price{font-size:1.7rem;font-weight:900;color:var(--teal)}
+  .room p{color:var(--ink-soft);font-size:.95rem}
+  .room .kit{font-weight:700;color:var(--teal-dark);font-size:.9rem}
+  .room .tag{align-self:flex-start;background:var(--cream-2);border:1px solid var(--line);color:var(--ink-soft);font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+  .menu-note{margin-top:18px;color:var(--ink-soft);font-size:.92rem}
+  .feel-filter{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:26px}
+  .feel-filter-label{font-weight:800;color:var(--teal-dark);font-size:.95rem}
+  .feel-chip{background:var(--card);color:var(--teal-dark);border:1.5px solid var(--teal);font:inherit;font-weight:700;font-size:.9rem;padding:8px 16px;border-radius:999px;cursor:pointer;min-height:44px}
+  .feel-chip.is-active{background:var(--teal);color:#fff}
+  .feel-status{margin-top:10px;color:var(--ink-soft);font-size:.92rem}
+  .room .feel-tags{font-size:.85rem;font-weight:700;color:var(--teal)}
+
+  /* in the box */
+  .box-grid{display:grid;gap:36px;align-items:center}
+  .box-grid img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;object-fit:cover}
+  .menu-grid .room img{border-radius:12px;width:100%;height:180px;object-fit:cover;margin-bottom:12px}
+  .box-list{list-style:none;margin-top:20px;display:grid;gap:10px}
+  .box-list li{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-weight:600}
+  .box-list .check{color:var(--teal);flex:none;margin-top:2px}
+  .box-list .check svg{width:20px;height:20px;display:block}
+
+  /* styles */
+  .styles{display:grid;gap:14px;margin-top:32px}
+  .style{border-radius:var(--radius);padding:22px;color:#fff;min-height:120px;display:flex;flex-direction:column;justify-content:flex-end}
+  .style h3{font-size:1.1rem;margin-bottom:.15rem}
+  .style p{font-size:.92rem;opacity:.92}
+  .style.spa{background:linear-gradient(135deg,#3d7a6e,#0e5a50)}
+  .style.farm{background:linear-gradient(135deg,#a98a5f,#7d5f3a)}
+  .style.coast{background:linear-gradient(135deg,#5b93a8,#33697e)}
+  .style.modern{background:linear-gradient(135deg,#5a6068,#2f3338)}
+  .style.cozy{background:linear-gradient(135deg,#b0704f,#8a4f30)}
+
+  /* rotation */
+  .rotation{background:var(--teal-dark);color:#f2efe6;border-radius:26px;padding:44px 30px;display:grid;gap:30px;align-items:center}
+  .rotation h2{color:#fff}
+  .rotation p{color:#d8e4dc}
+  .rotation img{border-radius:var(--radius);width:100%;object-fit:cover}
+  .seasons{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .seasons span{border:1px solid rgba(255,255,255,.35);color:#fff;font-weight:700;font-size:.85rem;padding:6px 14px;border-radius:999px}
+
+  /* pricing */
+  .plan{background:var(--card);border:2px solid var(--teal);border-radius:var(--radius);padding:32px;box-shadow:var(--shadow);margin-top:32px}
+  .plan .price{font-size:2.4rem;font-weight:900;color:var(--teal)}
+  .plan .price small{font-size:1rem;color:var(--ink-soft);font-weight:700}
+  .plan ul{list-style:none;margin:18px 0 24px;display:grid;gap:8px}
+  .plan li{display:flex;gap:10px;font-weight:600}
+  .plan li svg{width:20px;height:20px;color:var(--teal);flex:none;margin-top:3px}
+  .free-door{margin-top:20px;background:var(--cream-2);border:1px dashed var(--teal);border-radius:var(--radius);padding:24px;display:grid;gap:6px}
+  .free-door h3{font-size:1.1rem}
+
+  /* before/after reveal card */
+  .reveal-card{background:var(--card);border:2px solid var(--teal);border-radius:26px;box-shadow:var(--shadow);padding:26px;margin-top:32px}
+  .reveal-head{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:16px}
+  .reveal-head .r-title{font-weight:900;font-size:1.15rem}
+  .reveal-head .r-meta{color:var(--ink-soft);font-weight:700;font-size:.92rem}
+  .reveal-stage{position:relative;border-radius:var(--radius);overflow:hidden;line-height:0;background:var(--cream-2)}
+  .reveal-stage img{width:100%;height:340px;object-fit:cover}
+  .reveal-before{position:absolute;inset:0;overflow:hidden}
+  .reveal-before img{height:340px}
+  .reveal-tag{position:absolute;top:12px;z-index:3;background:rgba(34,39,31,.82);color:#fff;font-weight:900;font-size:.75rem;letter-spacing:.1em;padding:5px 12px;border-radius:999px;line-height:1.4}
+  .reveal-tag.before{left:12px}
+  .reveal-tag.after{right:12px;background:var(--teal)}
+  .reveal-slider{width:100%;margin:16px 0 4px;accent-color:var(--teal);height:32px;cursor:pointer}
+  .reveal-foot{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-top:10px;color:var(--ink-soft);font-size:.92rem;font-weight:600}
+  .reveal-foot .wordmark{font-size:.85rem}
+  .privacy-note{margin-top:18px;background:var(--teal-tint);border:1px solid var(--teal);border-radius:var(--radius);padding:18px 20px;font-weight:600;color:var(--teal-dark)}
+  @media (max-width:560px){.reveal-stage img,.reveal-before img{height:230px}}
+
+  /* faq */
+  .faq{margin-top:30px;display:grid;gap:12px}
+  details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  summary{font-weight:800;cursor:pointer;font-size:1.02rem}
+  details p{margin-top:.5rem;color:var(--ink-soft)}
+
+  /* final cta + footer */
+  .final{text-align:center}
+  .final .sub{margin:0 auto 1.6rem}
+  footer{border-top:1px solid var(--line);padding:16px 0 22px;text-align:center;color:var(--ink-soft);font-size:.85rem}
+  footer .wordmark{font-size:.88rem}
+  .workshop-grid{display:grid;gap:14px;margin-top:28px}
+  @media (min-width:760px){.workshop-grid{grid-template-columns:repeat(2,1fr)}}
+  .workshop-card{display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;text-decoration:none;box-shadow:var(--shadow)}
+  .workshop-card .w-name{display:block;font-size:1.08rem;font-weight:800;color:var(--ink);margin-bottom:2px}
+  .workshop-card .w-desc{display:block;color:var(--ink-soft);font-size:.95rem}
+  .workshop-sub{color:var(--ink-soft);font-size:1.05rem;max-width:640px;margin-top:.4rem}
+  .workshop-main{margin-top:20px;color:var(--ink-soft);font-size:.95rem}
+  .workshop-main a{color:var(--teal);font-weight:800}
+
+
+  @media (min-width:760px){
+    .hero-grid{grid-template-columns:1.05fr 1fr}
+    .hero h1{font-size:3.4rem}
+    .steps{grid-template-columns:repeat(3,1fr)}
+    .menu-grid{grid-template-columns:repeat(3,1fr)}
+    .menu-grid .room:first-child{grid-column:span 1}
+    .box-grid{grid-template-columns:1fr 1fr}
+    .styles{grid-template-columns:repeat(3,1fr)}
+    .rotation{grid-template-columns:1.1fr 1fr;padding:52px 44px}
+    h2{font-size:2.2rem}
+  }
+</style>
+
+<style id="ux-usability">
+body{font-size:17px;line-height:1.6}
+.ux-nav{position:sticky;top:0;z-index:1000;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 14px;background:rgba(255,255,255,.97);color:#16161f;border-bottom:1px solid rgba(0,0,0,.14);font-family:inherit}
+.ux-nav .ux-brand{font-weight:800;font-size:1rem;white-space:nowrap}
+.ux-nav .ux-links{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:flex-end}
+.ux-nav .ux-links a{color:#16161f;text-decoration:none;font-weight:600;font-size:.95rem}
+.ux-nav .ux-links a:hover{text-decoration:underline}
+.ux-nav a.ux-join{background:#16161f;color:#fff!important;padding:10px 16px;border-radius:999px;font-weight:800;min-height:44px;display:inline-flex;align-items:center}
+.ux-steps{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:18px auto 6px;max-width:880px;padding:10px 14px;background:rgba(255,255,255,.85);border:1px solid rgba(0,0,0,.16);border-radius:12px;font-size:.98rem;color:#16161f}
+.ux-steps a{color:#16161f;font-weight:600;text-decoration:none}
+.ux-steps a b{display:block;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;opacity:.75}
+.ux-steps span{opacity:.6;font-weight:700}
+.ux-demote{background:transparent!important;box-shadow:none!important;border:1.5px solid currentColor!important}
+@media (max-width:560px){.ux-nav .ux-links{gap:9px}.ux-nav .ux-links a{font-size:.88rem}}
+</style>
+<style data-polish="2026">
+/* ==== polish-2026: visual depth layer (accent #0E5A50) ==== */
+::selection{background:#0E5A50;color:#fff}
+.hero{position:relative;isolation:isolate;box-shadow:inset 0 -1px 0 rgba(30,25,20,.05),inset 0 30px 60px -30px #0E5A5040}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(560px 300px at 88% -6%,#0E5A5030,transparent 62%),radial-gradient(520px 320px at -8% 108%,#C8A24B26,transparent 60%)}
+.hero img{filter:drop-shadow(0 14px 22px rgba(31,27,20,.18))}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:repeating-linear-gradient(90deg,transparent 0 46px,#0E5A5009 46px 47px);background-size:auto;}
+h1,h2{text-wrap:balance}
+button,a[class*="btn"],[class*="card"],[class*="tile"],input,select,textarea{transition:transform .18s ease,box-shadow .25s ease,filter .18s ease}
+@media (hover:hover){
+  button:hover,a[class*="btn"]:hover{transform:translateY(-1px);filter:brightness(1.045)}
+}
+button:active,a[class*="btn"]:active{transform:scale(.97)}
+:focus-visible{outline:3px solid #0E5A50;outline-offset:2px;border-radius:6px}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:3px;z-index:9990;pointer-events:none;background:linear-gradient(90deg,#0E5A50,#C8A24B)}
+@media (prefers-reduced-motion: no-preference){
+  html{scroll-behavior:smooth}
+  .hero::before{animation:polishGlow 9s ease-in-out infinite alternate}
+  @keyframes polishGlow{from{opacity:.75}to{opacity:1}}
+}
+#appsfx-toggle{position:fixed;right:14px;bottom:14px;z-index:9999;width:44px;height:44px;border-radius:50%;border:1px solid rgba(30,25,20,.14);background:var(--card,#fff);color:inherit;box-shadow:0 8px 22px rgba(31,27,20,.22);font-size:19px;line-height:1;display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:.92}
+#appsfx-toggle:hover{opacity:1}
+</style>
+<style data-consistency="2026">
+/* ==== consistency-2026: looks/ease layer (CSS only) — one job, one primary action.
+   Accent: teal var(--teal). Ghost buttons stay outline in the same pill shape. ==== */
+body{font-size:17px;line-height:1.6}
+section{padding:56px 0}
+@media(max-width:640px){section{padding:40px 0}}
+.btn{border-radius:999px;padding:16px 28px;font-weight:700;min-height:56px}
+.btn.ghost{background:transparent;color:var(--teal);border:2px solid var(--teal);box-shadow:none;min-height:56px}
+.nav .btn,header .btn{min-height:48px;padding:10px 20px}
+.hero .btn{padding:16px 32px}
+</style>
+<style id="artpass-2026">
+/* ==== artpass-2026: colour depth, illustrated scenes, paid-app finish (accent #0E5A50) ==== */
+body{background-image:radial-gradient(880px 460px at 108% -60px,#0E5A502E,transparent 60%),radial-gradient(760px 520px at -12% 34%,#E9A13B24,transparent 55%),linear-gradient(180deg,#0E5A5012 0,transparent 360px)}
+.art-scene{display:block;width:100%;margin:20px auto 6px;border-radius:26px;overflow:hidden;line-height:0;
+ box-shadow:0 24px 48px -18px rgba(35,25,18,.28),0 4px 14px rgba(35,25,18,.12),inset 0 0 0 1px rgba(255,255,255,.35)}
+.art-scene svg{display:block;width:100%;height:auto}
+.art-strip{display:flex;justify-content:center;align-items:center;gap:22px;padding:30px 0 2px;color:#0E5A50}
+.art-strip .ai{width:25px;height:25px;opacity:.8}
+.ai{display:inline-flex;align-items:center;justify-content:center;width:1.3em;height:1.3em;vertical-align:-.28em;color:#0E5A50;flex:0 0 auto}
+.ai svg{width:100%;height:100%}
+.step .num .ai,.step-no .ai{width:27px;height:27px;color:#093F38}
+.card,.step,.tier,.how-card,.pcard,.fcard,.prob-card,.problem-card,.circlecard,.railcard,.sigcard,.monthbox,.drop-card,.mini-card,.rule-card,.secret-card,.dream-card,.year-card,.gotcha-card,.ap-card,.nm-card,.reveal-card,.startcard,.ghostcard,.result-box,.statusbox,.mapbox,.passport-box,.voicebox,.searchbox,.paste-box,.cbox{
+ box-shadow:0 1px 2px rgba(35,25,18,.12),0 12px 26px -12px rgba(35,25,18,.28),inset 0 1px 0 rgba(255,255,255,.65);border:1px solid rgba(35,25,18,.07)}
+details{border:1px solid rgba(35,25,18,.07);box-shadow:0 1px 2px rgba(35,25,18,.12),0 10px 22px -12px rgba(35,25,18,.28),inset 0 1px 0 rgba(255,255,255,.65)}
+.cta,a.btn,button.btn,.btn-primary{background-image:linear-gradient(180deg,rgba(255,255,255,.24),rgba(255,255,255,0) 55%);box-shadow:0 12px 26px -10px #0E5A5059,0 2px 6px rgba(35,25,18,.12),inset 0 1px 0 rgba(255,255,255,.5)}
+section h2::after{content:"";display:block;width:64px;height:5px;border-radius:99px;margin:13px auto 0;background:linear-gradient(90deg,#0E5A50,#E9A13B)}
+section:nth-of-type(even){background-image:radial-gradient(640px 220px at 50% -30px,#0E5A500D,transparent 70%)}
+summary{list-style:none}
+summary::-webkit-details-marker{display:none}
+
+</style>
+
+<style id="csSignupStyle">
+.cs-panel{max-width:560px;margin:18px auto 4px;text-align:left;background:var(--card,var(--paper,#fff));color:var(--ink,inherit);border:1.5px solid var(--line,rgba(127,127,127,.3));border-radius:var(--r,20px);padding:20px;box-shadow:var(--shadow,0 10px 30px rgba(0,0,0,.10))}
+.cs-head{display:flex;gap:12px;align-items:center;margin-bottom:6px}
+.cs-emoji{font-size:2rem;line-height:1}
+.cs-title{font-weight:800;font-size:1.25rem;line-height:1.2}
+.cs-welcome{opacity:.8;font-size:.98rem;margin-top:2px}
+.cs-form{display:grid;gap:12px;margin-top:12px}
+.cs-field{display:grid;gap:5px;font-size:.95rem;font-weight:600}
+.cs-field input,.cs-field select,.cs-field textarea{font:inherit;font-weight:400;width:100%;box-sizing:border-box;padding:13px 14px;min-height:52px;border-radius:14px;border:1.5px solid var(--line,rgba(127,127,127,.4));background:var(--paper,#fff);color:var(--ink,#222)}
+.cs-field textarea{min-height:84px;resize:vertical}
+.cs-go{width:100%;min-height:58px;font-size:1.1rem;cursor:pointer}
+.cs-fine{font-size:.85rem;opacity:.75;text-align:center}
+.cs-done{text-align:center;padding:18px 6px;font-size:1.05rem}
+.cs-done b{display:block;font-size:1.3rem;margin-bottom:6px}
+.cs-mic{justify-self:end;font-size:.85rem;padding:6px 12px;border-radius:999px;border:1.5px solid var(--line,rgba(127,127,127,.4));background:transparent;color:inherit;cursor:pointer}
+</style>
+<style id="c7-fix-2026-12-08">
+.ux-nav a{display:inline-flex;align-items:center;min-height:44px;padding:6px 4px}
+details summary{min-height:44px;display:flex;align-items:center;cursor:pointer}
+.cs-mic{min-height:44px;padding:10px 14px}
+</style></head>
+<body>
+<nav class="ux-nav" aria-label="Page navigation"><span class="ux-brand">Sharper Standard</span><span class="ux-links"><a href="#ux-how">How it works</a><a href="#ux-price">Pricing</a><a href="#ux-faq">FAQ</a><a class="ux-join" href="#csSignup">Start my room</a></span></nav>
+
+
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker">Sharper Standard — the staging kit listing agents own</p>
+      <h1>Own the staging kit. <em>Use it on every listing.</em></h1>
+      <p class="sub">Buyers decide from the photos — so the rooms have to be ready before the camera is. Professional staging makes them ready for about $1,500, charged on every listing, and the pieces leave when the home sells. A Sharper Standard kit works differently: one coordinated collection per room — bedding, towels, styling pieces, the small things that make a room look loved instead of empty — matched to a single style plan, bought once at one flat price, and owned by you. It comes out again at the next listing, and the next.</p>
+      <p class="sub" style="margin-top:10px">In the National Association of Realtors' 2025 staging survey, 83% of buyers' agents said staging helps buyers picture the home as their own — and about half of sellers' agents said staged homes spent less time on the market.</p>
+      <a class="btn" href="#csSignup">Build my kit</a>
+      <p class="hero-note">Free to join — start with the free Room-Refresh Checklist. Kits are built to order, so order about two weeks before the first listing you want yours on: most collections are fully in hand within 5–10 business days. No designer fees, no rental contracts, nothing to return — ever.</p>
+      <div class="hero-badges">
+        <span class="badge">Yours to own — nothing rented, nothing returned</span>
+        <span class="badge">Flat $179–$279 per room — priced by size</span>
+        <span class="badge">Renter-friendly too</span>
+      </div>
+    </div>
+    <div>
+      <img src="images/hero-flatlay.jpg" alt="A Sharper Standard collection laid out: folded linens, stacked stoneware, a woven basket, a lit candle, a vase with pampas grass and framed art">
+    </div>
+  </div>
+</div>
+<figure class="art-scene" aria-hidden="true"><svg viewBox="0 0 680 300" xmlns="http://www.w3.org/2000/svg" role="img"><defs><linearGradient id="sssky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3ECDD"/><stop offset="1" stop-color="#FAF6EE"/></linearGradient><radialGradient id="ssglow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><rect width="680" height="300" fill="url(#sssky)"/><rect x="0" y="196" width="680" height="104" fill="#E4D3AC"/><rect x="0" y="196" width="680" height="6" fill="#D5BE8E"/><rect x="70" y="36" width="540" height="164" rx="10" fill="#FFFDF8" opacity=".55"/><g transform="translate(120,64)"><rect x="0" y="0" width="86" height="64" rx="4" fill="#fff" stroke="#0E5A50" stroke-width="5"/><path d="M8 50 L32 24 L48 38 L60 28 L78 50z" fill="#7FB3A8"/><circle cx="64" cy="16" r="6" fill="#E9A13B"/></g><g transform="translate(540,120)"><path d="M14 84 h36 l-5 34 H19z" fill="#B4552D"/><path d="M32 84 C30 60 20 48 6 42 M32 84 C32 56 42 42 58 36 M32 84 C26 64 30 46 32 32" stroke="#2E7D5B" stroke-width="4.6" fill="none" stroke-linecap="round"/><ellipse cx="4" cy="40" rx="9" ry="5" fill="#2E7D5B" transform="rotate(-28 4 40)"/><ellipse cx="60" cy="34" rx="9" ry="5" fill="#3E9268" transform="rotate(24 60 34)"/></g><ellipse cx="330" cy="252" rx="150" ry="8" fill="#2b1c10" opacity="0.14"/><g transform="translate(196,138)"><rect x="0" y="34" width="268" height="58" rx="16" fill="#0E5A50"/><rect x="-14" y="48" width="30" height="52" rx="13" fill="#0B4A42"/><rect x="252" y="48" width="30" height="52" rx="13" fill="#0B4A42"/><rect x="14" y="8" width="118" height="48" rx="14" fill="#14665B"/><rect x="136" y="8" width="118" height="48" rx="14" fill="#14665B"/><rect x="16" y="58" width="112" height="30" rx="10" fill="#14665B"/><rect x="140" y="58" width="112" height="30" rx="10" fill="#14665B"/><rect x="30" y="20" width="34" height="34" rx="8" fill="#E9A13B"/><rect x="196" y="20" width="34" height="34" rx="8" fill="#F3ECDD"/><rect x="10" y="100" width="12" height="12" fill="#6B4A2A"/><rect x="246" y="100" width="12" height="12" fill="#6B4A2A"/></g><g transform="translate(452,96)"><path d="M14 0 L30 34 H-2z" fill="#E9A13B"/><rect x="12" y="34" width="4" height="66" fill="#4C554B"/><path d="M2 100 h24" stroke="#4C554B" stroke-width="5" stroke-linecap="round"/><circle cx="14" cy="20" r="16" fill="url(#ssglow)" opacity=".8"/></g><ellipse cx="330" cy="262" rx="180" ry="14" fill="#0E5A50" opacity=".14"/><ellipse cx="330" cy="262" rx="130" ry="9" fill="#E9A13B" opacity=".25"/></svg></figure>
+
+<!-- BEFORE / AFTER REVEAL -->
+<section style="padding-top:8px">
+  <div class="wrap">
+    <p class="kicker">The proof</p>
+    <h2>This is what the camera sees</h2>
+    <p class="sub">Start with the free checklist and send us a photo of a room as it stands. Once the kit is in place, send one photo of the finished room — the same shot the listing needs anyway — and we send back a designed before/after reveal card, built from your own two photos, to keep or share. Drag the slider on this sample to see how it works:</p>
+
+    <div class="reveal-card">
+      <div class="reveal-head">
+        <span class="r-title">✨ My Sharper Standard Reveal</span>
+        <span class="r-meta">Sample card · Bathroom · Spa style</span>
+      </div>
+      <div class="reveal-stage">
+        <img src="images/after-bathroom.svg" alt="Illustrated sample, after: the same bathroom styled with a spa collection — folded cream towels, amber bottles, a lit candle, a woven basket of rolled towels and a plush bath mat">
+        <div class="reveal-before" id="reveal-before" style="width:50%">
+          <img src="images/before-bathroom.svg" alt="Illustrated sample, before: the same bathroom before styling — bare counter, a streaked mirror, a yellowed plastic shower curtain and a worn mat on the floor">
+        </div>
+        <span class="reveal-tag before">Before</span>
+        <span class="reveal-tag after">After</span>
+      </div>
+      <input class="reveal-slider" id="reveal-slider" type="range" min="0" max="100" value="50" aria-label="Slide to compare the before and after photos">
+      <div class="reveal-foot">
+        <span>Illustrated sample: one room before and after a collection, drawn to show the transformation honestly — not a customer's home. Your real card is made from your own two photos: the checklist photo and the finished-room photo.</span>
+        <span class="wordmark">Sharper <span>Standard</span></span>
+      </div>
+    </div>
+
+    <div class="steps" style="margin-top:24px">
+      <div class="step">
+        <div class="num"><h3>1. Your before</h3></div>
+        <p>The photo you send at the Room-Refresh Checklist step — the room exactly as it stands today.</p>
+      </div>
+      <div class="step">
+        <div class="num"><h3>2. Your after</h3></div>
+        <p>When the room is done, our follow-up email invites one finished-room photo — the same shot your listing needs anyway. One photo is all it takes.</p>
+      </div>
+      <div class="step">
+        <div class="num"><h3>3. Your card</h3></div>
+        <p>We build the reveal card from your two photos and email it back to you — yours to keep, and to share if you'd like.</p>
+      </div>
+    </div>
+
+    <p class="privacy-note"><strong>Your photos, plainly:</strong> your photos are only ever sent back to you. We never post them, share them, or use them anywhere else — any other use needs your explicit OK, every time, for that specific use. No OK, no use. Ever.</p>
+    <p style="margin-top:18px"><a class="btn ghost" href="#start">Start free — get the checklist</a></p>
+  </div>
+  <script>
+  (function(){
+    var slider=document.getElementById('reveal-slider'),before=document.getElementById('reveal-before');
+    if(!slider||!before) return;
+    slider.addEventListener('input',function(){ before.style.width=slider.value+'%'; });
+  })();
+  </script>
+</section>
+
+<!-- HOW IT WORKS -->
+
+<section style="padding-top:8px">
+  <div class="wrap">
+    <p class="kicker">How it works</p>
+    <h2 id="ux-how">Three steps to a kit of your own</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="num">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 12h18"/><path d="M12 3v18"/></svg></div>
+          <h3>1. Pick your room</h3>
+        </div>
+        <p>Master bedroom, bedroom, bathroom, entryway, kitchen, home office — start with the room that looks emptiest in photos. That's the one buyers notice.</p>
+      </div>
+      <div class="step">
+        <div class="num">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="8.5" cy="10" r="1.3" fill="currentColor" stroke="none"/><circle cx="12" cy="7.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.5" cy="10" r="1.3" fill="currentColor" stroke="none"/><path d="M12 21a2.5 2.5 0 0 0 2.5-2.5c0-1.5 1-2 2.3-2H18a3 3 0 0 0 3-3"/></svg></div>
+          <h3>2. Pick your style</h3>
+        </div>
+        <p>Choose a style and tell us the colors already in the room, so the collection lands right the first time — no clashing, no returns roulette.</p>
+      </div>
+      <div class="step">
+        <div class="num">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg></div>
+          <h3>3. Watch it come together</h3>
+        </div>
+        <p>Pieces land within about 5–10 business days, in two or three parcels — order about two weeks before the first listing you want the kit on. The placement card arrives with your first parcel and shows where it all goes; most rooms are photo-ready in under an hour. Then the kit packs away, ready for the next listing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ROOM MENU -->
+<section id="rooms" style="background:var(--cream-2)">
+  <div class="wrap">
+    <p class="kicker">The Room Menu</p>
+    <h2 id="ux-price">One flat price per room</h2>
+    <p class="sub">Professional staging charges its $1,500 median (NAR, 2025) on every listing — and the pieces are gone when the home sells. A kit room is bought once: the $249 Bedroom kit, used on ten listings, works out to about $25 a listing — that is the kit price divided by ten listings, before any refresh pieces. Agents stage the master bedroom first (NAR); our menu covers the master bedroom, bedroom, bathroom, entryway, kitchen and home office today — priced by room size, smallest first. Every collection is built for the room and the style you picked — the price never changes with your answers.</p>
+    <div class="feel-filter" role="group" aria-label="Shop by feel">
+      <span class="feel-filter-label">Shop by feel:</span>
+      <button type="button" class="feel-chip is-active" data-feel-filter="" aria-pressed="true" onclick="var f='';document.querySelectorAll('.menu-grid .room').forEach(function(r){r.style.display=!f||r.getAttribute('data-feel').split(' ').indexOf(f)>-1?'':'none'});document.querySelectorAll('.feel-chip').forEach(function(c){var a=c.getAttribute('data-feel-filter')===f;c.classList.toggle('is-active',a);c.setAttribute('aria-pressed',a?'true':'false')});document.getElementById('feelStatus').textContent=f?'Showing the rooms tagged '+this.textContent.trim()+' \u2014 tap All rooms to see the full menu again.':'Showing all six rooms \u2014 pick a feel to narrow the menu.'">All rooms</button>
+      <button type="button" class="feel-chip" data-feel-filter="calm-uncluttered" aria-pressed="false" onclick="var f='calm-uncluttered';document.querySelectorAll('.menu-grid .room').forEach(function(r){r.style.display=!f||r.getAttribute('data-feel').split(' ').indexOf(f)>-1?'':'none'});document.querySelectorAll('.feel-chip').forEach(function(c){var a=c.getAttribute('data-feel-filter')===f;c.classList.toggle('is-active',a);c.setAttribute('aria-pressed',a?'true':'false')});document.getElementById('feelStatus').textContent=f?'Showing the rooms tagged '+this.textContent.trim()+' \u2014 tap All rooms to see the full menu again.':'Showing all six rooms \u2014 pick a feel to narrow the menu.'">Calm &amp; uncluttered</button>
+      <button type="button" class="feel-chip" data-feel-filter="warm-gathered" aria-pressed="false" onclick="var f='warm-gathered';document.querySelectorAll('.menu-grid .room').forEach(function(r){r.style.display=!f||r.getAttribute('data-feel').split(' ').indexOf(f)>-1?'':'none'});document.querySelectorAll('.feel-chip').forEach(function(c){var a=c.getAttribute('data-feel-filter')===f;c.classList.toggle('is-active',a);c.setAttribute('aria-pressed',a?'true':'false')});document.getElementById('feelStatus').textContent=f?'Showing the rooms tagged '+this.textContent.trim()+' \u2014 tap All rooms to see the full menu again.':'Showing all six rooms \u2014 pick a feel to narrow the menu.'">Warm &amp; gathered</button>
+      <button type="button" class="feel-chip" data-feel-filter="bold-quick-refresh" aria-pressed="false" onclick="var f='bold-quick-refresh';document.querySelectorAll('.menu-grid .room').forEach(function(r){r.style.display=!f||r.getAttribute('data-feel').split(' ').indexOf(f)>-1?'':'none'});document.querySelectorAll('.feel-chip').forEach(function(c){var a=c.getAttribute('data-feel-filter')===f;c.classList.toggle('is-active',a);c.setAttribute('aria-pressed',a?'true':'false')});document.getElementById('feelStatus').textContent=f?'Showing the rooms tagged '+this.textContent.trim()+' \u2014 tap All rooms to see the full menu again.':'Showing all six rooms \u2014 pick a feel to narrow the menu.'">Bold &amp; quick refresh</button>
+    </div>
+    <p class="feel-status" id="feelStatus" aria-live="polite">Showing all six rooms \u2014 pick a feel to narrow the menu.</p>
+    <div class="menu-grid">
+      <div class="room" data-feel="calm-uncluttered bold-quick-refresh">
+        <img src="images/bathroom.jpg" alt="A spa-style bathroom collection: folded cream towels, amber bottles, a candle and rolled towels in a woven basket">
+        <span class="tag">Biggest before-and-after</span>
+        <h3>Bathroom</h3>
+        <div class="price">$179</div>
+        <p>The fastest transformation in the house — towels, mats, curtain and the spa details.</p>
+        <p class="kit">In the kit: dresses the smallest room in the house — fixes the bathroom close-ups every buyer scrolls to.</p>
+        <p class="feel-tags">Feel: Calm &amp; uncluttered · Bold &amp; quick refresh</p>
+      </div>
+      <div class="room" data-feel="warm-gathered bold-quick-refresh">
+        <img src="images/entryway.jpg" alt="A styled entryway collection: a woven runner, ceramic vase with olive branches, a round rattan mirror and a woven basket">
+        <h3>Entryway</h3>
+        <div class="price">$189</div>
+        <p>Runner, hooks-and-tray landing zone, mirror-ready decor — first impressions, handled.</p>
+        <p class="kit">In the kit: dresses the doorway — fixes the first photo in almost every listing.</p>
+        <p class="feel-tags">Feel: Warm &amp; gathered · Bold &amp; quick refresh</p>
+      </div>
+      <div class="room" data-feel="warm-gathered">
+        <img src="images/room-kitchen-detail.webp" alt="A refreshed kitchen counter with a utensil crock, folded linen towels, a potted herb and wooden boards">
+        <h3>Kitchen</h3>
+        <div class="price">$199</div>
+        <p>Linens, counter styling, organizers and the warm touches that make it feel finished.</p>
+        <p class="kit">In the kit: dresses the counters — fixes the wide kitchen shot that anchors the listing.</p>
+        <p class="feel-tags">Feel: Warm &amp; gathered</p>
+      </div>
+      <div class="room" data-feel="calm-uncluttered">
+        <img src="images/homeoffice.jpg" alt="A styled home office collection: a wooden desk with a laptop, a clay lamp, floating shelves with books and pottery, and a soft upholstered chair">
+        <h3>Home Office</h3>
+        <div class="price">$219</div>
+        <p>Desk order, light, texture and calm — a workspace that stops looking like a spare corner.</p>
+        <p class="kit">In the kit: dresses the spare room — fixes the bonus-room photo buyers read as a workspace.</p>
+        <p class="feel-tags">Feel: Calm &amp; uncluttered</p>
+      </div>
+      <div class="room" data-feel="calm-uncluttered">
+        <img src="images/bedroom.jpg" alt="A styled bedroom collection: layered ivory and taupe bedding, a knit throw, a ceramic lamp and framed neutral art">
+        <h3>Bedroom</h3>
+        <div class="price">$249</div>
+        <p>Bedding layers, soft light, bedside order — the full exhale at the end of the day.</p>
+        <p class="kit">In the kit: dresses the bed wall — fixes the calm, layered bedroom photo.</p>
+        <p class="feel-tags">Feel: Calm &amp; uncluttered</p>
+      </div>
+      <div class="room" data-feel="calm-uncluttered">
+        <img src="images/bedroom.jpg" alt="A styled master bedroom collection: king-scale layered bedding with a duvet, cushions, a knit throw and both bedside tables styled">
+        <span class="tag">The room buyers judge the house by</span>
+        <h3>Master Bedroom</h3>
+        <div class="price">$279</div>
+        <p>The big suite, done properly — king-scale bedding with a duvet layer, cushions, and both bedside tables styled. The listing photo that carries the home.</p>
+        <p class="kit">In the kit: dresses the primary suite — first out of the boxes on photo day, every time.</p>
+        <p class="feel-tags">Feel: Calm &amp; uncluttered</p>
+      </div>
+    </div>
+    <p class="menu-note">Living Room collections are coming to the menu soon — the form already lets you ask for one.</p>
+  </div>
+</section>
+
+<!-- WHAT'S IN THE BOX -->
+<section>
+  <div class="wrap box-grid">
+    <div>
+      <img src="images/room-box-open.webp" alt="An open Sharper Standard box with folded towels, a rolled bath mat, a candle, framed decor and a placement card">
+    </div>
+    <div>
+      <p class="kicker">Inside the collection</p>
+      <h2>What's in a Bathroom collection</h2>
+      <p class="sub">One real example, so you know exactly what "everything but furniture" means:</p>
+      <ul class="box-list">
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>Plush bath mat set</li>
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>Washcloths + towel set</li>
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>Shower curtain + hooks</li>
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>Soap dispenser + tray set</li>
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>Toiletries starter set</li>
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>A candle, in the style's scent family</li>
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>One small wall decor piece</li>
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>The placement card — where it all goes</li>
+      </ul>
+      <p class="menu-note">Every room has its own list, built the same way: the soft goods, the surfaces, the small things that make it feel done — everything but furniture.</p>
+    </div>
+  </div>
+</section>
+
+<!-- STYLES -->
+<section style="padding-top:8px">
+  <div class="wrap">
+    <p class="kicker">Five styles</p>
+    <h2>Pick the feeling, we match the pieces</h2>
+    <div class="styles">
+      <div class="style spa"><h3>Spa</h3><p>White, sage and eucalyptus calm — the hotel bathroom feeling.</p></div>
+      <div class="style farm"><h3>Farmhouse</h3><p>Warm wood, linen and galvanized touches — cozy and unpretentious.</p></div>
+      <div class="style coast"><h3>Coastal</h3><p>Sand, driftwood and sea-glass blues — bright, breezy, barefoot.</p></div>
+      <div class="style modern"><h3>Modern</h3><p>Clean lines, matte black and stone gray — sharp and uncluttered.</p></div>
+      <div class="style cozy"><h3>Cozy</h3><p>Amber light, knit textures and warm neutrals — the hug of a room.</p></div>
+      <div class="style" style="background:linear-gradient(135deg,#0e5a50,#093f38)"><h3>Surprise me</h3><p>Can't decide? Tell us your colors and let the collection pick the mood.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section style="padding-top:8px">
+  <div class="wrap">
+    <p class="kicker">Packages</p>
+    <h2>Own it once — or pay for staging every time</h2>
+    <p class="sub">The honest comparison: a staging consultation alone runs $200–$250 and buys no product. Professional staging runs a $1,500 median per listing (NAR, 2025) — paid again on the next listing, with the pieces removed when the home sells. Staging rental means monthly bills and pieces that go back. A Sharper Standard kit is bought once and owned outright. And plainly: we sell the kit and the placement card — you place the pieces, in minutes per room. That trade is exactly what keeps kit prices at kit prices.</p>
+    <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+      <div class="step">
+        <div class="num"><h3>One room · $179–$279</h3></div>
+        <p><strong>Good — start the kit with one room.</strong> Pick the room the camera likes least. One collection, one style plan, placement card included. Flat menu price, owned outright — the first piece of a kit you keep.</p>
+        <p style="margin-top:10px"><a class="btn ghost" href="#rooms">See the rooms</a></p>
+      </div>
+      <div class="step">
+        <div class="num"><h3>The Listing Set · $599</h3></div>
+        <p><strong>The listing kit — the three rooms that photograph first.</strong> Entryway, master bedroom and bathroom, built to one style plan so the photos read as one home. $647 bought separately — $599 as the set, a $48 saving. Bought once, it dresses this listing and the ones after it — no per-listing staging invoice, and nothing is collected when the home sells.</p>
+        <p style="margin-top:10px"><a class="btn ghost" href="#start">Start the Listing Set</a></p>
+      </div>
+      <div class="step">
+        <div class="num"><h3>For agents · every listing</h3></div>
+        <p><strong>Best — build the full kit.</strong> Take the Four Seasons Set below and cover every room, on every listing, from one order. When a piece eventually wears, refresh just that piece — the plan, the style and the standard stay the same, and there is no new consultation to bill anyone for.</p>
+        <p style="margin-top:10px"><a class="btn ghost" href="#start">Ask about agent orders</a></p>
+      </div>
+    </div>
+    <div class="plan">
+      <h3>The Four Seasons Set — the full kit: every room, every listing</h3>
+      <div class="price">$729<small> one-time</small></div>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>The full kit in a single order — bathroom, kitchen, bedroom and entryway, each built to its own style plan. One order, one payment, nothing recurring — and every room of every listing you take is covered</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Prefer the Home Office to one of the four? Say so in the form and we'll confirm your set with you before anything ships — the set follows your listings, not a script</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Every room ships on the same 5–10 business day timeline, in two or three parcels per room — order once, build the kit once, and it is ready again for the next listing</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>You pick each room and style up front — nothing ships that you didn't choose, and nothing renews behind your back</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>The same four rooms bought one at a time come to $816 — the set carries them for $729, an $87 saving</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Founding round opens once our first test orders ship — set buyers are first in</li>
+      </ul>
+      <a class="btn" href="#start">Start the Four Seasons Set</a>
+    </div>
+    <div class="free-door">
+      <h3>Free — start with the checklist</h3>
+      <p style="color:var(--ink-soft)">Get the free <strong>Room-Refresh Checklist</strong> by email — the exact walk-through we use to build a collection, room by room, so you can see the standard before you spend a dollar. Stagers charge $200–$250 for this step; ours is free. Start the form and mention "checklist" in the last box.</p>
+      <p><a href="#start" style="color:var(--teal);font-weight:800">Get the free checklist →</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- RENTERS -->
+<section style="padding-top:8px">
+  <div class="wrap">
+    <p class="kicker">Renting?</p>
+    <h2>Renting? Same collections — nothing permanent</h2>
+    <p class="sub" style="max-width:640px">The agent kit is the main story on this page — but the same collections work in a rental, because when it is your own home, keeping the pieces was always the point. Everything leans, layers or hangs without damage, nothing screws into walls you don't own, and it all packs up and moves with you.</p>
+    <p style="margin-top:14px"><a class="btn ghost" href="#start">Start your room</a></p>
+  </div>
+</section>
+
+<!-- THE SHARPER PROMISE -->
+<section style="padding-top:8px">
+  <div class="wrap">
+    <p class="kicker">No surprises</p>
+    <h2>The Sharper promise</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="num"><h3>Confirmed before it ships</h3></div>
+        <p>Your colors and style are checked with you before anything ships — no guessing, no clashing, no returns roulette.</p>
+      </div>
+      <div class="step">
+        <div class="num"><h3>Damaged? We make it right</h3></div>
+        <p>If a piece arrives damaged or defective, tell us within 30 days of delivery — claims run with a return label, not a runaround.</p>
+      </div>
+      <div class="step">
+        <div class="num"><h3>Three rooms in? $25 toward the fourth</h3></div>
+        <p>Order any three rooms and we put $25 toward your fourth — a straight thank-you for building the kit with us. No subscription, no points, no strings. The Four Seasons Set qualifies on its own, so a fifth room starts $25 ahead.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="padding-top:8px">
+  <div class="wrap">
+    <p class="kicker">Honest answers</p>
+    <h2 id="ux-faq">Questions, before you ask them</h2>
+    <div class="faq">
+      <details>
+        <summary>How far ahead should I order?</summary>
+        <p>About two weeks before the first listing you want the kit on. Kits are built to order: pieces ship directly from our makers and most collections are fully in hand within 5–10 business days, arriving in two or three parcels. Tell us your photo date in the signup form and we'll work to it. After that first order, there is no lead time at all — the kit is yours, and it is ready when the next listing is.</p>
+      </details>
+      <details>
+        <summary>Who owns the pieces?</summary>
+        <p>You do — that's the point. Nothing is rented, nothing is collected when a home sells, and there's no return deadline. The kit is your asset: it comes out at the next listing, and the one after that.</p>
+      </details>
+      <details>
+        <summary>How many listings will a kit do?</summary>
+        <p>Honestly, it depends how much use it gets. These are soft goods and styling pieces — towels, bedding, decor — so they wear with use, like anything made of fabric. Handle the kit kindly and it will cover listing after listing; when a piece eventually tires, you refresh just that piece instead of re-buying a whole room. The $25 loyalty credit — three rooms in, $25 toward the fourth — applies toward refresh orders too.</p>
+      </details>
+      <details>
+        <summary>Do you place it for us?</summary>
+        <p>No — and we'd rather say so plainly. We sell the kit and the placement card; you place the pieces. The card shows where everything goes, room by room, and most rooms are photo-ready in under an hour. That trade is exactly what keeps a kit at kit prices instead of staging-service prices.</p>
+      </details>
+      <details>
+        <summary>Can a seller buy a kit for themselves?</summary>
+        <p>Yes. Some sellers would rather own the pieces than pay a staging service — they dress this home for its sale, then keep the kit for their next home. Same menu, same prices.</p>
+      </details>
+      <details>
+        <summary>Is furniture included?</summary>
+        <p>No — and that's by design. Furniture is the expensive, heavy, freight-shipped part of a room. Leaving it out is what keeps a whole-room refresh shippable at one flat price. Everything that goes <em>on and around</em> your furniture is in the collection.</p>
+      </details>
+      <details>
+        <summary>What if the style doesn't land?</summary>
+        <p>Tell us before your pieces ship and we'll adjust the plan — colors and style are confirmed with you first, precisely so it doesn't miss. Nothing ships until you've seen the plan and said yes.</p>
+      </details>
+      <details>
+        <summary>Can I do just one room?</summary>
+        <p>Yes. Most agents start the kit with the bathroom, because it's the smallest collection and the biggest before-and-after. The sets are there when you want them — never required.</p>
+      </details>
+      <details>
+        <summary>I rent. Is this for me?</summary>
+        <p>Yes — everything is renter-friendly. Nothing installs permanently, nothing needs screws into walls you don't own, and it all packs back up when you move.</p>
+      </details>
+      <details>
+        <summary>How fast does a collection arrive?</summary>
+        <p>Pieces ship directly from our makers. Most pieces leave the maker within 2–5 business days, and ground delivery adds a few more days depending on where you live — so most collections are fully in hand within about 5–10 business days, arriving in two or three parcels along the way, every piece following the same style plan. Four Seasons Set orders ship as one order on that same timeline — every room in the set arriving in its own two or three parcels.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final" id="start" style="padding-top:8px">
+  <div class="wrap">
+    <h2>Your next listing deserves a kit of its own.</h2>
+    <p class="sub">Pick the rooms. Pick the style. Own the kit.</p>
+    <div class="cs-panel" id="csSignup">
+<div class="cs-head"><span class="cs-emoji" aria-hidden="true">🛋️</span><div><div class="cs-title">Start your kit</div><div class="cs-welcome">Pick the rooms, pick the style — the kit comes to you, and it's yours. Listing agents: put your first photo date in the last box and we'll work to it.</div></div></div>
+<form class="cs-form" id="csForm" data-post="https://docs.google.com/forms/d/e/1FAIpQLSeu9c__7c7SV_ZDu7dChlid1FufFqEL7sjd7J_ADb7zCYKbWA/formResponse">
+<label class="cs-field"><span>Your name *</span><input id="csF0" type="text" data-entry="1670375735" autocomplete="off" required></label>
+<label class="cs-field"><span>Your email *</span><input id="csF1" type="email" data-entry="1201112720" autocomplete="email" required></label>
+<label class="cs-field"><span>Which room? *</span><select id="csF2" data-entry="2112221694" required><option value="">Choose…</option><option value="Bathroom">Bathroom</option><option value="Kitchen">Kitchen</option><option value="Bedroom">Bedroom</option><option value="Entryway">Entryway</option><option value="Home Office">Home Office</option><option value="Living Room">Living Room</option></select></label>
+<label class="cs-field"><span>Pick a style *</span><select id="csF3" data-entry="354907002" required><option value="">Choose…</option><option value="Spa">Spa</option><option value="Farmhouse">Farmhouse</option><option value="Coastal">Coastal</option><option value="Modern">Modern</option><option value="Cozy">Cozy</option><option value="Surprise me">Surprise me</option></select></label>
+<label class="cs-field"><span>What colors are in the room now?</span><input id="csF4" type="text" data-entry="596697598" autocomplete="off"></label>
+<label class="cs-field"><span>Anything we should know?</span><textarea id="csF5" data-entry="1008043437" rows="3"></textarea><button type="button" class="cs-mic" data-target="csF5">🎤 Speak it instead</button></label>
+<button type="submit" class="btn cs-go">Start my room</button>
+<div class="cs-fine">Free to join · No card required · <a href="https://docs.google.com/forms/d/e/1FAIpQLSeu9c__7c7SV_ZDu7dChlid1FufFqEL7sjd7J_ADb7zCYKbWA/viewform" target="_blank" rel="noopener">Prefer the standard form?</a></div>
+</form>
+<div class="cs-done" id="csDone" style="display:none"><b>You're in! 🛋️</b>We'll be in touch about your room and the styles that fit it.</div>
+</div>
+  </div>
+</section>
+
+<section class="workshop">
+  <p class="workshop-main"><a href="https://www.sglifeinsurance.com/apps/">More Life Apps</a> · <a href="https://www.sglifeinsurance.com/games/">Play Games</a></p>
+</section>
+
+
+<div class="art-strip" aria-hidden="true"><span class="ai" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7"/><path d="M6 9.5V20h12V9.5"/><path d="M10 20v-5h4v5"/></svg></span><span class="ai" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z" stroke-width="1.3"/></svg></span><span class="ai" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="ai" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l7 2.5v5.5c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6z"/><path d="M9 11.8l2.2 2.2 3.8-3.8"/></svg></span><span class="ai" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.6l2.5 5.2 5.7.7-4.2 4 1.1 5.6L12 16.4l-5.1 2.7L8 13.5l-4.2-4 5.7-.7z"/></svg></span></div>
+<footer>
+  <div class="wrap">
+    <p class="wordmark">Sharper <span>Standard</span></p>
+    <p style="margin-top:4px">Own the staging kit — use it on every listing. Everything but furniture, and everything yours to keep.</p>
+    <p style="margin-top:6px">© 2026 Sharper Standard</p>
+  </div>
+</footer>
+
+<script data-polish="2026">
+/* ==== polish-2026: tasteful WebAudio UI sounds (flavor chime) — never autoplays; first tap creates the context ==== */
+(function(){
+  var FLAVOR="chime";
+  var muted=false; try{muted=localStorage.getItem("appsfx.muted")==="1";}catch(e){}
+  var ctx=null,master=null;
+  function ac(){ if(!ctx){ try{ var AC=window.AudioContext||window.webkitAudioContext; if(!AC) return null; ctx=new AC(); master=ctx.createGain(); master.gain.value=.5; master.connect(ctx.destination); }catch(e){ return null; } } if(ctx.state==="suspended"){ ctx.resume(); } return ctx; }
+  function tone(f,delay,dur,type,vol,slide){ if(!ac())return; var t=ctx.currentTime+delay; var o=ctx.createOscillator(),g=ctx.createGain(); o.type=type||"sine"; o.frequency.setValueAtTime(f,t); if(slide){ o.frequency.exponentialRampToValueAtTime(slide,t+dur); } g.gain.setValueAtTime(0,t); g.gain.linearRampToValueAtTime(vol,t+.012); g.gain.exponentialRampToValueAtTime(.0008,t+dur); o.connect(g); g.connect(master); o.start(t); o.stop(t+dur+.05); }
+  function swish(dur,vol){ if(!ac())return; var t=ctx.currentTime; var len=Math.floor(ctx.sampleRate*dur); var buf=ctx.createBuffer(1,len,ctx.sampleRate); var d=buf.getChannelData(0); for(var i=0;i<len;i++){ d[i]=(Math.random()*2-1)*(1-i/len); } var src=ctx.createBufferSource(); src.buffer=buf; var f=ctx.createBiquadFilter(); f.type="bandpass"; f.frequency.setValueAtTime(900,t); f.frequency.exponentialRampToValueAtTime(2600,t+dur); f.Q.value=.8; var g=ctx.createGain(); g.gain.value=vol; src.connect(f); f.connect(g); g.connect(master); src.start(t); }
+  function vary(f){ return f*(0.97+Math.random()*0.06); }
+  function tick(){ if(muted)return; if(FLAVOR==="pageturn"){ swish(.14,.10); return; } tone(vary(660),0,.07,"sine",.05); }
+  function flavorSound(){ if(muted||!ac())return;
+    if(FLAVOR==="jingle"){ tone(523.25,0,.16,"triangle",.10); tone(659.25,.09,.16,"triangle",.10); tone(783.99,.18,.22,"triangle",.11); tone(1046.5,.27,.30,"sine",.09); }
+    else if(FLAVOR==="sparkle"){ tone(1318.5,0,.14,"sine",.07); tone(1567.98,.06,.14,"sine",.07); tone(2093,.12,.20,"sine",.07); tone(2637,.18,.26,"sine",.05); }
+    else if(FLAVOR==="shimmer"){ tone(392,0,.7,"sine",.05,784); tone(587.33,.12,.55,"sine",.045); tone(880,.24,.5,"sine",.04); }
+    else if(FLAVOR==="lullaby"){ tone(659.25,0,.4,"triangle",.07); tone(783.99,.22,.4,"triangle",.06); tone(987.77,.44,.55,"triangle",.06); }
+    else if(FLAVOR==="pageturn"){ swish(.22,.13); tone(440,.05,.25,"sine",.035); tone(660,.16,.3,"sine",.03); }
+    else { tone(659.25,0,.18,"sine",.07); tone(880,.1,.28,"sine",.06); }
+  }
+  window.AppSfx={ tick:tick, success:flavorSound, flavor:flavorSound };
+  document.addEventListener("pointerdown",function(e){ var t=e.target; if(!t||!t.closest)return; if(t.closest("#appsfx-toggle"))return; var demo=t.closest("#demo,.demo,[class*=demo],[id*=demo]"); var hit=t.closest("button,a,input,select,textarea,[role=button]"); if(!hit)return; if(demo){ flavorSound(); } else { tick(); } },{capture:true,passive:true});
+  document.addEventListener("submit",function(){ flavorSound(); },true);
+  var btn=document.createElement("button"); btn.id="appsfx-toggle"; btn.type="button"; btn.setAttribute("aria-label","Toggle page sounds"); btn.title="Page sounds on/off"; btn.textContent=muted?"\uD83D\uDD07":"\uD83D\uDD0A";
+  btn.addEventListener("click",function(){ muted=!muted; try{localStorage.setItem("appsfx.muted",muted?"1":"0");}catch(e){} btn.textContent=muted?"\uD83D\uDD07":"\uD83D\uDD0A"; if(!muted){ tick(); } });
+  function mount(){ if(!document.getElementById("appsfx-toggle")) document.body.appendChild(btn); }
+  if(document.readyState==="loading"){ document.addEventListener("DOMContentLoaded",mount); } else { mount(); }
+})();
+</script>
+
+<script id="csSignupScript">
+(function(){
+var f=document.getElementById('csForm');if(!f)return;
+f.addEventListener('submit',function(ev){ev.preventDefault();
+var btn=f.querySelector('.cs-go');btn.disabled=true;btn.textContent='Sending…';
+var p=new URLSearchParams();
+f.querySelectorAll('[data-entry]').forEach(function(el){var e=el.getAttribute('data-entry');
+if(el.getAttribute('data-kind')==='date'){if(!el.value)return;var d=el.value.split('-');p.set('entry.'+e+'_year',d[0]);p.set('entry.'+e+'_month',String(parseInt(d[1],10)));p.set('entry.'+e+'_day',String(parseInt(d[2],10)));}
+else if(el.value){p.set('entry.'+e,el.value);}});
+function done(){f.style.display='none';var s=document.getElementById('csDone');if(s){s.style.display='block';s.scrollIntoView({block:'center',behavior:'smooth'});}}
+fetch(f.getAttribute('data-post'),{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:p.toString()}).then(done).catch(done);});
+var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+document.querySelectorAll('.cs-mic').forEach(function(b){if(!SR){b.style.display='none';return;}
+b.addEventListener('click',function(){var t=document.getElementById(b.getAttribute('data-target'));if(!t)return;var r=new SR();r.lang='en-US';r.onresult=function(e){t.value=(t.value?t.value+' ':'')+e.results[0][0].transcript;};r.start();});});
+})();
+</script>
+<!-- ba-build-2026-12-01: #17 Room progress photo strip + I4 frosted collapsing sticky bars (additive, ba- namespaced) -->
+<style id="ba-sharper-style">
+.ba-frost{background:rgba(252,248,240,.72)!important;backdrop-filter:blur(14px) saturate(1.35);-webkit-backdrop-filter:blur(14px) saturate(1.35);transition:transform .32s ease,background .3s ease}
+.ba-hide{transform:translateY(-110%)}
+.ba-strip{max-width:1060px;margin:0 auto;padding:10px 18px 6px}
+.ba-strip h2{font-size:1.45rem;margin:0 0 6px}
+.ba-strip p{margin:0 0 14px;line-height:1.55}
+.ba-slots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:640px){.ba-slots{grid-template-columns:1fr}}
+.ba-slot{border:1.5px dashed rgba(90,70,40,.45);border-radius:16px;padding:12px;text-align:center;background:rgba(255,255,255,.55)}
+.ba-slot.ba-filled{border-style:solid}
+.ba-slot-lab{font-weight:800;letter-spacing:.04em;text-transform:uppercase;font-size:.8rem;margin-bottom:8px}
+.ba-slot img{width:100%;height:170px;object-fit:cover;border-radius:10px;display:block}
+.ba-slot-empty{height:170px;display:flex;align-items:center;justify-content:center;font-size:2rem;opacity:.55;background:rgba(0,0,0,.04);border-radius:10px}
+.ba-slot-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;margin-top:10px;border-radius:999px;background:#16161f;color:#fff;font-weight:700;cursor:pointer;font-size:.95rem}
+.ba-slot-rm{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 14px;margin-top:10px;margin-left:8px;border-radius:999px;background:transparent;border:1.5px solid rgba(0,0,0,.35);color:inherit;font-weight:700;cursor:pointer;font-family:inherit;font-size:.9rem}
+.ba-strip-note{font-size:.88rem;opacity:.75;margin-top:12px}
+#ba-strip-status{font-size:.9rem;font-weight:700;min-height:1.2em;margin-top:6px}
+</style>
+<script id="ba-sharper-script">
+(function(){
+  "use strict";
+  var KEY="sharperstandard.ba.v1";
+  /* ---------- I4: frosted sticky bars that collapse on scroll-down ---------- */
+  var bars=[];
+  ["header",".ux-nav"].forEach(function(sel){ var el=document.querySelector(sel); if(el&&bars.indexOf(el)<0){ el.classList.add("ba-frost"); bars.push(el);} });
+  var lastY=window.scrollY||0;
+  function onScroll(){
+    var y=window.scrollY||0;
+    var hide = y>140 && y>lastY+4;
+    var show = y<140 || y<lastY-4;
+    bars.forEach(function(el){
+      if(hide) el.classList.add("ba-hide");
+      else if(show) el.classList.remove("ba-hide");
+    });
+    lastY=y;
+  }
+  window.addEventListener("scroll",onScroll,{passive:true});
+  window.__baSharperBars=bars;
+  /* ---------- #17: Room progress photo strip (customer's own photos) ---------- */
+  if(document.getElementById("ba-strip")) return;
+  var state={slots:[null,null,null]};
+  try{ var raw=localStorage.getItem(KEY); if(raw){ var p=JSON.parse(raw); if(p&&p.slots&&p.slots.length===3) state=p; } }catch(e){}
+  function save(){
+    try{ localStorage.setItem(KEY,JSON.stringify(state)); return true; }
+    catch(e){ return false; }
+  }
+  var labels=["Before","During","After"];
+  var sec=document.createElement("section");
+  sec.className="ba-strip"; sec.id="ba-strip";
+  sec.innerHTML='<h2>Your room, your progress</h2><p>Add your own photos as the room comes together — before, during and after. They stay on this device, in this browser, and the strip is here when you come back.</p><div class="ba-slots"></div><p class="ba-strip-note">Photos are shrunk on your device before they are saved, so they load fast and take up little room. Nothing is uploaded anywhere.</p><div id="ba-strip-status" role="status"></div>';
+  var anchor=document.querySelector("#reveal-slider");
+  var hostSec=anchor?anchor.closest("section"):null;
+  if(hostSec&&hostSec.parentNode) hostSec.parentNode.insertBefore(sec,hostSec.nextSibling);
+  else { var start=document.getElementById("start"); if(start&&start.parentNode) start.parentNode.insertBefore(sec,start); else document.body.appendChild(sec); }
+  var slotsEl=sec.querySelector(".ba-slots");
+  var status=sec.querySelector("#ba-strip-status");
+  function render(){
+    slotsEl.innerHTML="";
+    labels.forEach(function(lab,i){
+      var d=document.createElement("div");
+      d.className="ba-slot"+(state.slots[i]?" ba-filled":"");
+      var inner='<div class="ba-slot-lab">'+lab+'</div>';
+      if(state.slots[i]) inner+='<img alt="Your '+lab.toLowerCase()+' photo" src="'+state.slots[i]+'">';
+      else inner+='<div class="ba-slot-empty" aria-hidden="true">🖼️</div>';
+      inner+='<label class="ba-slot-btn">'+(state.slots[i]?"Replace photo":"Add photo")+'<input type="file" accept="image/*" class="ba-file" data-ba-slot="'+i+'" hidden></label>';
+      if(state.slots[i]) inner+='<button type="button" class="ba-slot-rm" data-ba-rm="'+i+'">Remove</button>';
+      d.innerHTML=inner;
+      slotsEl.appendChild(d);
+    });
+    slotsEl.querySelectorAll(".ba-file").forEach(function(inp){
+      inp.addEventListener("change",function(){ var f=inp.files&&inp.files[0]; if(f) handleFile(parseInt(inp.getAttribute("data-ba-slot"),10),f); });
+    });
+    slotsEl.querySelectorAll("[data-ba-rm]").forEach(function(b){
+      b.addEventListener("click",function(){ state.slots[parseInt(b.getAttribute("data-ba-rm"),10)]=null; save(); render(); status.textContent="Photo removed."; });
+    });
+  }
+  function downscale(img,maxDim,q,cb){
+    var w=img.naturalWidth||img.width,h=img.naturalHeight||img.height;
+    var s=Math.min(1,maxDim/Math.max(w,h));
+    var c=document.createElement("canvas");
+    c.width=Math.max(1,Math.round(w*s)); c.height=Math.max(1,Math.round(h*s));
+    c.getContext("2d").drawImage(img,0,0,c.width,c.height);
+    cb(c.toDataURL("image/jpeg",q));
+  }
+  function handleFile(i,file){
+    var url=URL.createObjectURL(file);
+    var img=new Image();
+    img.onload=function(){
+      URL.revokeObjectURL(url);
+      downscale(img,480,0.72,function(d1){
+        state.slots[i]=d1;
+        if(save()){ status.textContent=labels[i]+" photo saved — it will be here when you come back."; }
+        else{
+          downscale(img,240,0.6,function(d2){
+            state.slots[i]=d2;
+            status.textContent=save()?(labels[i]+" photo saved (extra small — storage was nearly full)."):"That photo could not be saved — this browser's storage is full.";
+          });
+        }
+        render();
+      });
+    };
+    img.onerror=function(){ URL.revokeObjectURL(url); status.textContent="That file could not be read as a photo."; };
+    img.src=url;
+  }
+  window.__baSharperStrip={ getState:function(){return state;}, key:KEY };
+  render();
+})();
+</script>
+
+
+<style id="bv-style-sharperstandard">
+.bv-wrap{max-width:1060px;margin:0 auto;padding:10px 18px}
+.bv-card{background:#fffdf8;border:1px solid #e3dcc9;border-radius:18px;padding:20px;box-shadow:0 10px 30px rgba(34,39,31,.10);position:relative;overflow:hidden}
+.bv-lightwash{position:absolute;inset:0;pointer-events:none;opacity:.55;mix-blend-mode:multiply}
+.bv-diorama{max-width:560px;margin:14px auto}
+.bv-piece{opacity:0;transform:translateY(18px)}
+.bv-play .bv-piece{animation:bv-rise .7s ease forwards}
+.bv-play .bv-piece:nth-child(2){animation-delay:.15s}.bv-play .bv-lid{animation:bv-lid .8s ease forwards}
+@keyframes bv-rise{to{opacity:1;transform:translateY(0)}}
+@keyframes bv-lid{to{transform:translateY(-14px) rotate(-4deg);opacity:.9}}
+.bv-settle{animation:bv-settle .5s ease}
+@keyframes bv-settle{0%{transform:translateY(0)}40%{transform:translateY(3px)}100%{transform:translateY(0)}}
+.bv-btn{min-height:48px;padding:12px 22px;border-radius:999px;border:2px solid #0e5a50;background:#0e5a50;color:#fff;font:inherit;font-weight:800;cursor:pointer}
+.bv-btn.ghost{background:transparent;color:#0e5a50}
+.bv-temp{font-weight:800}
+.bv-weavebox{position:relative}
+.bv-weave-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.bv-thread{fill:none;stroke-width:3;stroke-linecap:round;stroke-dasharray:6 8}
+.bv-house{width:100%;max-width:640px;display:block;margin:10px auto}
+.bv-room-faint{fill:#fff;stroke:#cbbf9f;stroke-dasharray:5 4}
+.bv-spine-note{font-size:.92rem;color:#4c554b}
+@media (prefers-reduced-motion: reduce){.bv-play .bv-piece,.bv-play .bv-lid{animation:none;opacity:1;transform:none}.bv-thread{stroke-dasharray:none}}
+</style>
+<script id="bv-script-sharperstandard">
+(function(){
+"use strict";
+var KEY="sharperstandard.bv.v1";
+var reduced=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var TEMPS={"Spa":{k:4300,label:"4300K soft spa daylight",wash:"rgba(255,244,214,.5)",palette:["#dcebe4","#7fb3a8","#e9a13b"]},"Farmhouse":{k:2700,label:"2700K warm firelight glow",wash:"rgba(255,166,66,.38)",palette:["#e8d5b5","#a98a5f","#b4552d"]},"Coastal":{k:5600,label:"5600K bright daylight wash",wash:"rgba(173,216,255,.42)",palette:["#dcebf2","#5b93a8","#e9d8a6"]},"Modern":{k:5000,label:"5000K cool neutral gallery light",wash:"rgba(210,225,255,.40)",palette:["#e6e8ea","#5a6068","#2f3338"]},"Cozy":{k:2700,label:"2700K warm amber glow",wash:"rgba(255,150,60,.40)",palette:["#f0d9c2","#b0704f","#8a4f30"]},"Surprise me":{k:4000,label:"4000K balanced neutral light",wash:"rgba(255,240,200,.35)",palette:["#dcebe4","#0e5a50","#e9a13b"]}};
+var CONTENTS={"Bathroom":[["Plush bath mat set","#7fb3a8"],["Washcloths + towel set","#f3ecdd"],["Shower curtain + hooks","#5b93a8"],["Soap dispenser + tray set","#e9a13b"],["Candle","#b0704f"],["Wall decor piece","#0e5a50"]],"Kitchen":[["Linen towels","#f3ecdd"],["Utensil crock","#a98a5f"],["Wooden boards","#b0704f"],["Potted herb","#2e7d5b"],["Counter tray","#e9a13b"]],"Bedroom":[["Layered bedding","#f3ecdd"],["Knit throw","#b0704f"],["Ceramic lamp","#e9a13b"],["Bedside tray","#a98a5f"],["Framed art","#0e5a50"]],"Entryway":[["Woven runner","#a98a5f"],["Hooks + tray landing zone","#e9a13b"],["Round mirror decor","#5b93a8"],["Woven basket","#b0704f"],["Vase with branches","#2e7d5b"]],"Home Office":[["Desk organizer tray","#5a6068"],["Clay lamp","#e9a13b"],["Shelf pottery","#b0704f"],["Soft cushion","#7fb3a8"],["Framed art","#0e5a50"]],"Living Room":[["Cushion","#7fb3a8"],["Throw","#b0704f"],["Lamp","#e9a13b"],["Framed art","#0e5a50"],["Tray","#a98a5f"]]};
+var state={completed:{},lastRoom:"Bathroom",lastStyle:"Coastal"};
+try{var r=JSON.parse(localStorage.getItem(KEY)||"null");if(r&&r.completed)state=r;}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+/* Sections */
+var dioSec=document.createElement("section");dioSec.className="bv-wrap";dioSec.id="bv-diorama-section";dioSec.setAttribute("data-bv-feature","A49 A50");
+dioSec.innerHTML='<div class="bv-card" id="bv-diorama-card"><div class="bv-lightwash" id="bv-dio-wash"></div><h2>Your box, opened as a tiny room</h2><p id="bv-dio-caption">Pick a room and style in the form, then watch the pieces rise into place.</p><div class="bv-diorama" id="bv-diorama" data-bv-marker="diorama"></div><p class="bv-temp" id="bv-temp-label"></p><div id="bv-insert" data-bv-marker="insert" style="border:1px dashed #cbbf9f;border-radius:12px;padding:12px;margin-top:10px">Unboxing insert — lit by your style light.</div><p style="margin-top:12px"><button type="button" class="bv-btn" id="bv-replay">Open the box again</button> <button type="button" class="bv-btn ghost" id="bv-mark-done">Mark this room complete</button></p></div>';
+var start=document.getElementById("start"); if(start&&start.parentNode)start.parentNode.insertBefore(dioSec,start); else document.body.appendChild(dioSec);
+var houseSec=document.createElement("section");houseSec.className="bv-wrap";houseSec.id="bv-house-section";houseSec.setAttribute("data-bv-feature","A52");
+houseSec.innerHTML='<div class="bv-card"><h2>Your house portrait</h2><p class="bv-spine-note">Rooms you have completed fill in with their style colours and light. Untouched rooms stay as faint outlines.</p><div id="bv-house" data-bv-marker="house"></div></div>';
+dioSec.parentNode.insertBefore(houseSec,dioSec.nextSibling);
+/* reachable from box page */
+var boxList=document.querySelector(".box-list");
+if(boxList&&boxList.parentNode){var bl=document.createElement("p");bl.innerHTML='<a href="#bv-diorama-section" id="bv-box-open-link" style="font-weight:800;color:#0e5a50">See your box open as a tiny room \u2192</a>';boxList.parentNode.insertBefore(bl,boxList.nextSibling);}
+function renderDiorama(room,style){
+ state.lastRoom=room;state.lastStyle=style;save();
+ var pal=(TEMPS[style]||TEMPS["Coastal"]).palette; var items=CONTENTS[room]||CONTENTS["Bathroom"];
+ var pieces=items.slice(0,5).map(function(it,i){var x=40+i*52;return '<g class="bv-piece"><rect x="'+x+'" y="'+(118-(i%3)*10)+'" width="38" height="30" rx="6" fill="'+it[1]+'"/><text x="'+(x+19)+'" y="168" text-anchor="middle" font-size="7">'+esc(it[0].split(" ")[0])+'</text></g>';}).join("");
+ document.getElementById("bv-diorama").innerHTML='<svg viewBox="0 0 340 190" width="100%" role="img" aria-label="Mini diorama of '+esc(room)+' in '+esc(style)+' style"><rect x="20" y="30" width="300" height="130" rx="10" fill="'+pal[0]+'"/><rect x="20" y="130" width="300" height="30" fill="'+pal[1]+'" opacity=".45"/><g class="bv-lid"><rect x="14" y="12" width="312" height="22" rx="8" fill="'+pal[2]+'"/></g>'+pieces+'<ellipse cx="170" cy="42" rx="90" ry="18" fill="#fff" opacity=".35"/></svg>';
+ document.getElementById("bv-dio-caption").textContent=room+" \u00b7 "+style+" \u2014 "+items.map(function(i){return i[0];}).join(", ");
+ applyLight(style);
+ var card=document.getElementById("bv-diorama-card");card.classList.remove("bv-play");void card.offsetWidth;if(!reduced)card.classList.add("bv-play");else card.classList.add("bv-play");
+ return {room:room,style:style,pieces:items.length};
+}
+function applyLight(style){
+ var t=TEMPS[style]||TEMPS["Coastal"];
+ document.getElementById("bv-dio-wash").style.background=t.wash;
+ document.getElementById("bv-temp-label").textContent="Light: "+t.label;
+ document.getElementById("bv-insert").style.background=t.wash;
+ document.querySelectorAll(".style").forEach(function(el){var name=(el.querySelector("h3")||{}).textContent||"";var tt=TEMPS[name.trim()];if(tt){el.style.boxShadow="inset 0 0 0 999px "+tt.wash;el.setAttribute("data-bv-temp",tt.k);}});
+ document.body.setAttribute("data-bv-style-light",style); return t;
+}
+/* A51 weave over existing box-list (accent colours assigned per item type/keyword — flagged in report) */
+function drawWeave(){
+ var list=document.querySelector(".box-list"); if(!list)return {drawn:false};
+ var old=document.getElementById("bv-weave-svg"); if(old)old.remove();
+ list.classList.add("bv-weavebox");
+ var items=[].slice.call(list.querySelectorAll("li")); if(items.length<2)return {drawn:false};
+ var lr=list.getBoundingClientRect(); var svg=document.createElementNS("http://www.w3.org/2000/svg","svg"); svg.id="bv-weave-svg"; svg.setAttribute("class","bv-weave-svg"); svg.setAttribute("data-bv-marker","weave");
+ var pts=items.map(function(li,i){var r=li.getBoundingClientRect();return {x:18,y:r.top-lr.top+r.height/2,c:(CONTENTS["Bathroom"][i%CONTENTS["Bathroom"].length]||[])[1]||"#0e5a50"};});
+ var d="M "+pts.map(function(p){return p.x+" "+p.y;}).join(" L ");
+ var path=document.createElementNS("http://www.w3.org/2000/svg","path"); path.setAttribute("d",d); path.setAttribute("class","bv-thread"); path.setAttribute("stroke",pts[0].c); path.id="bv-thread-path";
+ svg.appendChild(path);
+ pts.forEach(function(p){var c=document.createElementNS("http://www.w3.org/2000/svg","circle");c.setAttribute("cx",p.x);c.setAttribute("cy",p.y);c.setAttribute("r",5);c.setAttribute("fill",p.c);svg.appendChild(c);});
+ list.appendChild(svg);
+ if(!reduced&&path.animate)path.animate([{strokeDashoffset:28},{strokeDashoffset:0}],{duration:1200,iterations:2});
+ return {drawn:true,points:pts.length};
+}
+/* A52 house */
+var ROOMPOS={"Bathroom":[20,20],"Kitchen":[180,20],"Bedroom":[20,110],"Entryway":[180,110],"Home Office":[100,65]};
+function renderHouse(){
+ var rooms=Object.keys(ROOMPOS); var svg='<svg class="bv-house" viewBox="0 0 340 200" role="img" aria-label="House portrait"><path d="M10 22 L170 2 L330 22" stroke="#8a7a52" stroke-width="5" fill="none"/>';
+ rooms.forEach(function(room){var pos=ROOMPOS[room];var done=state.completed[room];var pal=done?(TEMPS[done.style]||TEMPS.Coastal).palette:null;
+  svg+='<g data-bv-room="'+esc(room)+'" data-bv-done="'+(done?1:0)+'"><rect x="'+pos[0]+'" y="'+pos[1]+'" width="140" height="70" rx="8" class="'+(done?"":"bv-room-faint")+'" '+(done?'fill="'+pal[0]+'" stroke="'+pal[1]+'"':"")+'/><circle cx="'+(pos[0]+20)+'" cy="'+(pos[1]+20)+'" r="9" fill="'+(done?pal[2]:"#e3dcc9")+'"/><text x="'+(pos[0]+70)+'" y="'+(pos[1]+42)+'" text-anchor="middle" font-size="11" font-weight="700">'+esc(room)+'</text>'+(done?'<text x="'+(pos[0]+70)+'" y="'+(pos[1]+58)+'" text-anchor="middle" font-size="8">'+esc(done.style)+'</text>':"")+'</g>';});
+ svg+="</svg>"; document.getElementById("bv-house").innerHTML=svg; return {completed:Object.keys(state.completed)};
+}
+function markComplete(room,style){state.completed[room||state.lastRoom]={style:style||state.lastStyle,ts:Date.now()};save();return renderHouse();}
+document.getElementById("bv-replay").addEventListener("click",function(){renderDiorama(state.lastRoom,state.lastStyle);});
+document.getElementById("bv-mark-done").addEventListener("click",function(){markComplete();});
+/* hooks from form selects */
+var rf=document.getElementById("csF2"),sf=document.getElementById("csF3");
+function fromForm(){renderDiorama((rf&&rf.value)||"Bathroom",(sf&&sf.value)||"Coastal");}
+if(rf)rf.addEventListener("change",fromForm); if(sf)sf.addEventListener("change",fromForm);
+renderDiorama(state.lastRoom,state.lastStyle); drawWeave(); renderHouse();
+window.addEventListener("resize",function(){drawWeave();});
+window.__bv={product:"sharperstandard",features:{dioramaBoxOpen:{show:renderDiorama,marker:"#bv-diorama"},styleLight:{apply:applyLight,mapping:TEMPS},weave:{draw:drawWeave,marker:"#bv-weave-svg"},housePortrait:{render:renderHouse,markComplete:markComplete,marker:"#bv-house"}},state:function(){return state;}};
+})();
+</script>
+
+<style id="wb-style-sharperstandard">
+.wb-ss{max-width:680px;margin:22px auto;padding:0 18px;font-family:inherit}
+.wb-ss-card{background:#fff;border:1.5px solid rgba(14,90,80,.35);border-radius:20px;padding:22px;box-shadow:0 10px 26px rgba(14,90,80,.12)}
+.wb-ss-card h2{margin:0 0 6px;font-size:1.25rem}
+.wb-ss-card p{margin:0 0 12px;line-height:1.5;opacity:.85}
+.wb-ss-steps{display:flex;gap:10px;flex-wrap:wrap}
+.wb-ss-step{min-height:52px;padding:12px 20px;border-radius:999px;border:2px solid #0e5a50;background:#fff;color:#0e5a50;font:inherit;font-weight:800;cursor:pointer;transition:background .25s ease,color .25s ease,transform .25s ease}
+.wb-ss-step[aria-pressed="true"]{background:#0e5a50;color:#fff}
+.wb-ss-step:active{transform:scale(.97)}
+.wb-ss-track{height:10px;border-radius:99px;background:rgba(14,90,80,.15);margin:14px 0 6px;overflow:hidden}
+.wb-ss-track i{display:block;height:100%;width:0;background:#0e5a50;border-radius:99px;transition:width .3s ease}
+.wb-ss-line{font-weight:700;min-height:1.4em;margin:0 0 14px}
+.wb-ss-btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 22px;border-radius:999px;border:0;background:#0e5a50;color:#fff;font:inherit;font-weight:800;cursor:pointer;transition:background .25s ease,transform .25s ease}
+.wb-ss-btn.ghost{background:#fff;color:#0e5a50;border:2px solid #0e5a50}
+.wb-ss-btn:active{transform:scale(.97)}
+.wb-ss-box{width:100%;box-sizing:border-box;margin:12px 0 10px;padding:12px;border-radius:12px;border:1.5px solid rgba(14,90,80,.35);font:inherit;line-height:1.5}
+.wb-ss-honest{font-size:.88rem;opacity:.75;margin:8px 0 0}
+.wb-ss-note{font-weight:700;min-height:1.3em;margin:8px 0 0}
+@media (prefers-reduced-motion: reduce){.wb-ss-step,.wb-ss-btn,.wb-ss-track i{transition:none}}
+</style>
+<script id="wb-script-sharperstandard">
+(function(){
+"use strict";
+var KEY='sharperstandard.wb.v1';
+var STEPS=['Booked','On the way','Done'];
+function load(){try{var r=localStorage.getItem(KEY);if(r){var o=JSON.parse(r);if(o&&typeof o==='object'&&typeof o.step==='number')return o;}}catch(e){}return{step:0};}
+function save(s){try{localStorage.setItem(KEY,JSON.stringify(s));}catch(e){}}
+var st=load(); if(st.step<0)st.step=0; if(st.step>2)st.step=2;
+function photoInfo(){
+  var n=0;
+  try{if(window.__baSharperStrip&&window.__baSharperStrip.getState){var s=window.__baSharperStrip.getState();if(s&&s.slots){s.slots.forEach(function(x){if(x)n++;});}}}catch(e){}
+  return n;
+}
+var sec=document.createElement('section');sec.className='wb-ss';sec.id='wbSharper';
+sec.innerHTML='<div class="wb-ss-card"><h2>Where is this job up to?</h2>'
++'<p>Tap the step you have reached — it saves on this device, so the job status is right where you left it.</p>'
++'<div class="wb-ss-steps" role="group" aria-label="Job status">'
++'<button type="button" class="wb-ss-step" data-wb-step="0" aria-pressed="false">✓ Booked</button>'
++'<button type="button" class="wb-ss-step" data-wb-step="1" aria-pressed="false">🚗 On the way</button>'
++'<button type="button" class="wb-ss-step" data-wb-step="2" aria-pressed="false">🎉 Done</button></div>'
++'<div class="wb-ss-track" aria-hidden="true"><i id="wbSsBar"></i></div>'
++'<p class="wb-ss-line" id="wbSsLine" role="status"></p>'
++'<button type="button" class="wb-ss-btn" id="wbCompose">Write my customer update</button>'
++'<textarea class="wb-ss-box" id="wbUpdateBox" rows="3" readonly aria-label="Your customer update"></textarea>'
++'<div><button type="button" class="wb-ss-btn ghost" id="wbCopy">Copy update</button></div>'
++'<p class="wb-ss-honest">Copy and paste into your own messages — nothing is sent from here.</p>'
++'<p class="wb-ss-note" id="wbSsNote" role="status"></p></div>';
+var strip=document.getElementById('ba-strip');
+if(strip&&strip.parentNode){strip.parentNode.insertBefore(sec,strip.nextSibling);}else{document.body.appendChild(sec);}
+var bar=document.getElementById('wbSsBar'),line=document.getElementById('wbSsLine'),box=document.getElementById('wbUpdateBox'),note=document.getElementById('wbSsNote');
+function render(){
+  sec.querySelectorAll('.wb-ss-step').forEach(function(b){b.setAttribute('aria-pressed',String(parseInt(b.getAttribute('data-wb-step'),10)===st.step));});
+  bar.style.width=Math.round(((st.step+1)/3)*100)+'%';
+  line.textContent='Step '+(st.step+1)+' of 3 — '+STEPS[st.step]+'.';
+}
+function setStatus(i){
+  i=parseInt(i,10); if(isNaN(i)||i<0||i>2)return{ok:false,reason:'bad-step'};
+  if(i>st.step+1){note.textContent='One step at a time — tap “'+STEPS[st.step+1]+'” next.';return{ok:false,reason:'out-of-order',step:st.step};}
+  st.step=i;save(st);render();composeUpdate();
+  return{ok:true,step:st.step,status:STEPS[st.step]};
+}
+sec.querySelectorAll('.wb-ss-step').forEach(function(b){b.addEventListener('click',function(){setStatus(b.getAttribute('data-wb-step'));});});
+function composeUpdate(){
+  var photos=photoInfo();
+  var base;
+  if(st.step===0)base='Good news — your room refresh is booked in. We will keep you posted as it comes together.';
+  else if(st.step===1)base='We\'re on our way — see you soon.';
+  else base='All done — your room refresh is complete. Thank you for having us!';
+  var extra=photos?(' Progress photos so far: '+photos+' of 3 added to your room strip.'):'';
+  box.value=base+extra;
+  return box.value;
+}
+function copyUpdate(){
+  if(!box.value)composeUpdate();
+  function done(){note.textContent='Copied — paste it into your own messages whenever you are ready.';return true;}
+  if(navigator.clipboard&&navigator.clipboard.writeText){return navigator.clipboard.writeText(box.value).then(done,function(){box.select();try{document.execCommand('copy');}catch(e){}return done();});}
+  box.select();try{document.execCommand('copy');}catch(e){}
+  return Promise.resolve(done());
+}
+document.getElementById('wbCompose').addEventListener('click',function(){composeUpdate();note.textContent='Update ready below — copy it when you like.';});
+document.getElementById('wbCopy').addEventListener('click',function(){copyUpdate();});
+render();composeUpdate();
+window.__wb={product:'sharperstandard',features:{setStatus:setStatus,composeUpdate:composeUpdate,copyUpdate:copyUpdate,photoCount:photoInfo},state:function(){return{step:st.step,status:STEPS[st.step],photos:photoInfo(),update:box.value,key:KEY};}};
+})();
+</script>
+
+<style id="tilt-style-sharperstandard">
+/* Item 20 — Tilt-Around Room Box: layered parallax on the chosen room's
+   diorama. Back layer = the illustration itself, mid layer = the room
+   pieces, front layers = a soft light gradient + vignette overlays.
+   An honest flat-illustration tilt effect — never claimed as 3D.
+   Driven by CSS vars --tilt-x / --tilt-y in [-1,1]; JS below only runs
+   when the user has NOT asked for reduced motion. */
+#bv-diorama{position:relative}
+#bv-diorama svg{display:block}
+#bv-diorama.tilt-on svg{transform:translate(calc(var(--tilt-x,0)*3px),calc(var(--tilt-y,0)*2px))}
+#bv-diorama .tilt-mid-g{transform:translate(calc(var(--tilt-x,0)*7px),calc(var(--tilt-y,0)*5px))}
+.tilt-layer{position:absolute;inset:0;pointer-events:none;border-radius:10px}
+.tilt-mid{background:radial-gradient(ellipse 70% 55% at 32% 26%,rgba(255,255,255,.55),rgba(255,255,255,0) 70%);mix-blend-mode:soft-light;transform:translate(calc(var(--tilt-x,0)*-6px),calc(var(--tilt-y,0)*-4px))}
+.tilt-front{background:radial-gradient(ellipse 92% 92% at 50% 45%,rgba(0,0,0,0) 55%,rgba(43,32,16,.20) 100%),linear-gradient(115deg,rgba(255,255,255,.14),rgba(255,255,255,0) 45%);transform:translate(calc(var(--tilt-x,0)*-11px),calc(var(--tilt-y,0)*-7px))}
+#bv-diorama.tilt-on svg,#bv-diorama .tilt-mid-g,#bv-diorama .tilt-mid,#bv-diorama .tilt-front{transition:transform .25s ease-out}
+.tilt-note{font-size:.88rem;color:#4c554b;text-align:center;margin:6px auto 0;max-width:560px}
+@media (prefers-reduced-motion: reduce){#bv-diorama svg,#bv-diorama .tilt-mid-g,.tilt-mid,.tilt-front{transform:none;transition:none}}
+</style>
+<script id="tilt-script-sharperstandard">
+(function(){
+"use strict";
+/* Reduced motion: no tilt at all — no listeners, no layers. */
+if(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+var dio=document.getElementById("bv-diorama");
+var card=document.getElementById("bv-diorama-card");
+if(!dio||!card)return;
+var SVGNS="http://www.w3.org/2000/svg";
+/* Wrap the room pieces (furniture) in one mid-layer group. The diorama
+   is re-rendered on room/style change, so re-wrap whenever it changes. */
+function wrapPieces(){
+  var svg=dio.querySelector("svg"); if(!svg)return;
+  var pieces=[].slice.call(svg.querySelectorAll(".bv-piece"));
+  if(!pieces.length)return;
+  if(pieces[0].parentNode&&pieces[0].parentNode.classList&&pieces[0].parentNode.classList.contains("tilt-mid-g"))return;
+  var g=document.createElementNS(SVGNS,"g"); g.setAttribute("class","tilt-mid-g");
+  pieces[0].parentNode.insertBefore(g,pieces[0]);
+  pieces.forEach(function(p){g.appendChild(p);});
+}
+wrapPieces();
+if(window.MutationObserver){var mo=new MutationObserver(function(){wrapPieces();});mo.observe(dio,{childList:true,subtree:true});}
+/* Front layers: soft light (mid-front) + vignette/sheen (front). */
+var mid=document.createElement("div");mid.className="tilt-layer tilt-mid";mid.setAttribute("aria-hidden","true");
+var front=document.createElement("div");front.className="tilt-layer tilt-front";front.setAttribute("aria-hidden","true");
+dio.appendChild(mid);dio.appendChild(front);
+/* Honest label for the effect. */
+var note=document.createElement("p");note.className="tilt-note";
+note.textContent="Move your cursor \u2014 or tilt your phone \u2014 and the little room shifts in layers. It is a flat illustration with a tilt effect, not a 3D model.";
+var temp=document.getElementById("bv-temp-label");
+if(temp&&temp.parentNode)temp.parentNode.insertBefore(note,temp.nextSibling);else card.appendChild(note);
+function clamp(v){return Math.max(-1,Math.min(1,v));}
+function setTilt(x,y){dio.style.setProperty("--tilt-x",clamp(x).toFixed(3));dio.style.setProperty("--tilt-y",clamp(y).toFixed(3));dio.classList.add("tilt-on");}
+card.addEventListener("pointermove",function(e){
+  var r=card.getBoundingClientRect(); if(!r.width||!r.height)return;
+  setTilt(((e.clientX-r.left)/r.width-.5)*2,((e.clientY-r.top)/r.height-.5)*2);
+});
+card.addEventListener("pointerleave",function(){setTilt(0,0);});
+function onOrient(e){
+  if(e.gamma==null||e.beta==null)return;
+  setTilt(clamp(e.gamma/25),clamp((e.beta-45)/25));
+}
+if(window.DeviceOrientationEvent){
+  if(typeof DeviceOrientationEvent.requestPermission==="function"){
+    /* iOS: permission must come from a user gesture — ask once, on tap. */
+    card.addEventListener("click",function ask(){
+      card.removeEventListener("click",ask);
+      DeviceOrientationEvent.requestPermission().then(function(res){
+        if(res==="granted")window.addEventListener("deviceorientation",onOrient);
+      }).catch(function(){});
+    });
+  }else{
+    window.addEventListener("deviceorientation",onOrient);
+  }
+}
+window.__tiltSharper={set:setTilt,marker:"#bv-diorama"};
+})();
+</script>
+
+
+<style id="lap-style-sharperstandard">
+/* Weekend Lap (Idea 15) — additive: a 3-stop path (Measure / Clear / Place)
+   laid across the room diorama area. Checks persist in a NEW key only. */
+.lap-wrap{max-width:1060px;margin:0 auto;padding:8px 24px 24px}
+.lap-card{background:var(--card,#fff);border:1px solid var(--line,#ddd);border-radius:16px;padding:24px;box-shadow:var(--shadow,0 2px 10px rgba(0,0,0,.06))}
+.lap-card h2{margin:0 0 8px}
+.lap-card p{margin:0 0 12px}
+.lap-path{position:relative;margin:24px 8px 8px}
+.lap-track{height:8px;border-radius:999px;background:rgba(127,127,127,.25)}
+.lap-fillbar{height:8px;border-radius:999px;background:#0e5a50;width:0;transition:width .4s ease}
+.lap-stops{display:flex;justify-content:space-between;gap:12px;margin-top:12px;flex-wrap:wrap}
+.lap-stop{display:flex;align-items:center;gap:8px;font-weight:700;cursor:pointer;padding:8px 12px;border:1px solid var(--line,#ddd);border-radius:999px;min-height:44px;background:transparent}
+.lap-stop input{width:20px;height:20px;accent-color:#0e5a50;cursor:pointer}
+.lap-stop.done{border-color:#0e5a50;color:#0e5a50}
+.lap-note{margin:12px 0 0;font-size:.92rem;min-height:1.3em}
+.lap-done-banner{display:none;margin:16px 0 0;padding:12px 16px;border-radius:12px;background:#0e5a50;color:#fff;font-weight:800}
+.lap-done-banner.on{display:block}
+</style>
+<script id="lap-script-sharperstandard">
+/* Weekend Lap — ADDITIVE ONLY. The weekend project becomes a 3-stop lap
+   (Measure / Clear / Place) shown as a small path anchored to the room
+   diorama section. Each stop is checkable in any order; checking all three
+   finishes the lap and marks the project done — finishing is the finish
+   line, there is no deadline. State: NEW localStorage key
+   'sharperstandard.lap.v1' = { checks: [bool,bool,bool], done, doneAt }.
+   No existing key, price or order content is touched. */
+(function(){
+  "use strict";
+  var KEY = "sharperstandard.lap.v1";
+  var STOPS = ["Measure", "Clear", "Place"];
+  function load(){ try{ var v = JSON.parse(localStorage.getItem(KEY) || "null"); if(v && v.checks && v.checks.length === 3) return v; }catch(e){} return { checks: [false, false, false], done: false, doneAt: null }; }
+  function save(v){ try{ localStorage.setItem(KEY, JSON.stringify(v)); }catch(e){} }
+  var st = load();
+  var sec = document.createElement("section");
+  sec.className = "lap-wrap"; sec.id = "ss-weekend-lap";
+  sec.innerHTML = '<div class="lap-card"><h2>The Weekend Lap</h2>'
+    + '<p>One room, one weekend project, three stops. Work the lap across the room above — measure it, clear it, place the pieces. There is no deadline: the lap is done when you finish it.</p>'
+    + '<div class="lap-path" aria-hidden="true"><div class="lap-track"><div class="lap-fillbar" id="ssLapFill"></div></div></div>'
+    + '<div class="lap-stops" role="group" aria-label="Weekend lap stops">'
+    + STOPS.map(function(n,i){ return '<label class="lap-stop" data-ss-lap-stop="'+i+'"><input type="checkbox" data-ss-lap-check="'+i+'"> '+n+'</label>'; }).join("")
+    + '</div>'
+    + '<p class="lap-note" id="ssLapNote" role="status"></p>'
+    + '<p class="lap-done-banner" id="ssLapDone">Weekend lap finished — project done. Nice work.</p></div>';
+  var dio = document.getElementById("bv-diorama-section");
+  if(dio && dio.parentNode){ dio.parentNode.insertBefore(sec, dio.nextSibling); }
+  else { document.body.appendChild(sec); }
+  var fill = sec.querySelector("#ssLapFill"), note = sec.querySelector("#ssLapNote"), banner = sec.querySelector("#ssLapDone");
+  var boxes = sec.querySelectorAll("[data-ss-lap-check]");
+  function render(){
+    var n = st.checks.filter(Boolean).length;
+    fill.style.width = Math.round(n/3*100) + "%";
+    boxes.forEach(function(b,i){ b.checked = !!st.checks[i]; b.closest(".lap-stop").classList.toggle("done", !!st.checks[i]); });
+    banner.classList.toggle("on", !!st.done);
+    note.textContent = st.done
+      ? "All three stops checked — the lap is finished and the project is marked done."
+      : (n === 0 ? "No stops checked yet — start with Measure whenever you are ready." : n + " of 3 stops checked. " + (3-n) + " to go — in your own time.");
+  }
+  function setStop(i, on){
+    i = parseInt(i, 10); if(isNaN(i) || i < 0 || i > 2) return { ok: false, reason: "bad-stop" };
+    st.checks[i] = !!on;
+    var wasDone = st.done;
+    st.done = st.checks.every(Boolean);
+    if(st.done && !wasDone) st.doneAt = new Date().toISOString();
+    if(!st.done) st.doneAt = null;
+    save(st); render();
+    return { ok: true, stop: STOPS[i], checked: st.checks[i], done: st.done };
+  }
+  boxes.forEach(function(b){ b.addEventListener("change", function(){ setStop(b.getAttribute("data-ss-lap-check"), b.checked); }); });
+  render();
+  window.__ssLap = { key: KEY, stops: STOPS.slice(), setStop: setStop, state: function(){ return { checks: st.checks.slice(), done: st.done, doneAt: st.doneAt, key: KEY }; } };
+})();
+</script>
+
+
+<style id="sspz-style">
+.sspz-wrap{max-width:1060px;margin:0 auto;padding:8px 24px 24px}
+.sspz-card{background:var(--card,#fff);border:1px solid var(--line,#ddd);border-radius:16px;padding:24px;box-shadow:var(--shadow,0 2px 10px rgba(0,0,0,.06))}
+.sspz-card h2{margin:0 0 8px;font-size:1.5rem}
+.sspz-card p{margin:0 0 12px;font-size:1.05rem;line-height:1.55}
+.sspz-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;max-width:560px}
+.sspz-tile{border-radius:10px;overflow:hidden;line-height:0}
+.sspz-labels{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;font-size:1rem;font-weight:700}
+.sspz-labels span{padding:8px 14px;border:1px solid var(--line,#ddd);border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.sspz-labels span.on{border-color:#0e5a50;color:#0e5a50}
+.sspz-note{margin:12px 0 0;font-size:1rem;min-height:1.3em}
+.sspz-done{display:none;margin:16px 0 0;padding:12px 16px;border-radius:12px;background:#0e5a50;color:#fff;font-weight:800;font-size:1.05rem}
+.sspz-done.on{display:block}
+</style>
+<script id="sspz-script">
+/* Dec 8 — Weekend Project Picture-in-Pieces (additive only). The weekend
+   project card reveals as a 6-piece picture: each prep step checked off in
+   the existing Weekend Lap checklist (sharperstandard.lap.v1, read
+   READ-ONLY by polling) reveals two pieces. Complete picture = ready to
+   start. Bookkeeping: NEW key sharperstandard.dec8.pieces.v1 only; the lap
+   key is never written by this module. */
+(function(){
+"use strict";
+var LAP_KEY="sharperstandard.lap.v1", KEY="sharperstandard.dec8.pieces.v1";
+var STOPS=["Measure","Clear","Place"];
+function lapChecks(){ try{ var v=JSON.parse(localStorage.getItem(LAP_KEY)||"null"); if(v&&v.checks&&v.checks.length===3) return v.checks.map(Boolean); }catch(e){} return [false,false,false]; }
+function load(){ try{ var v=JSON.parse(localStorage.getItem(KEY)||"null"); if(v&&typeof v.seen==="number") return v; }catch(e){} return {seen:0}; }
+function save(v){ try{ localStorage.setItem(KEY,JSON.stringify(v)); }catch(e){} }
+var st=load();
+var INNER='<rect width="600" height="400" fill="#EAF3F1"/>'
+ +'<rect x="0" y="300" width="600" height="100" fill="#D8C7A8"/>'
+ +'<rect x="60" y="60" width="150" height="150" fill="#BFE3F2" stroke="#0e5a50" stroke-width="6"/>'
+ +'<line x1="135" y1="60" x2="135" y2="210" stroke="#0e5a50" stroke-width="6"/><line x1="60" y1="135" x2="210" y2="135" stroke="#0e5a50" stroke-width="6"/>'
+ +'<circle cx="330" cy="92" r="30" fill="#F2B33D"/>'
+ +'<rect x="290" y="130" width="180" height="26" rx="10" fill="#8A6D3B"/>'
+ +'<rect x="306" y="156" width="150" height="90" rx="14" fill="#0e5a50"/>'
+ +'<rect x="290" y="216" width="182" height="30" rx="12" fill="#0B4F4A"/>'
+ +'<rect x="486" y="150" width="14" height="120" fill="#8A6D3B"/><path d="M470 150 Q493 96 516 150 Z" fill="#E4573D"/>'
+ +'<circle cx="120" cy="262" r="26" fill="#5FA85F"/><rect x="96" y="282" width="48" height="26" rx="6" fill="#C94F6D"/>'
+ +'<ellipse cx="330" cy="330" rx="190" ry="22" fill="#E9A820" opacity="0.55"/>';
+function tileSVG(i, revealed){
+  var col=i%3, row=Math.floor(i/3);
+  if(!revealed) return '<svg viewBox="0 0 200 200" width="100%" style="display:block" aria-hidden="true"><rect width="200" height="200" fill="#EFE9DC"/><text x="100" y="116" text-anchor="middle" font-size="52" font-weight="800" fill="#B49B6A" font-family="system-ui,sans-serif">'+(i+1)+'</text></svg>';
+  return '<svg viewBox="'+(col*200)+' '+(row*200)+' 200 200" width="100%" style="display:block" aria-hidden="true">'+INNER+'</svg>';
+}
+var sec=document.createElement("section"); sec.className="sspz-wrap"; sec.id="sspzPicture";
+sec.setAttribute("aria-label","Weekend project picture in pieces");
+sec.innerHTML='<div class="sspz-card"><h2>\uD83E\uDDE9 The Project Picture</h2>'
+ +'<p>Your weekend project, revealed piece by piece. Each prep step you check off on the Weekend Lap above reveals two pieces of the finished room \u2014 when the picture is whole, you are ready to start.</p>'
+ +'<div class="sspz-grid" id="sspzGrid" role="img" aria-label="A finished-room picture revealed in six pieces"></div>'
+ +'<div class="sspz-labels" id="sspzLabels">'
+ +STOPS.map(function(n,i){ return '<span data-sspz-stop="'+i+'">'+n+' \u2014 pieces '+(i*2+1)+"\u2013"+(i*2+2)+'</span>'; }).join("")+'</div>'
+ +'<p class="sspz-note" id="sspzNote" role="status"></p>'
+ +'<p class="sspz-done" id="sspzDone">Picture complete \u2014 you are ready to start the project. \uD83C\uDF89</p></div>';
+var lap=document.getElementById("ss-weekend-lap");
+if(lap&&lap.parentNode) lap.parentNode.insertBefore(sec, lap.nextSibling);
+else { var dio=document.getElementById("bv-diorama-section"); if(dio&&dio.parentNode) dio.parentNode.insertBefore(sec, dio.nextSibling); else document.body.appendChild(sec); }
+var grid=sec.querySelector("#sspzGrid"), note=sec.querySelector("#sspzNote"), doneEl=sec.querySelector("#sspzDone");
+function render(){
+  var checks=lapChecks();
+  var pieces=checks.reduce(function(a,c){ return a+(c?2:0); },0);
+  var html=""; for(var i=0;i<6;i++) html+='<div class="sspz-tile">'+tileSVG(i, i<pieces)+'</div>';
+  grid.innerHTML=html;
+  sec.querySelectorAll("[data-sspz-stop]").forEach(function(s,i){ s.classList.toggle("on", !!checks[i]); });
+  note.textContent = pieces>=6 ? "All 6 pieces revealed." : (pieces===0 ? "No pieces yet \u2014 check off a prep step on the Weekend Lap above to reveal the first two." : pieces+" of 6 pieces revealed.");
+  doneEl.classList.toggle("on", pieces>=6);
+  if(pieces>st.seen){ st.seen=pieces; save(st); }
+  return pieces;
+}
+render();
+setInterval(render,1000);
+window.addEventListener("storage",function(e){ if(e.key===LAP_KEY) render(); });
+window.__sspz={key:KEY,pieces:render,lapChecks:lapChecks};
+})();
+</script>
+
+<!-- DEC9 sharperstandard -->
+<style>
+#dec9ssPctRow{display:flex;align-items:baseline;gap:12px;margin-top:14px;flex-wrap:wrap}
+#dec9ssPct{font-size:2.4rem;font-weight:900;color:#0e5a50;line-height:1}
+#dec9ssPctLbl{font-size:1.05rem;font-weight:700}
+@keyframes dec9ssLand{0%{transform:translateY(-26px) scale(1.07);opacity:.4}45%{transform:translateY(3px) scale(.985);opacity:1}68%{transform:translateY(-7px) scale(1.02)}100%{transform:translateY(0) scale(1);opacity:1}}
+#sspzPicture.dec9ss-celebrating .sspz-tile{animation:dec9ssLand .85s cubic-bezier(.34,1.4,.64,1) both}
+#sspzPicture.dec9ss-celebrating .sspz-tile:nth-child(2){animation-delay:.11s}
+#sspzPicture.dec9ss-celebrating .sspz-tile:nth-child(3){animation-delay:.22s}
+#sspzPicture.dec9ss-celebrating .sspz-tile:nth-child(4){animation-delay:.33s}
+#sspzPicture.dec9ss-celebrating .sspz-tile:nth-child(5){animation-delay:.44s}
+#sspzPicture.dec9ss-celebrating .sspz-tile:nth-child(6){animation-delay:.55s}
+.sspz-tile.dec9ss-land{animation:dec9ssLand .85s cubic-bezier(.34,1.4,.64,1) both}
+@media (prefers-reduced-motion: reduce){.sspz-tile.dec9ss-land{animation:none}}
+</style>
+<script>
+(function(){
+"use strict";
+if(window.__dec9ss) return;
+var KEY='sharperstandard.dec9.juice.v1';
+function load(){ try{ var v=JSON.parse(localStorage.getItem(KEY)||'null'); if(v&&typeof v==='object') return v; }catch(e){} return {celebrated:false, lastPieces:0}; }
+function save(s){ try{ localStorage.setItem(KEY, JSON.stringify(s)); }catch(e){} }
+var st=load();
+var sec=document.getElementById('sspzPicture'); if(!sec) return;
+var card=sec.querySelector('.sspz-card')||sec;
+var row=document.createElement('div'); row.id='dec9ssPctRow';
+row.innerHTML='<span id="dec9ssPct">0%</span><span id="dec9ssPctLbl">of the room picture revealed</span>';
+var note=document.getElementById('sspzNote');
+if(note&&note.parentNode) note.parentNode.insertBefore(row, note.nextSibling); else card.appendChild(row);
+var pctEl=document.getElementById('dec9ssPct');
+var displayed=null, rafId=null;
+function exactPct(pieces){ return Math.round(pieces*1000/6)/10; }
+function fmt(v){ return (Math.round(v*10)/10).toString().replace(/\.0$/,'')+'%'; }
+function rollTo(target){
+  var from=(displayed===null? 0 : displayed); displayed=target;
+  if(rafId) cancelAnimationFrame(rafId);
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches || from===target){ pctEl.textContent=fmt(target); return; }
+  var t0=null;
+  function step(ts){ if(!t0) t0=ts; var k=Math.min(1,(ts-t0)/700); var eased=1-Math.pow(1-k,3); pctEl.textContent=fmt(from+(target-from)*eased); if(k<1) rafId=requestAnimationFrame(step); else pctEl.textContent=fmt(target); }
+  rafId=requestAnimationFrame(step);
+}
+var actx=null;
+function tick(delay, freq){
+  try{
+    var muted=false; try{ muted=localStorage.getItem('appsfx.muted')==='1'; }catch(e){}
+    if(muted) return;
+    if(!actx){ var AC=window.AudioContext||window.webkitAudioContext; if(!AC) return; actx=new AC(); }
+    if(actx.state==='suspended') actx.resume();
+    var t=actx.currentTime+delay;
+    var o=actx.createOscillator(), g=actx.createGain();
+    o.type='sine'; o.frequency.setValueAtTime(freq, t);
+    g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.06, t+0.02); g.gain.exponentialRampToValueAtTime(0.0001, t+0.22);
+    o.connect(g); g.connect(actx.destination); o.start(t); o.stop(t+0.26);
+  }catch(e){}
+}
+function celebrate(){
+  var tiles=sec.querySelectorAll('.sspz-tile');
+  sec.classList.remove('dec9ss-celebrating'); void sec.offsetWidth;
+  sec.classList.add('dec9ss-celebrating');
+  tiles.forEach(function(tile, i){ tick(0.11*i, 720+i*60); });
+  tick(0.11*tiles.length+0.05, 1180);
+  setTimeout(function(){ sec.classList.remove('dec9ss-celebrating'); }, 2400);
+}
+function piecesNow(){
+  if(window.__sspz&&typeof window.__sspz.pieces==='function'){ try{ return window.__sspz.pieces(); }catch(e){} }
+  return sec.querySelectorAll('.sspz-labels span.on').length*2;
+}
+var first=true;
+function poll(){
+  var p=piecesNow(); if(typeof p!=='number'||isNaN(p)) return;
+  p=Math.max(0, Math.min(6, p));
+  var target=exactPct(p);
+  if(first){ displayed=target; pctEl.textContent=fmt(target); first=false; if(p<6){ st.celebrated=false; st.lastPieces=p; save(st); } return; }
+  rollTo(target);
+  if(p>=6 && !st.celebrated){ st.celebrated=true; st.lastPieces=p; save(st); celebrate(); }
+  if(p<6 && st.celebrated){ st.celebrated=false; st.lastPieces=p; save(st); }
+}
+poll(); setInterval(poll, 700);
+window.__dec9ss={key:KEY, pieces:piecesNow, pct:function(){return pctEl.textContent;}, celebrate:celebrate};
+})();
+</script>
+<!-- /DEC9 sharperstandard -->
+
+
+<!-- DEC10 sharperstandard additive module -->
+<style id="dec10-style-sharperstandard">
+.dec10ss{max-width:880px;margin:26px auto;background:var(--paper,#fff);border:1px solid var(--line,#ddd);border-radius:20px;box-shadow:var(--shadow,0 8px 24px rgba(0,0,0,.08));padding:24px 26px;text-align:left}
+.dec10ss h3{margin:0 0 6px;font-size:1.3rem}
+.dec10ss p{margin:0 0 12px;opacity:.85}
+.dec10ss .dec10ss-step{border:1.5px solid rgba(127,127,127,.3);border-radius:14px;padding:16px 18px;margin-top:12px}
+.dec10ss .dec10ss-step1{border-color:#B07E1E;border-width:2.5px;background:rgba(233,162,59,.08)}
+.dec10ss .dec10ss-tag{display:inline-block;font-weight:900;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;background:#B07E1E;color:#fff;border-radius:999px;padding:3px 10px;margin-bottom:8px}
+.dec10ss .dec10ss-step h4{margin:0 0 6px;font-size:1.1rem}
+.dec10ss details.dec10ss-step summary{cursor:pointer;font-weight:900;font-size:1.05rem;min-height:44px;display:flex;align-items:center}
+.dec10ss .dec10ss-prices{list-style:none;margin:10px 0 0;padding:0}
+.dec10ss .dec10ss-prices li{padding:7px 0;border-top:1.5px dashed rgba(127,127,127,.35);display:flex;justify-content:space-between;gap:12px}
+.dec10ss .dec10ss-note{font-size:.88rem;opacity:.7;margin-top:14px}
+</style>
+<script id="dec10-script-sharperstandard">
+(function(){
+"use strict";
+if(window.__dec10sharper)return; window.__dec10sharper=1;
+var KEY="sharperstandard.dec10.roadmap.v1";
+function save(o){try{localStorage.setItem(KEY,JSON.stringify(o));}catch(e){}}
+function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+function build(){
+  if(document.getElementById("dec10ssPanel"))return;
+  // Read the page's OWN existing How-it-works steps and Room Menu prices — nothing invented, nothing repriced.
+  var steps=[];
+  document.querySelectorAll(".steps .step").forEach(function(st){
+    var h=st.querySelector("h3"), p=st.querySelector("p");
+    // Only the kit steps (under the How-it-works heading), not the before/after/card strip.
+    if(h&&/pick your|watch it/i.test(h.textContent)) steps.push({title:h.textContent.trim(),detail:p?p.textContent.trim():""});
+  });
+  if(steps.length<3)return; // Page structure not as expected — stay out of the way.
+  var rooms=[];
+  document.querySelectorAll(".menu-grid .room").forEach(function(r){
+    var txt=r.textContent.replace(/\s+/g," ");
+    var m=txt.match(/\$(\d+)/);
+    var nameEl=r.querySelector("h3");
+    if(m)rooms.push({name:nameEl?nameEl.textContent.trim():"Room",price:"$"+m[1]});
+  });
+  var sec=document.createElement("section");
+  sec.className="dec10ss"; sec.id="dec10ssPanel"; sec.setAttribute("data-dec10","room-roadmap");
+  var s1=steps[0];
+  var priceList=rooms.length?('<ul class="dec10ss-prices">'+rooms.map(function(r){return '<li><span>'+esc(r.name)+'</span><b>'+esc(r.price)+'</b></li>';}).join("")+'</ul><p style="margin-top:8px">One flat price per room, exactly as listed in the Room Menu below \u2014 the price never changes with your answers.</p>'):"";
+  sec.innerHTML='<h3>\uD83E\uDDED Your room, as a calm 3-step roadmap</h3>'
+    +'<p>The same three steps as \u201CHow it works\u201D above \u2014 just laid out so only the first step asks for your attention. One room, one step at a time.</p>'
+    +'<div class="dec10ss-step dec10ss-step1"><span class="dec10ss-tag">Step 1 \u00B7 Start here</span><h4>'+esc(s1.title)+'</h4><p>'+esc(s1.detail)+'</p>'+priceList+'</div>'
+    +steps.slice(1).map(function(s,i){
+      return '<details class="dec10ss-step"><summary>Step '+(i+2)+' \u00B7 '+esc(s.title.replace(/^\d+\.\s*/,""))+' \u2014 tap to see</summary><p style="margin-top:8px">'+esc(s.detail)+'</p></details>';
+    }).join("")
+    +'<p class="dec10ss-note">Roadmap only: titles, details, and prices are read live from this page\u2019s own How-it-works and Room Menu sections, so what you see here always matches the page. Nothing here changes a price or the order form.</p>';
+  var how=document.getElementById("ux-how");
+  var host=how?how.closest("section"):null;
+  if(host&&host.parentNode)host.parentNode.insertBefore(sec,host.nextSibling);else document.body.appendChild(sec);
+  sec.querySelectorAll("details").forEach(function(d){ d.addEventListener("toggle",function(){ if(d.open)save({lastOpened:d.querySelector("summary").textContent.trim(),at:new Date().toISOString()}); }); });
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",build);else build();
+})();
+</script>
+
+<!-- TWOROADS sharperstandard: Idea #13 Two Roads Room (additive only) -->
+<style id="tworoads-style-sharperstandard">
+.trss-fork{border:2px solid var(--teal,#0E5A50);border-radius:14px;padding:12px 14px;margin:0 0 12px;background:#FFFDF8;text-align:left}
+.trss-fork h5{margin:0 0 4px;color:var(--teal-dark,#0B3D36);font-size:1rem}
+.trss-fork p{margin:0 0 10px;font-size:.9rem}
+.trss-roads{display:flex;gap:8px;flex-wrap:wrap}
+.trss-road{flex:1 1 130px;font:inherit;cursor:pointer;border:1.5px solid var(--teal,#0E5A50);background:#fff;color:var(--teal-dark,#0B3D36);border-radius:12px;padding:10px 12px;min-height:48px;font-weight:800;text-align:left}
+.trss-road span{display:block;font-weight:600;font-size:.85rem;margin-top:2px}
+.trss-road[aria-pressed="true"]{background:var(--teal,#0E5A50);color:#fff}
+.trss-detail{border:1.5px dashed rgba(14,90,80,.5);border-radius:12px;padding:12px 14px;margin:0 0 12px;text-align:left;background:#fff}
+.trss-detail h6{margin:0 0 6px;font-size:.95rem;color:var(--teal-dark,#0B3D36)}
+.trss-detail p{margin:0 0 6px;font-size:.92rem}
+.trss-detail ul{margin:6px 0 0 18px;font-size:.92rem;line-height:1.5}
+.trss-swatch{display:inline-block;width:14px;height:14px;border-radius:50%;border:1px solid rgba(0,0,0,.25);vertical-align:-2px;margin-right:5px}
+</style>
+<script id="tworoads-script-sharperstandard">
+(function(){
+"use strict";
+if(window.__tworoadsSharper)return;
+var KEY="sharperstandard.tworoads.v1";
+function load(){try{var o=JSON.parse(localStorage.getItem(KEY)||"null");if(o&&typeof o==="object")return o;}catch(e){}return{};}
+function save(o){try{localStorage.setItem(KEY,JSON.stringify(o));}catch(e){}}
+function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+/* Two complete directions per room: palette, item set, and mood. Item sets
+   build on each room's own menu/box descriptions on this page. */
+var ROADS={
+ "Bathroom":{
+  light:{label:"Light Road",palette:["#FFFFFF","#EAF4F1","#CDE6DD","#F2D492"],paletteNames:"White, pale aqua, sea-glass and a touch of gold",mood:"Bright, airy, spa-morning \u2014 the room feels bigger and freshly cleaned.",items:["Crisp white plush bath mat set","White washcloths + towel set, rolled spa-style","Sheer white shower curtain + brushed hooks","Clear glass soap dispenser + white tray set","Citrus-and-eucalyptus toiletries starter set","White pillar candle, in a citrus scent family","One small botanical wall decor piece, pale frame","The placement card \u2014 where it all goes"]},
+  cosy:{label:"Cosy Road",palette:["#F3E3C2","#C98F4E","#7A4A2B","#3E4A3A"],paletteNames:"Warm cream, amber, walnut and deep olive",mood:"Warm, layered, evening-spa \u2014 the room feels tucked-in and calm.",items:["Deep-pile bath mat set in warm cream","Amber-and-cream washcloths + towel set, folded thick","Textured linen-look shower curtain + dark bronze hooks","Amber glass soap dispenser + wooden tray set","Honey-and-vanilla toiletries starter set","Amber candle, in a warm vanilla scent family","One small wall decor piece, walnut frame","The placement card \u2014 where it all goes"]}},
+ "Entryway":{
+  light:{label:"Light Road",palette:["#FFFFFF","#EDEBE4","#BFD8CF","#D9A441"],paletteNames:"White, stone, soft sage and brass",mood:"Bright, airy first impression \u2014 open, ordered, welcoming.",items:["Pale woven runner","White ceramic vase with olive branches","Round mirror with a slim brass frame","Light woven landing basket + pale tray"]},
+  cosy:{label:"Cosy Road",palette:["#EFDDBE","#B4713B","#5C3A21","#6B7250"],paletteNames:"Warm sand, terracotta, walnut and olive",mood:"Warm, layered first impression \u2014 gathered and lived-in, in a good way.",items:["Deep-toned woven runner with a warm border","Terracotta vase with dried branches","Round rattan mirror","Dark woven landing basket + wooden tray"]}},
+ "Kitchen":{
+  light:{label:"Light Road",palette:["#FFFFFF","#EEF3EC","#A8C3A0","#E8DCC0"],paletteNames:"White, soft herb green and pale oak",mood:"Bright, airy and wiped-clean \u2014 counters feel wide open.",items:["White linen towels with a green stripe","Pale wooden boards, leaned as a backdrop","Potted herb in a white pot","Light ceramic utensil crock"]},
+  cosy:{label:"Cosy Road",palette:["#F0DFC0","#A85B2A","#4A3220","#7A2E22"],paletteNames:"Cream, copper, dark wood and brick red",mood:"Warm, layered and gathered-round \u2014 a kitchen that feels cooked in.",items:["Cream linen towels with a brick-red stripe","Dark wooden boards, leaned as a backdrop","Potted herb in a terracotta pot","Copper-toned utensil crock"]}},
+ "Home Office":{
+  light:{label:"Light Road",palette:["#FFFFFF","#E9EEF2","#B9CBD8","#F2D492"],paletteNames:"White, pale grey-blue and light oak",mood:"Bright, airy focus \u2014 a clear desk and a clear head.",items:["Pale clay lamp with a white shade","Light floating shelves with books and pottery","White desk organizer set","Pale upholstered chair cushion and throw"]},
+  cosy:{label:"Cosy Road",palette:["#EBD9B8","#8A5A33","#33402F","#7A3B2E"],paletteNames:"Parchment, walnut, forest and rust",mood:"Warm, layered focus \u2014 a study corner that feels settled and quiet.",items:["Warm clay lamp with a cream shade","Walnut floating shelves with books and pottery","Leather-look desk organizer set","Rust-toned chair cushion and knit throw"]}},
+ "Bedroom":{
+  light:{label:"Light Road",palette:["#FFFFFF","#F1EDE3","#CFC8B8","#DDE8E2"],paletteNames:"White, ivory, pale taupe and soft sage",mood:"Bright, airy exhale \u2014 hotel-crisp and calm.",items:["Crisp white-and-ivory layered bedding","Pale knit throw across the foot","Ceramic lamp with a white shade","Framed neutral art, pale frames"]},
+  cosy:{label:"Cosy Road",palette:["#EFDDBE","#B07E4F","#5F4630","#8A4B3A"],paletteNames:"Warm cream, caramel, walnut and clay",mood:"Warm, layered exhale \u2014 tucked-in, soft lamplight, end of day.",items:["Cream-and-caramel layered bedding with a duvet layer","Chunky knit throw in a warm clay tone","Ceramic lamp with a warm cream shade","Framed neutral art, walnut frames"]}},
+ "Master Bedroom":{
+  light:{label:"Light Road",palette:["#FFFFFF","#F1EDE3","#CFC8B8","#DDE8E2"],paletteNames:"White, ivory, pale taupe and soft sage",mood:"Bright, airy and grand \u2014 the suite feels like a boutique hotel.",items:["King-scale white-and-ivory bedding with a duvet layer","Pale cushions, stacked symmetrically","Both bedside tables styled light: ceramic lamps, white shades","Pale knit throw across the foot"]},
+  cosy:{label:"Cosy Road",palette:["#EFDDBE","#B07E4F","#5F4630","#8A4B3A"],paletteNames:"Warm cream, caramel, walnut and clay",mood:"Warm, layered and grand \u2014 the suite feels like a retreat at dusk.",items:["King-scale cream-and-caramel bedding with a duvet layer","Warm clay and caramel cushions, stacked symmetrically","Both bedside tables styled warm: ceramic lamps, cream shades","Chunky knit throw across the foot"]}}
+};
+function roadsFor(name){return ROADS[name]||{
+  light:{label:"Light Road",palette:["#FFFFFF","#EDEBE4","#BFD8CF","#D9A441"],paletteNames:"White, stone and soft sage",mood:"Bright, airy and open.",items:["Light-toned soft goods set","Pale decor accents","The placement card \u2014 where it all goes"]},
+  cosy:{label:"Cosy Road",palette:["#EFDDBE","#B4713B","#5C3A21","#6B7250"],paletteNames:"Warm cream, terracotta and walnut",mood:"Warm, layered and gathered.",items:["Warm-toned soft goods set","Deep-toned decor accents","The placement card \u2014 where it all goes"]}};}
+var state=load();
+function detailHTML(roomName,road){
+  var set=roadsFor(roomName)[road]; if(!set)return "";
+  return '<h6>'+esc(set.label)+' \u2014 '+esc(roomName)+'</h6>'
+    +'<p><b>Palette:</b> '+set.palette.map(function(c){return '<span class="trss-swatch" style="background:'+c+'"></span>';}).join("")+esc(set.paletteNames)+'</p>'
+    +'<p><b>Mood:</b> '+esc(set.mood)+'</p>'
+    +'<p><b>In this road\u2019s set:</b></p><ul>'+set.items.map(function(i){return '<li>'+esc(i)+'</li>';}).join("")+'</ul>';
+}
+function renderCard(card){
+  var nameEl=card.querySelector("h3"); var roomName=nameEl?nameEl.textContent.trim():"Room";
+  var detail=card.querySelector(".trss-detail");
+  card.querySelectorAll(".trss-road").forEach(function(b){b.setAttribute("aria-pressed",state[roomName]===b.getAttribute("data-trss-road")?"true":"false");});
+  card.setAttribute("data-trss-road-chosen",state[roomName]||"");
+  if(detail){
+    if(state[roomName]){detail.hidden=false;detail.innerHTML=detailHTML(roomName,state[roomName]);}
+    else{detail.hidden=true;detail.innerHTML="";}
+  }
+  if(roomName==="Bathroom")renderBox();
+}
+function choose(roomName,road){
+  if(road!=="light"&&road!=="cosy")return null;
+  state[roomName]=road; save(state);
+  document.querySelectorAll(".menu-grid .room").forEach(function(card){
+    var n=card.querySelector("h3"); if(n&&n.textContent.trim()===roomName)renderCard(card);
+  });
+  renderBox();
+  return road;
+}
+function forkHTML(){
+  return '<h5>\uD83D\uDEE4\uFE0F Two Roads \u2014 start here: pick this room\u2019s road</h5>'
+   +'<p>Same room, two complete directions. Pick one before anything else \u2014 the palette, the pieces and the mood below all follow the road you choose.</p>'
+   +'<div class="trss-roads" role="group" aria-label="Choose this room\u2019s road">'
+   +'<button type="button" class="trss-road" data-trss-road="light" aria-pressed="false">\u2600\uFE0F Light Road<span>Bright, airy set</span></button>'
+   +'<button type="button" class="trss-road" data-trss-road="cosy" aria-pressed="false">\uD83D\uDD6F\uFE0F Cosy Road<span>Warm, layered set</span></button></div>';
+}
+function buildCards(){
+  document.querySelectorAll(".menu-grid .room").forEach(function(card){
+    if(card.querySelector(".trss-fork"))return;
+    var nameEl=card.querySelector("h3"); var roomName=nameEl?nameEl.textContent.trim():"Room";
+    var fork=document.createElement("div"); fork.className="trss-fork"; fork.innerHTML=forkHTML();
+    var detail=document.createElement("div"); detail.className="trss-detail"; detail.hidden=true;
+    var img=card.querySelector("img");
+    if(img&&img.nextSibling){card.insertBefore(fork,img.nextSibling);}else{card.insertBefore(fork,card.firstChild);}
+    fork.parentNode.insertBefore(detail,fork.nextSibling);
+    fork.querySelectorAll(".trss-road").forEach(function(b){b.addEventListener("click",function(){choose(roomName,b.getAttribute("data-trss-road"));});});
+    renderCard(card);
+  });
+}
+/* The "What's in a Bathroom collection" box list follows the Bathroom road. */
+var boxForkBuilt=false;
+function renderBox(){
+  var list=document.querySelector(".box-list"); if(!list)return;
+  var road=state["Bathroom"];
+  var note=document.getElementById("trssBoxNote");
+  if(note)note.textContent=road?("Showing the "+(road==="light"?"Light Road":"Cosy Road")+" set \u2014 the road picked on the Bathroom room above."):"Pick the Bathroom\u2019s road on its room card above and this box list follows it.";
+  if(!road)return;
+  var items=roadsFor("Bathroom")[road].items;
+  var lis=list.querySelectorAll("li");
+  lis.forEach(function(li,i){
+    if(items[i]==null)return;
+    var check=li.querySelector(".check");
+    li.textContent="";
+    if(check)li.appendChild(check);
+    li.appendChild(document.createTextNode(items[i]));
+  });
+}
+function buildBox(){
+  if(boxForkBuilt)return; boxForkBuilt=true;
+  var list=document.querySelector(".box-list"); if(!list||!list.parentNode)return;
+  var note=document.createElement("p"); note.className="menu-note"; note.id="trssBoxNote";
+  list.parentNode.insertBefore(note,list);
+  renderBox();
+}
+function build(){buildCards();buildBox();}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",build);else build();
+window.__tworoadsSharper={key:KEY,choose:choose,roadsFor:roadsFor,state:function(){return state;},render:build};
+})();
+</script>
+<!-- /TWOROADS sharperstandard -->
+
+<!-- DEC12-WORKSHOP-BENCH sharperstandard: Idea #15 Build-Your-Room, Piece by Piece (additive only) -->
+<style id="dec12-style-sharperstandard">
+.dec12ss{max-width:880px;margin:26px auto;background:var(--card,#fffdf8);border:2px solid var(--teal,#0E5A50);border-radius:20px;box-shadow:var(--shadow,0 8px 24px rgba(0,0,0,.08));padding:24px 26px;text-align:left}
+.dec12ss h3{margin:0 0 6px;font-size:1.3rem}.dec12ss p{margin:0 0 12px;opacity:.88}
+.dec12ss-rooms{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.dec12ss-room,.dec12ss-roadbtn{font:inherit;font-weight:800;cursor:pointer;border:1.5px solid var(--teal,#0E5A50);background:#fff;color:var(--teal-dark,#093f38);border-radius:999px;padding:9px 14px;min-height:44px}
+.dec12ss-room[aria-pressed="true"],.dec12ss-roadbtn[aria-pressed="true"]{background:var(--teal,#0E5A50);color:#fff}
+.dec12ss-bench{border:2px dashed rgba(14,90,80,.55);border-radius:16px;padding:16px;min-height:150px;background:var(--cream-2,#f3ecdd)}
+.dec12ss-bench h4{margin:0 0 8px}.dec12ss-placed{display:flex;flex-wrap:wrap;gap:8px}
+.dec12ss-slot{background:#fff;border:1.5px solid var(--teal,#0E5A50);border-radius:12px;padding:10px 12px;font-weight:700;max-width:100%}
+.dec12ss-tray{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.dec12ss-piece{font:inherit;cursor:grab;border:1.5px solid rgba(127,127,127,.45);background:#fff;border-radius:12px;padding:10px 12px;min-height:44px;text-align:left}
+.dec12ss-piece:hover{border-color:var(--teal,#0E5A50)}
+.dec12ss-empty{opacity:.75;font-style:italic}.dec12ss-meta{font-weight:700}.dec12ss-clear{font:inherit;font-weight:800;cursor:pointer;background:transparent;border:1.5px solid var(--teal,#0E5A50);color:var(--teal,#0E5A50);border-radius:999px;padding:8px 16px;min-height:44px;margin-top:12px}
+</style>
+<script id="dec12-script-sharperstandard">
+(function(){
+"use strict";
+if(window.__dec12WorkshopSharper)return;
+var KEY="sharperstandard.dec12.workshop.v1";
+var MARKER="DEC12-WORKSHOP-BENCH";
+function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+function load(){try{var o=JSON.parse(localStorage.getItem(KEY)||"null");if(o&&typeof o==="object"&&o.drafts&&typeof o.drafts==="object")return o;}catch(e){}return{currentRoom:"Bathroom",drafts:{}};}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+var state=load();
+function roomsList(){var out=[];document.querySelectorAll(".menu-grid .room").forEach(function(r){var h=r.querySelector("h3");var p=r.querySelector(".price");if(h)out.push({name:h.textContent.trim(),price:p?p.textContent.trim():""});});return out.length?out:[{name:"Bathroom",price:""}];}
+function roadFor(room){var tr=window.__tworoadsSharper;if(tr&&tr.state){var s=tr.state();if(s&&s[room])return s[room];}var d=state.drafts[room];return (d&&d.road)||"light";}
+function itemsFor(room,road){var tr=window.__tworoadsSharper;if(tr&&tr.roadsFor){var set=tr.roadsFor(room)[road];if(set&&set.items)return set.items.slice();}return[];}
+function draftFor(room){if(!state.drafts[room])state.drafts[room]={road:roadFor(room),placed:[]};if(!Array.isArray(state.drafts[room].placed))state.drafts[room].placed=[];return state.drafts[room];}
+function place(room,item){var d=draftFor(room);if(d.placed.indexOf(item)===-1)d.placed.push(item);save();render();}
+function remove(room,item){var d=draftFor(room);d.placed=d.placed.filter(function(x){return x!==item;});save();render();}
+function setRoad(room,road){if(road!=="light"&&road!=="cosy")return;var d=draftFor(room);var oldItems=itemsFor(room,d.road||roadFor(room));d.road=road;/* Keep only placed items that also exist in the new road set; others return to the tray honestly rather than inventing a mapping. */var newItems=itemsFor(room,road);d.placed=d.placed.filter(function(x){return newItems.indexOf(x)>-1;});save();if(window.__tworoadsSharper&&window.__tworoadsSharper.choose)window.__tworoadsSharper.choose(room,road);render();}
+function render(){
+  var panel=document.getElementById("dec12ssPanel");if(!panel)return;
+  var rooms=roomsList();var room=state.currentRoom||rooms[0].name;if(!rooms.some(function(r){return r.name===room;}))room=rooms[0].name;state.currentRoom=room;
+  var road=roadFor(room);var d=draftFor(room);d.road=road;
+  var items=itemsFor(room,road);var info=rooms.filter(function(r){return r.name===room;})[0]||{};
+  var placed=items.filter(function(i){return d.placed.indexOf(i)>-1;});var unplaced=items.filter(function(i){return d.placed.indexOf(i)===-1;});
+  panel.innerHTML='<h3>\uD83D\uDD28 Workshop Bench \u2014 Build-Your-Room, Piece by Piece</h3>'
+   +'<p>The weekend project, one piece at a time. Pick a room, then tap or drag a piece to snap it into your draft. Leave and come back \u2014 your draft for each room is saved on this device.</p>'
+   +'<div class="dec12ss-rooms" role="group" aria-label="Pick a room">'+rooms.map(function(r){return '<button type="button" class="dec12ss-room" data-room="'+esc(r.name)+'" aria-pressed="'+(r.name===room)+'">'+esc(r.name)+(r.price?' \u00B7 '+esc(r.price):'')+'</button>';}).join("")+'</div>'
+   +'<p class="dec12ss-meta">'+esc(room)+(info.price?' \u00B7 '+esc(info.price)+' per room, exactly as listed in the Room Menu':'')+' \u00B7 '+(road==="cosy"?"Cosy Road":"Light Road")+' set \u00B7 '+placed.length+' of '+items.length+' pieces placed</p>'
+   +'<div class="dec12ss-rooms" role="group" aria-label="Pick a road"><button type="button" class="dec12ss-roadbtn" data-road="light" aria-pressed="'+(road==="light")+'">\u2600\uFE0F Light Road</button><button type="button" class="dec12ss-roadbtn" data-road="cosy" aria-pressed="'+(road==="cosy")+'">\uD83D\uDD6F\uFE0F Cosy Road</button></div>'
+   +'<div class="dec12ss-bench" id="dec12ssBench"><h4>Your '+esc(room)+' draft \u2014 bench outline</h4><div class="dec12ss-placed">'+(placed.length?placed.map(function(i){return '<span class="dec12ss-slot" draggable="true" data-item="'+esc(i)+'" title="Tap to return to tray">'+esc(i)+' \u2715</span>';}).join(""):'<span class="dec12ss-empty">Nothing snapped in yet \u2014 tap a piece below to start.</span>')+'</div></div>'
+   +'<div class="dec12ss-tray" id="dec12ssTray" aria-label="Pieces beside the bench">'+(unplaced.length?unplaced.map(function(i){return '<button type="button" class="dec12ss-piece" draggable="true" data-item="'+esc(i)+'">'+esc(i)+' +</button>';}).join(""):'<span class="dec12ss-empty">All pieces placed \u2014 nice work. Tap a placed piece to return it.</span>')+'</div>'
+   +'<button type="button" class="dec12ss-clear" id="dec12ssClear">Clear this room\u2019s draft</button>'
+   +'<p style="font-size:.88rem;opacity:.7;margin-top:12px">Pieces are this room\u2019s real Light Road / Cosy Road items from the Two Roads sets above \u2014 no invented products or prices. Drafts save in a new key only; nothing here changes a price, an order, or any other saved data.</p>';
+  panel.querySelectorAll(".dec12ss-room").forEach(function(b){b.addEventListener("click",function(){state.currentRoom=b.getAttribute("data-room");save();render();});});
+  panel.querySelectorAll(".dec12ss-roadbtn").forEach(function(b){b.addEventListener("click",function(){setRoad(room,b.getAttribute("data-road"));});});
+  panel.querySelectorAll(".dec12ss-piece").forEach(function(b){b.addEventListener("click",function(){place(room,b.getAttribute("data-item"));});b.addEventListener("dragstart",function(e){e.dataTransfer.setData("text/plain",b.getAttribute("data-item"));});});
+  panel.querySelectorAll(".dec12ss-slot").forEach(function(s){s.addEventListener("click",function(){remove(room,s.getAttribute("data-item"));});s.addEventListener("dragstart",function(e){e.dataTransfer.setData("text/plain",s.getAttribute("data-item"));});});
+  var bench=document.getElementById("dec12ssBench");bench.addEventListener("dragover",function(e){e.preventDefault();});bench.addEventListener("drop",function(e){e.preventDefault();var it=e.dataTransfer.getData("text/plain");if(it)place(room,it);});
+  var tray=document.getElementById("dec12ssTray");tray.addEventListener("dragover",function(e){e.preventDefault();});tray.addEventListener("drop",function(e){e.preventDefault();var it=e.dataTransfer.getData("text/plain");if(it)remove(room,it);});
+  var clr=document.getElementById("dec12ssClear");clr.addEventListener("click",function(){draftFor(room).placed=[];save();render();});
+}
+function build(){if(document.getElementById("dec12ssPanel"))return;var sec=document.createElement("section");sec.className="dec12ss";sec.id="dec12ssPanel";sec.setAttribute("data-dec12","workshop-bench");var anchor=document.querySelector(".menu-grid");var host=anchor?anchor.closest("section"):null;if(host&&host.parentNode)host.parentNode.insertBefore(sec,host.nextSibling);else document.body.appendChild(sec);render();}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",build);else build();
+window.__dec12WorkshopSharper={key:KEY,marker:MARKER,place:place,remove:remove,setRoad:setRoad,state:function(){return state;},render:render,itemsFor:itemsFor};
+})();
+</script>
+<!-- /DEC12-WORKSHOP-BENCH sharperstandard -->
+
+
+<!-- DEC13 sharperstandard: Perspective Room Reveal -->
+<style>
+.d13ss{max-width:680px;width:100%;box-sizing:border-box;margin:26px auto;background:#fffdf8;border:1.5px solid #d8cfc0;border-radius:18px;padding:20px;text-align:left;font-family:inherit}
+.d13ss *{box-sizing:border-box;max-width:100%}
+.d13ss h2{margin:0 0 6px;font-size:1.3rem}
+.d13ss p{margin:0 0 10px}
+.d13ss .d13ss-note{font-size:.9rem;opacity:.8}
+.d13ss .d13ss-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.d13ss button{font:inherit;font-weight:700;min-height:44px;padding:10px 16px;border-radius:999px;border:2px solid #4a4436;background:#4a4436;color:#fff;cursor:pointer}
+.d13ss button.d13ss-ghost{background:#fff;color:#4a4436}
+.d13ss button[aria-pressed="true"]{background:#b98a2f;border-color:#b98a2f;color:#fff}
+.d13ss .d13ss-room{position:relative;height:230px;border:3px solid #6b6152;border-radius:8px;background:#f7f2e7;overflow:hidden}
+.d13ss .d13ss-sofa{position:absolute;left:36%;bottom:12px;width:30%;background:#a8c3a0;border:2px solid #6f8f68;border-radius:8px;padding:10px 4px;text-align:center;font-weight:700}
+.d13ss .d13ss-shelves{position:absolute;right:10px;top:10px;width:22%;background:#d9c39a;border:2px solid #a8895a;border-radius:6px;padding:8px 4px;text-align:center;font-weight:700}
+.d13ss .d13ss-window{position:absolute;left:0;top:0;width:26%;background:#ffeeb0;border:2px solid #d9b64a;border-radius:0 0 10px 0;padding:8px 4px;text-align:center;font-weight:700}
+.d13ss .d13ss-reveal{position:absolute;border-radius:8px;padding:8px;font-size:.88rem}
+.d13ss .d13ss-storage{left:6px;top:64px;width:44%;background:#ffe1ec;border:2px dashed #c2517d}
+.d13ss .d13ss-light{left:8%;bottom:64px;width:52%;background:rgba(255,214,90,.55);border:2px dashed #b98a2f;transform:rotate(-8deg)}
+.d13ss [role=status]{font-weight:700;min-height:1.2em}
+</style>
+<section class="d13ss" id="d13ssPanel" aria-label="Weekend Project Look Again">
+<h2>🛋️ Weekend Project — Look Again</h2>
+<p class="d13ss-note">A simple top-down plan of one room. The plan teaches looking again before buying anything — a second angle can change what a room actually needs.</p>
+<div class="d13ss-row" role="group" aria-label="Room view">
+<button type="button" id="d13ssHead" aria-pressed="true">Head-on</button>
+<button type="button" class="d13ss-ghost" id="d13ssSecond" aria-pressed="false">Second angle</button>
+</div>
+<div class="d13ss-room" id="d13ssRoom">
+<div class="d13ss-window">🪟 Window</div>
+<div class="d13ss-shelves">Shelves</div>
+<div class="d13ss-sofa">Sofa</div>
+<div class="d13ss-reveal d13ss-storage" id="d13ssStorage" hidden>🧺 <b>Storage path:</b> This run fits slim storage — check before buying <button type="button" class="d13ss-ghost d13ss-gotit" data-d13-got="storage">Got it</button></div>
+<div class="d13ss-reveal d13ss-light" id="d13ssLight" hidden>☀️ <b>Light path:</b> Afternoon light lands here — a reading chair beats a cabinet <button type="button" class="d13ss-ghost d13ss-gotit" data-d13-got="light">Got it</button></div>
+</div>
+<p id="d13ssStatus" role="status"></p>
+</section>
+<script>
+(function(){
+"use strict";
+if(window.__d13ss)return; window.__d13ss=1;
+var KEY="sharperstandard.dec13.v1";
+function def(){return {angle:"head",gotStorage:false,gotLight:false};}
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s)return Object.assign(def(),s);}catch(e){}return def();}
+function save(s){try{localStorage.setItem(KEY,JSON.stringify(s));}catch(e){}}
+var st=load();
+function render(){
+  var second=st.angle==="second";
+  document.getElementById("d13ssStorage").hidden=!second;
+  document.getElementById("d13ssLight").hidden=!second;
+  document.getElementById("d13ssHead").setAttribute("aria-pressed",String(!second));
+  document.getElementById("d13ssSecond").setAttribute("aria-pressed",String(second));
+  document.getElementById("d13ssStatus").textContent=second?"Second angle — two things the head-on view hides are now showing.":"Head-on view — try the second angle before buying anything for this room.";
+}
+function setAngle(a){st.angle=a;save(st);render();}
+document.getElementById("d13ssHead").addEventListener("click",function(){setAngle("head");});
+document.getElementById("d13ssSecond").addEventListener("click",function(){setAngle("second");});
+document.querySelectorAll(".d13ss-gotit").forEach(function(b){
+  b.addEventListener("click",function(){
+    if(b.getAttribute("data-d13-got")==="storage")st.gotStorage=true; else st.gotLight=true;
+    save(st);
+    document.getElementById("d13ssStatus").textContent="Got it — that reveal stays noted for this room.";
+  });
+});
+render();
+window.__d13sharper={key:KEY,load:load};
+})();
+</script>
+<!-- /DEC13 sharperstandard -->
+
+<style>
+.d14-wrap{box-sizing:border-box;width:100%;max-width:100%;margin:18px auto;padding:16px;border:2px solid #b08d57;border-radius:14px;background:#fffaf2;color:#2b2118;font-family:inherit}
+.d14-wrap *{box-sizing:border-box}
+.d14-wrap h2{margin:0 0 6px;font-size:20px}
+.d14-wrap p{margin:4px 0 10px;font-size:15px;line-height:1.45}
+.d14-btn{min-height:44px;padding:10px 14px;border-radius:10px;border:2px solid #8a6a3b;background:#b08d57;color:#fff;font-size:16px;cursor:pointer;margin:4px 4px 4px 0}
+.d14-btn2{min-height:44px;padding:10px 14px;border-radius:10px;border:2px solid #8a6a3b;background:#fff;color:#6b4e22;font-size:16px;cursor:pointer;margin:4px 4px 4px 0}
+.d14-in{width:100%;min-height:44px;font-size:16px;padding:10px;border:1px solid #c9b18a;border-radius:8px;margin:4px 0 10px;background:#fff}
+.d14-sel{width:100%;min-height:44px;font-size:16px;padding:10px;border:1px solid #c9b18a;border-radius:8px;margin:4px 0 10px;background:#fff}
+.d14-strip{display:flex;gap:8px;width:100%}
+.d14-slot{flex:1 1 0;min-width:0;border:2px dashed #c9b18a;border-radius:10px;padding:10px 6px;text-align:center;font-size:14px;min-height:76px;background:#fff;opacity:.45;transition:opacity .25s}
+.d14-slot.d14-on{opacity:1;border-style:solid;border-color:#b08d57;background:#fdf1dc}
+.d14-slot b{display:block;font-size:13px;letter-spacing:.08em;margin-bottom:4px}
+.d14-cap{margin-top:10px;padding:10px;border-radius:8px;background:#2b2118;color:#ffe9c4;text-align:center;font-size:17px;min-height:44px}
+.d14-cap.d14-soft{font-family:Georgia,serif;font-style:italic;background:#5a4632}
+.d14-cap.d14-clean{font-family:Arial,sans-serif;background:#444;color:#fff}
+.d14-tpl{border:1px solid #d8c49c;border-radius:10px;padding:10px;margin:8px 0;background:#fff}
+.d14-note{font-size:13px;color:#7a6748}
+</style>
+<section class="d14-wrap" id="d14-ss">
+<h2>🎬 Beat-Sync Room Reveal Template</h2>
+<p>Save this weekend project's before / during / after strip as a beat-matched reveal template — photo slots, beat timing and caption style — then re-apply it for the next room.</p>
+<label>Template name<input class="d14-in" id="d14-ss-name" type="text" placeholder="e.g. Bathroom refresh reveal"></label>
+<label>Before photo label<input class="d14-in" id="d14-ss-s0" type="text" placeholder="Before — e.g. Bare counter, streaky mirror"></label>
+<label>During photo label<input class="d14-in" id="d14-ss-s1" type="text" placeholder="During — e.g. Staging half done"></label>
+<label>After photo label<input class="d14-in" id="d14-ss-s2" type="text" placeholder="After — e.g. Styled and photo-ready"></label>
+<label>Beat timing<select class="d14-sel" id="d14-ss-beat"><option value="900">Slow beat (0.9s per photo)</option><option value="600" selected>Steady beat (0.6s per photo)</option><option value="350">Snappy beat (0.35s per photo)</option></select></label>
+<label>Caption style<select class="d14-sel" id="d14-ss-style"><option value="bold">Bold banner</option><option value="soft">Soft serif</option><option value="clean">Clean sans</option></select></label>
+<div class="d14-strip" aria-label="Reveal preview strip">
+<div class="d14-slot" id="d14-ss-p0"><b>BEFORE</b><span></span></div>
+<div class="d14-slot" id="d14-ss-p1"><b>DURING</b><span></span></div>
+<div class="d14-slot" id="d14-ss-p2"><b>AFTER</b><span></span></div>
+</div>
+<div class="d14-cap" id="d14-ss-cap">Your reveal caption appears here on the beat.</div>
+<div>
+<button class="d14-btn" id="d14-ss-play" type="button">▶ Play reveal</button>
+<button class="d14-btn" id="d14-ss-save" type="button">Save as template</button>
+</div>
+<p class="d14-note" id="d14-ss-status" role="status"></p>
+<div id="d14-ss-list"></div>
+</section>
+<script>
+(function(){
+"use strict";
+var KEY="sharperstandard.dec14.v1";
+function load(){try{var v=JSON.parse(localStorage.getItem(KEY)||"{}");return v&&typeof v==="object"?v:{}}catch(e){return{}}}
+function save(s){try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}}
+function $(id){return document.getElementById(id)}
+var timer=null;
+function labels(){return[$("d14-ss-s0").value||"Before photo",$("d14-ss-s1").value||"During photo",$("d14-ss-s2").value||"After photo"]}
+function paint(){var L=labels();for(var i=0;i<3;i++){$("d14-ss-p"+i).querySelector("span").textContent=L[i]}var cap=$("d14-ss-cap");cap.className="d14-cap"+($("d14-ss-style").value==="soft"?" d14-soft":$("d14-ss-style").value==="clean"?" d14-clean":"");cap.textContent=L[2]}
+function play(){paint();if(timer)clearInterval(timer);var i=0;var beat=parseInt($("d14-ss-beat").value,10)||600;for(var k=0;k<3;k++)$("d14-ss-p"+k).classList.remove("d14-on");$("d14-ss-p0").classList.add("d14-on");$("d14-ss-cap").textContent=labels()[0];timer=setInterval(function(){i++;if(i>2){clearInterval(timer);timer=null;paint();$("d14-ss-status").textContent="Reveal finished — that rhythm is ready to save as a template.";return}for(var k=0;k<3;k++)$("d14-ss-p"+k).classList.toggle("d14-on",k===i);$("d14-ss-cap").textContent=labels()[i]},beat)}
+function renderList(){var s=load();var tpls=s.templates||[];var box=$("d14-ss-list");box.innerHTML="";tpls.forEach(function(t,idx){var d=document.createElement("div");d.className="d14-tpl";var h=document.createElement("div");h.textContent="🎞 "+t.name+" — beat "+t.beat+"ms, "+t.style+" captions";d.appendChild(h);var b=document.createElement("button");b.type="button";b.className="d14-btn";b.textContent="Apply template";b.addEventListener("click",function(){$("d14-ss-name").value=t.name;$("d14-ss-s0").value=t.slots[0];$("d14-ss-s1").value=t.slots[1];$("d14-ss-s2").value=t.slots[2];$("d14-ss-beat").value=String(t.beat);$("d14-ss-style").value=t.style;paint();$("d14-ss-status").textContent="Template applied: "+t.name+". Drop the next room's photos into the same rhythm."});d.appendChild(b);box.appendChild(d)})}
+$("d14-ss-play").addEventListener("click",play);
+["d14-ss-s0","d14-ss-s1","d14-ss-s2","d14-ss-style"].forEach(function(id){$(id).addEventListener("input",paint);$(id).addEventListener("change",paint)});
+$("d14-ss-save").addEventListener("click",function(){var s=load();s.templates=s.templates||[];var t={name:$("d14-ss-name").value||"Room reveal",slots:labels(),beat:parseInt($("d14-ss-beat").value,10)||600,style:$("d14-ss-style").value};s.templates.push(t);s.lastSaved=t.name;save(s);renderList();$("d14-ss-status").textContent="Template saved: "+t.name+" ("+s.templates.length+" saved)."});
+paint();renderList();
+})();
+</script>
+
+
+<!-- DEC15 sharperstandard #14 -->
+<style>
+.d15{box-sizing:border-box;max-width:680px;margin:22px auto;padding:18px;border:1px solid rgba(127,127,127,.35);border-radius:16px;font-family:inherit;color:inherit;background:rgba(127,127,127,.06)}
+.d15 *{box-sizing:border-box}
+.d15 h2{font-size:21px;line-height:1.25;margin:0 0 8px}
+.d15 p{font-size:16px;line-height:1.45;margin:0 0 12px}
+.d15 button{min-height:44px;min-width:44px;padding:10px 14px;margin:4px 4px 4px 0;border-radius:999px;border:1px solid rgba(127,127,127,.5);background:transparent;color:inherit;font-size:16px;cursor:pointer}
+.d15 button[aria-pressed="true"],.d15 button.done{background:#b8860b;border-color:#b8860b;color:#fff}
+.d15 .d15-status{font-weight:600;margin-top:10px;min-height:24px}
+.d15 .d15-bar{height:12px;border-radius:99px;background:rgba(127,127,127,.25);overflow:hidden;margin:10px 0}
+.d15 .d15-fill{height:100%;width:0;background:#b8860b;transition:width .3s}
+.d15 input{font-size:16px;padding:10px;width:100%;max-width:340px;border-radius:10px;border:1px solid rgba(127,127,127,.5);margin:6px 0}
+.d15 .d15-cols{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:560px){.d15 .d15-cols{grid-template-columns:1fr 1fr}}
+.d15 .d15-tile{display:inline-block;padding:8px 10px;margin:3px;border-radius:10px;background:rgba(184,134,11,.18)}
+</style>
+<section class="d15" id="dec15-sharperstandard-14" data-key="dec15.sharperstandard.14.v1" data-type="merge" aria-label="Sharper Standard — Merge-to-Restore a Room">
+<h2>Sharper Standard — Merge-to-Restore a Room</h2><p>Merge two owned swatches or pieces to restore one corner of the room portrait in your weekend project — the room comes back piece by piece.</p>
+<button type="button" data-pair="0" aria-pressed="false">Fabric swatch</button>
+<button type="button" data-pair="1" aria-pressed="false">Paint chip</button>
+<button type="button" data-pair="2" aria-pressed="false">Wood sample</button>
+<div class="d15-bar"><div class="d15-fill"></div></div><div>
+<span class="d15-tile">Reading corner restored</span>
+<span class="d15-tile">Window corner restored</span>
+<span class="d15-tile">Shelf corner restored</span>
+</div>
+<p class="d15-status" aria-live="polite"></p></section>
+<script>
+(function(){
+ var root=document.currentScript.previousElementSibling; if(!root) return;
+ var KEY=root.getAttribute('data-key'), TYPE=root.getAttribute('data-type');
+ var data={}; try{data=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+ function save(){try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){}}
+ var status=root.querySelector('.d15-status');
+ function say(t){if(status)status.textContent=t;}
+ if(TYPE==='crest'){
+   root.querySelectorAll('[data-opt]').forEach(function(b){ if(data.crest===b.getAttribute('data-opt')){b.setAttribute('aria-pressed','true'); show(b);} b.addEventListener('click',function(){ root.querySelectorAll('[data-opt]').forEach(function(x){x.setAttribute('aria-pressed','false')}); b.setAttribute('aria-pressed','true'); data.crest=b.getAttribute('data-opt'); save(); show(b); say('Saved — '+data.crest+' is your loadout. It will be waiting next time.'); }); });
+   function show(b){var d=root.querySelector('.d15-detail'); if(d&&b.getAttribute('data-detail')) d.textContent=b.getAttribute('data-detail');}
+   if(data.crest) say('Your saved loadout: '+data.crest);
+ } else if(TYPE==='rally'){
+   data.done=data.done||[]; var steps=[].slice.call(root.querySelectorAll('[data-step]'));
+   function render(){var n=0; steps.forEach(function(b,i){var done=data.done.indexOf(i)>=0; b.classList.toggle('done',done); b.setAttribute('aria-pressed',done?'true':'false'); if(done)n++;}); var f=root.querySelector('.d15-fill'); if(f)f.style.width=(steps.length?Math.round(n/steps.length*100):0)+'%'; say(n===steps.length&&steps.length?'Route complete — nicely done.':(n+' of '+steps.length+' checkpoints cleared.')); }
+   steps.forEach(function(b,i){b.addEventListener('click',function(){var idx=data.done.indexOf(i); if(idx>=0)data.done.splice(idx,1); else data.done.push(i); save(); render();});}); render();
+ } else if(TYPE==='merge'){
+   data.merged=data.merged||[]; var sel=null; var tiles=root.querySelectorAll('[data-pair]');
+   function render(){var f=root.querySelector('.d15-fill'); if(f)f.style.width=Math.round(data.merged.length/3*100)+'%'; root.querySelectorAll('.d15-tile').forEach(function(t,i){t.style.opacity=data.merged.indexOf(i)>=0?'1':'.35';}); say(data.merged.length>=3?'Fully restored — beautiful work.':(data.merged.length+' of 3 corners restored. Tap a matching item twice — once for each of the two copies — to merge them.')); }
+   tiles.forEach(function(b){b.addEventListener('click',function(){var p=b.getAttribute('data-pair'); if(!sel){sel=p;b.setAttribute('aria-pressed','true');say('Selected one — now tap its match to merge.');return;} if(sel===p){var idx=parseInt(p,10); if(data.merged.indexOf(idx)<0)data.merged.push(idx); save();} else {say('Those do not match — pick the matching pair.');} sel=null; root.querySelectorAll('[data-pair]').forEach(function(x){x.setAttribute('aria-pressed','false')}); render();});}); render();
+ } else if(TYPE==='duo'){
+   data.a=data.a||[]; data.b=data.b||[];
+   function bind(attr,arr){root.querySelectorAll('['+attr+']').forEach(function(b,i){ if(arr.indexOf(i)>=0)b.classList.add('done'); b.addEventListener('click',function(){var x=arr.indexOf(i); if(x>=0)arr.splice(x,1); else arr.push(i); b.classList.toggle('done'); save(); render();});});}
+   function render(){var total=root.querySelectorAll('[data-a],[data-b]').length, done=data.a.length+data.b.length; var f=root.querySelector('.d15-fill'); if(f)f.style.width=(total?Math.round(done/total*100):0)+'%'; say(done===total&&total?'Both halves placed — completed together!':(done+' of '+total+' half-steps placed. Both sides are needed.')); }
+   bind('data-a',data.a); bind('data-b',data.b);
+   var gen=root.querySelector('.d15-codegen'); if(gen)gen.addEventListener('click',function(){var code=btoa(unescape(encodeURIComponent(JSON.stringify({a:data.a,b:data.b})))); var out=root.querySelector('.d15-codeout'); if(out)out.textContent='Share code: '+code; say('Code made — send it to your partner. No account needed.');});
+   var apply=root.querySelector('.d15-codeapply'); if(apply)apply.addEventListener('click',function(){var inp=root.querySelector('.d15-codein'); try{var o=JSON.parse(decodeURIComponent(escape(atob((inp.value||'').trim())))); if(Array.isArray(o.a)&&Array.isArray(o.b)){data.a=o.a;data.b=o.b;save(); location.reload(); return;}}catch(e){} say('That code did not read — check it and try again.');});
+   render();
+ } else if(TYPE==='help'){
+   root.querySelectorAll('[data-opt]').forEach(function(b){ if(data.signal===b.textContent.trim())b.classList.add('done'); b.addEventListener('click',function(){data.signal=b.textContent.trim(); save(); root.querySelectorAll('[data-opt]').forEach(function(x){x.classList.remove('done')}); b.classList.add('done'); say('Signal set: '+data.signal+' — saved, opt-in, no location shared.');});});
+   if(data.signal) say('Your saved signal: '+data.signal);
+ }
+})();
+</script>
+<!-- /DEC15 sharperstandard #14 -->
+
+<!-- DEC15 sharperstandard #27 -->
+<style>
+.d15{box-sizing:border-box;max-width:680px;margin:22px auto;padding:18px;border:1px solid rgba(127,127,127,.35);border-radius:16px;font-family:inherit;color:inherit;background:rgba(127,127,127,.06)}
+.d15 *{box-sizing:border-box}
+.d15 h2{font-size:21px;line-height:1.25;margin:0 0 8px}
+.d15 p{font-size:16px;line-height:1.45;margin:0 0 12px}
+.d15 button{min-height:44px;min-width:44px;padding:10px 14px;margin:4px 4px 4px 0;border-radius:999px;border:1px solid rgba(127,127,127,.5);background:transparent;color:inherit;font-size:16px;cursor:pointer}
+.d15 button[aria-pressed="true"],.d15 button.done{background:#b8860b;border-color:#b8860b;color:#fff}
+.d15 .d15-status{font-weight:600;margin-top:10px;min-height:24px}
+.d15 .d15-bar{height:12px;border-radius:99px;background:rgba(127,127,127,.25);overflow:hidden;margin:10px 0}
+.d15 .d15-fill{height:100%;width:0;background:#b8860b;transition:width .3s}
+.d15 input{font-size:16px;padding:10px;width:100%;max-width:340px;border-radius:10px;border:1px solid rgba(127,127,127,.5);margin:6px 0}
+.d15 .d15-cols{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:560px){.d15 .d15-cols{grid-template-columns:1fr 1fr}}
+.d15 .d15-tile{display:inline-block;padding:8px 10px;margin:3px;border-radius:10px;background:rgba(184,134,11,.18)}
+</style>
+<section class="d15" id="dec15-sharperstandard-27" data-key="dec15.sharperstandard.27.v1" data-type="crest" aria-label="Sharper Standard — Room Crest That Remembers">
+<h2>Sharper Standard — Room Crest That Remembers</h2><p>Each room gets a crest that remembers its own palette, light temperature, and piece order. Returning restores your exact setup in one tap.</p>
+<button type="button" data-opt="Living Room" data-detail="Coastal palette · 5600K daylight · sofa, rug, lamp" aria-pressed="false">Living Room</button>
+<button type="button" data-opt="Bedroom" data-detail="Lodge palette · 2700K firelight · bed, throw, side table" aria-pressed="false">Bedroom</button>
+<button type="button" data-opt="Study" data-detail="Modern palette · cool gallery light · desk, shelf, chair" aria-pressed="false">Study</button>
+<p class="d15-detail" aria-live="polite"></p>
+<p class="d15-status" aria-live="polite"></p></section>
+<script>
+(function(){
+ var root=document.currentScript.previousElementSibling; if(!root) return;
+ var KEY=root.getAttribute('data-key'), TYPE=root.getAttribute('data-type');
+ var data={}; try{data=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+ function save(){try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){}}
+ var status=root.querySelector('.d15-status');
+ function say(t){if(status)status.textContent=t;}
+ if(TYPE==='crest'){
+   root.querySelectorAll('[data-opt]').forEach(function(b){ if(data.crest===b.getAttribute('data-opt')){b.setAttribute('aria-pressed','true'); show(b);} b.addEventListener('click',function(){ root.querySelectorAll('[data-opt]').forEach(function(x){x.setAttribute('aria-pressed','false')}); b.setAttribute('aria-pressed','true'); data.crest=b.getAttribute('data-opt'); save(); show(b); say('Saved — '+data.crest+' is your loadout. It will be waiting next time.'); }); });
+   function show(b){var d=root.querySelector('.d15-detail'); if(d&&b.getAttribute('data-detail')) d.textContent=b.getAttribute('data-detail');}
+   if(data.crest) say('Your saved loadout: '+data.crest);
+ } else if(TYPE==='rally'){
+   data.done=data.done||[]; var steps=[].slice.call(root.querySelectorAll('[data-step]'));
+   function render(){var n=0; steps.forEach(function(b,i){var done=data.done.indexOf(i)>=0; b.classList.toggle('done',done); b.setAttribute('aria-pressed',done?'true':'false'); if(done)n++;}); var f=root.querySelector('.d15-fill'); if(f)f.style.width=(steps.length?Math.round(n/steps.length*100):0)+'%'; say(n===steps.length&&steps.length?'Route complete — nicely done.':(n+' of '+steps.length+' checkpoints cleared.')); }
+   steps.forEach(function(b,i){b.addEventListener('click',function(){var idx=data.done.indexOf(i); if(idx>=0)data.done.splice(idx,1); else data.done.push(i); save(); render();});}); render();
+ } else if(TYPE==='merge'){
+   data.merged=data.merged||[]; var sel=null; var tiles=root.querySelectorAll('[data-pair]');
+   function render(){var f=root.querySelector('.d15-fill'); if(f)f.style.width=Math.round(data.merged.length/3*100)+'%'; root.querySelectorAll('.d15-tile').forEach(function(t,i){t.style.opacity=data.merged.indexOf(i)>=0?'1':'.35';}); say(data.merged.length>=3?'Fully restored — beautiful work.':(data.merged.length+' of 3 corners restored. Tap a matching item twice — once for each of the two copies — to merge them.')); }
+   tiles.forEach(function(b){b.addEventListener('click',function(){var p=b.getAttribute('data-pair'); if(!sel){sel=p;b.setAttribute('aria-pressed','true');say('Selected one — now tap its match to merge.');return;} if(sel===p){var idx=parseInt(p,10); if(data.merged.indexOf(idx)<0)data.merged.push(idx); save();} else {say('Those do not match — pick the matching pair.');} sel=null; root.querySelectorAll('[data-pair]').forEach(function(x){x.setAttribute('aria-pressed','false')}); render();});}); render();
+ } else if(TYPE==='duo'){
+   data.a=data.a||[]; data.b=data.b||[];
+   function bind(attr,arr){root.querySelectorAll('['+attr+']').forEach(function(b,i){ if(arr.indexOf(i)>=0)b.classList.add('done'); b.addEventListener('click',function(){var x=arr.indexOf(i); if(x>=0)arr.splice(x,1); else arr.push(i); b.classList.toggle('done'); save(); render();});});}
+   function render(){var total=root.querySelectorAll('[data-a],[data-b]').length, done=data.a.length+data.b.length; var f=root.querySelector('.d15-fill'); if(f)f.style.width=(total?Math.round(done/total*100):0)+'%'; say(done===total&&total?'Both halves placed — completed together!':(done+' of '+total+' half-steps placed. Both sides are needed.')); }
+   bind('data-a',data.a); bind('data-b',data.b);
+   var gen=root.querySelector('.d15-codegen'); if(gen)gen.addEventListener('click',function(){var code=btoa(unescape(encodeURIComponent(JSON.stringify({a:data.a,b:data.b})))); var out=root.querySelector('.d15-codeout'); if(out)out.textContent='Share code: '+code; say('Code made — send it to your partner. No account needed.');});
+   var apply=root.querySelector('.d15-codeapply'); if(apply)apply.addEventListener('click',function(){var inp=root.querySelector('.d15-codein'); try{var o=JSON.parse(decodeURIComponent(escape(atob((inp.value||'').trim())))); if(Array.isArray(o.a)&&Array.isArray(o.b)){data.a=o.a;data.b=o.b;save(); location.reload(); return;}}catch(e){} say('That code did not read — check it and try again.');});
+   render();
+ } else if(TYPE==='help'){
+   root.querySelectorAll('[data-opt]').forEach(function(b){ if(data.signal===b.textContent.trim())b.classList.add('done'); b.addEventListener('click',function(){data.signal=b.textContent.trim(); save(); root.querySelectorAll('[data-opt]').forEach(function(x){x.classList.remove('done')}); b.classList.add('done'); say('Signal set: '+data.signal+' — saved, opt-in, no location shared.');});});
+   if(data.signal) say('Your saved signal: '+data.signal);
+ }
+})();
+</script>
+<!-- /DEC15 sharperstandard #27 -->
+
+<style id="d16-style-sharperstandard-15">
+.d16i15-wrap{max-width:640px;margin:24px auto;padding:20px 16px;background:#fdfbf7;border:2px solid #a1887f;border-radius:16px;font-family:inherit;color:#333;box-sizing:border-box;width:100%}
+.d16i15-wrap *{box-sizing:border-box}
+.d16i15-wrap h2{margin:0 0 6px;font-size:1.35rem}
+.d16i15-sub{margin:0 0 12px;color:#666}
+.d16i15-palette{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.d16i15-piece{min-height:48px;padding:10px 14px;border-radius:10px;border:2px solid #6d4c41;background:#efebe9;font-size:1rem;cursor:pointer}
+.d16i15-piece.d16i15-sel{background:#ffe082;border-color:#f9a825;font-weight:700}
+.d16i15-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;width:100%}
+.d16i15-cell{min-height:64px;border:2px dashed #bcaaa4;border-radius:10px;background:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-size:.85rem;padding:4px;cursor:pointer;position:relative}
+.d16i15-cell.d16i15-fixed{background:#e3f2fd;border-style:solid;cursor:default;font-weight:700}
+.d16i15-cell.d16i15-filled{background:#d7ccc8;border-style:solid;font-weight:700}
+.d16i15-cell.d16i15-path{background:#fff9c4}
+.d16i15-cell.d16i15-clash{background:#ffcdd2;border-color:#c62828}
+.d16i15-cell .d16i15-dot{position:absolute;inset:auto;width:22px;height:22px;border-radius:50%;background:#f9a825;border:2px solid #e65100;top:4px;right:4px;display:none}
+.d16i15-cell.d16i15-here .d16i15-dot{display:block}
+.d16i15-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.d16i15-btn{min-height:48px;padding:10px 18px;border-radius:10px;border:0;background:#6d4c41;color:#fff;font-weight:700;font-size:1rem;cursor:pointer}
+.d16i15-btn.d16i15-ghost{background:#eee;color:#333}
+.d16i15-msg{margin-top:12px;min-height:24px;line-height:1.5;white-space:pre-line}
+</style>
+<section class="d16i15-wrap" aria-label="Build-Test a Room by Living a Day in It">
+<h2>🛏️ Build-Test a Room: Live a Morning in It</h2>
+<p class="d16i15-sub">Place the furniture, then run the morning routine — bed to door, desk for coffee planning — and see what clashes before you commit to the layout. Tap a piece, then tap a square.</p>
+<div class="d16i15-palette" id="d16i15-palette"></div>
+<div class="d16i15-grid" id="d16i15-grid" aria-label="Room grid"></div>
+<div class="d16i15-actions">
+<button type="button" class="d16i15-btn" id="d16i15-run">☀️ Run the morning routine</button>
+<button type="button" class="d16i15-btn d16i15-ghost" id="d16i15-clear">Clear room</button>
+</div>
+<p class="d16i15-msg" id="d16i15-msg" role="status">The door (bottom left) and window (top right) stay put. Everything else is yours to move.</p>
+</section>
+<script id="d16-script-sharperstandard-15">
+(function(){
+var PIECES=[{id:'bed',t:'🛏️ Bed'},{id:'desk',t:'🖥️ Desk'},{id:'dresser',t:'🗄️ Dresser'},{id:'lamp',t:'💡 Lamp'}];
+var DOOR=8,WIN=3,COLS=4,ROWS=3;
+var placed={},sel=null,running=false;
+var pal=document.getElementById('d16i15-palette'),grid=document.getElementById('d16i15-grid'),msg=document.getElementById('d16i15-msg');
+function say(t){msg.textContent=t;}
+function pieceAt(cell){for(var k in placed){if(placed[k]===cell)return k;}return null;}
+function render(path,clash){
+ pal.innerHTML='';
+ PIECES.forEach(function(p){
+  var b=document.createElement('button');b.type='button';b.className='d16i15-piece'+(sel===p.id?' d16i15-sel':'');b.textContent=p.t+(placed[p.id]!=null?' ✓':'');
+  b.addEventListener('click',function(){sel=(sel===p.id?null:p.id);render();});
+  pal.appendChild(b);
+ });
+ grid.innerHTML='';
+ for(var i=0;i<COLS*ROWS;i++){
+  (function(i){
+  var c=document.createElement('div');c.className='d16i15-cell';c.setAttribute('role','button');c.setAttribute('tabindex','0');
+  var dot=document.createElement('span');dot.className='d16i15-dot';c.appendChild(dot);
+  var label=document.createElement('span');
+  if(i===DOOR){c.classList.add('d16i15-fixed');label.textContent='🚪 Door';}
+  else if(i===WIN){c.classList.add('d16i15-fixed');label.textContent='🪟 Window';}
+  else{var pid=pieceAt(i);if(pid){c.classList.add('d16i15-filled');label.textContent=PIECES.filter(function(x){return x.id===pid;})[0].t;}}
+  if(path&&path.indexOf(i)>=0)c.classList.add('d16i15-path');
+  if(clash&&clash.indexOf(i)>=0)c.classList.add('d16i15-clash');
+  c.appendChild(label);
+  c.addEventListener('click',function(){
+   if(running||i===DOOR||i===WIN)return;
+   var pid=pieceAt(i);
+   if(pid&&!sel){delete placed[pid];render();say('Piece picked back up. Tap a piece above, then a square to place it.');return;}
+   if(!sel){say('Tap a furniture piece above first, then tap a square.');return;}
+   if(pid){say('That square is taken. Clear it first by tapping it with nothing selected.');return;}
+   placed[sel]=i;sel=null;render();say('Placed. Keep arranging, or run the morning routine.');
+  });
+  grid.appendChild(c);
+  })(i);
+ }
+}
+function neighbours(i){var r=Math.floor(i/COLS),c=i%COLS,out=[];if(r>0)out.push(i-COLS);if(r<ROWS-1)out.push(i+COLS);if(c>0)out.push(i-1);if(c<COLS-1)out.push(i+1);return out;}
+function bfs(from,to){
+ var blocked={};for(var k in placed){if(k!=='bed')blocked[placed[k]]=true;}
+ var prev={},q=[from],seen={};seen[from]=true;
+ while(q.length){var cur=q.shift();if(cur===to)break;neighbours(cur).forEach(function(n){if(!seen[n]&&!blocked[n]){seen[n]=true;prev[n]=cur;q.push(n);}});}
+ if(!seen[to])return null;
+ var path=[to];while(path[0]!==from)path.unshift(prev[path[0]]);return path;
+}
+function adjacent(a,b){return neighbours(a).indexOf(b)>=0||Math.abs(Math.floor(a/COLS)-Math.floor(b/COLS))+Math.abs(a%COLS-b%COLS)===1;}
+document.getElementById('d16i15-clear').addEventListener('click',function(){if(running)return;placed={};sel=null;render();say('Room cleared. Start placing again.');});
+document.getElementById('d16i15-run').addEventListener('click',function(){
+ if(running)return;
+ if(placed.bed==null||placed.desk==null||placed.dresser==null||placed.lamp==null){say('Place all four pieces first — bed, desk, dresser and lamp — then live the morning.');return;}
+ running=true;
+ var flags=[],clashCells=[];
+ if(adjacent(placed.dresser,DOOR)){flags.push('🚪 Clash: the dresser crowds the door — you would squeeze past it half-asleep.');clashCells.push(placed.dresser,DOOR);}
+ if(!adjacent(placed.lamp,placed.desk)){flags.push('💡 Clash: the lamp is not next to the desk — your morning planning spot sits in dim light.');clashCells.push(placed.lamp,placed.desk);}
+ var path=bfs(placed.bed,DOOR);
+ if(!path){flags.push('🚶 Clash: no clear walking path from the bed to the door — the routine walker got stuck. Move a piece and try again.');clashCells.push(placed.bed);}
+ render(null,clashCells);
+ if(!path){running=false;say(flags.join('\n'));return;}
+ var i=0;var cells=grid.children;
+ function tick(){
+  for(var j=0;j<cells.length;j++)cells[j].classList.remove('d16i15-here');
+  if(i<path.length){cells[path[i]].classList.add('d16i15-here');cells[path[i]].classList.add('d16i15-path');i++;setTimeout(tick,420);return;}
+  running=false;
+  if(flags.length){say('☀️ The morning walk finished, with notes:\n'+flags.join('\n')+'\nNudge the flagged pieces and run it again — that is the test working.');}
+  else{say('☀️ A smooth morning! Clear path from bed to door, the dresser leaves the door free, and the lamp sits right by the desk. This layout earns its keep.');}
+ }
+ tick();
+});
+render();
+})();
+</script>
+
+
+<!-- DEC17 sharperstandard #16 -->
+<style>.d17{box-sizing:border-box;max-width:680px;margin:22px auto;padding:18px;border:1px solid rgba(127,127,127,.35);border-radius:16px;font-family:inherit;color:inherit;background:rgba(127,127,127,.06)}.d17 *{box-sizing:border-box}.d17 h2{font-size:21px;line-height:1.25;margin:0 0 8px}.d17 p{font-size:16px;line-height:1.45;margin:0 0 12px}.d17 button{min-height:44px;min-width:44px;padding:10px 14px;margin:4px 4px 4px 0;border-radius:999px;border:1px solid rgba(127,127,127,.5);background:transparent;color:inherit;font-size:16px;cursor:pointer}.d17 button.done{background:#b8860b;border-color:#b8860b;color:#fff}.d17 .d17-status{font-weight:600;margin-top:10px;min-height:24px}.d17 .d17-bar{height:12px;border-radius:99px;background:rgba(127,127,127,.25);overflow:hidden;margin:10px 0}.d17 .d17-fill{height:100%;width:0;background:#b8860b;transition:width .3s}.d17 .d17-tile{display:inline-block;padding:8px 10px;margin:3px;border-radius:10px;background:rgba(184,134,11,.18)}</style>
+<section class="d17" id="dec17-sharperstandard-16" data-key="dec17.sharperstandard.16.v1" data-type="snap" data-done="Room picture snapped together — that&#x27;s the finished room." aria-label="Sharper Standard — Snap-Together Room Picture"><h2>Sharper Standard — Snap-Together Room Picture</h2><p>The weekend project room photo, split into cards. Confirm each piece fits and they snap together — ending in the finished room picture.</p>
+<button type="button" data-i="0">Piece 1 — the light</button>
+<button type="button" data-i="1">Piece 2 — the colours</button>
+<button type="button" data-i="2">Piece 3 — the furniture</button>
+<button type="button" data-i="3">Piece 4 — the finished feel</button>
+<div class="d17-bar"><div class="d17-fill"></div></div>
+<p class="d17-status" aria-live="polite"></p></section>
+<script>
+(function(){
+ var root=document.currentScript.previousElementSibling; if(!root)return;
+ var KEY=root.getAttribute('data-key'),TYPE=root.getAttribute('data-type'),DONE=root.getAttribute('data-done')||'Done.';
+ var data={}; try{data=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+ function save(){try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){}}
+ var status=root.querySelector('.d17-status'); function say(t){if(status)status.textContent=t;}
+ var fill=root.querySelector('.d17-fill'); function bar(n,t){if(fill)fill.style.width=(t?Math.round(n/t*100):0)+'%';}
+ if(TYPE==='order'){
+   data.next=data.next||0; var btns=[].slice.call(root.querySelectorAll('[data-i]'));
+   function render(){btns.forEach(function(b,i){b.classList.toggle('done',i<data.next);}); bar(data.next,btns.length); say(data.next>=btns.length?DONE:(data.next===0?'Start at the top — each step frees the next.':'Step '+(data.next+1)+' of '+btns.length+' is free now.'));}
+   btns.forEach(function(b,i){b.addEventListener('click',function(){ if(i===data.next){data.next++; save(); render();} else if(i<data.next){say('Already done — that one is behind you.');} else {say('That one is still blocked — do step '+(data.next+1)+' first.');} });});
+   render();
+ } else if(TYPE==='snap'){
+   data.snapped=data.snapped||[]; var tiles=[].slice.call(root.querySelectorAll('[data-i]'));
+   function render(){tiles.forEach(function(b,i){b.classList.toggle('done',data.snapped.indexOf(i)>=0);}); bar(data.snapped.length,tiles.length); say(data.snapped.length>=tiles.length?DONE:(data.snapped.length+' of '+tiles.length+' pieces snapped in. Tap a piece to snap it into the picture.'));}
+   tiles.forEach(function(b,i){b.addEventListener('click',function(){var x=data.snapped.indexOf(i); if(x<0){data.snapped.push(i); if(data.snapped.length>1&&data.snapped.indexOf(i-1)>=0){save(); render(); if(data.snapped.length<tiles.length)say('Chain snap! Neighbours locked and now move as one.'); return;}} save(); render();});});
+   render();
+ } else if(TYPE==='choose'){
+   data.picks=data.picks||[]; var rounds=[].slice.call(root.querySelectorAll('[data-round]'));
+   function render(){rounds.forEach(function(r,ri){var picked=data.picks[ri]; r.querySelectorAll('button').forEach(function(b,bi){b.classList.toggle('done',picked===bi);}); r.style.display=(ri===data.picks.length||picked!==undefined)?'':'none'; if(ri<data.picks.length)r.style.display=''; if(ri>data.picks.length)r.style.display='none';}); bar(data.picks.length,rounds.length); say(data.picks.length>=rounds.length?DONE+ ' Your build: '+data.names.join(' · '):'Pick 1 of 3 — choice '+(data.picks.length+1)+' of '+rounds.length+'.');}
+   data.names=data.names||[];
+   rounds.forEach(function(r,ri){r.querySelectorAll('button').forEach(function(b,bi){b.addEventListener('click',function(){ if(data.picks.length!==ri){say('Finish the current choice first.');return;} data.picks.push(bi); data.names.push(b.textContent.trim()); save(); render();});});});
+   render();
+ } else if(TYPE==='tray'){
+   data.placed=data.placed||0; var all=JSON.parse(root.getAttribute('data-pieces')||'[]');
+   var tray=root.querySelector('.d17-tray'), board=root.querySelector('.d17-board');
+   function render(){ tray.innerHTML=''; board.innerHTML=''; var start=data.placed, avail=all.slice(start,start+3);
+     avail.forEach(function(name){var b=document.createElement('button'); b.type='button'; b.textContent=name; b.addEventListener('click',function(){data.placed++; save(); render();}); tray.appendChild(b);});
+     for(var i=0;i<data.placed;i++){var s=document.createElement('span'); s.className='d17-tile'; s.textContent=all[i]; board.appendChild(s);}
+     bar(data.placed,all.length); var clears=Math.floor(data.placed/3);
+     say(data.placed>=all.length?DONE:('Placed '+data.placed+' of '+all.length+' · rows cleared: '+clears+' · tray shows the next 3 — no timer.'));}
+   render();
+ }
+})();
+</script>
+<!-- /DEC17 sharperstandard #16 -->
+
+<section data-daily-20261218="16" class="ss16-wrap" aria-label="Sort-the-Room Shelf">
+<style>
+.ss16-wrap{max-width:100%;box-sizing:border-box;font-family:'Nunito',system-ui,sans-serif;color:#0E5A50;background:#FFFDF8;border:2px solid #0E5A50;border-radius:16px;padding:20px 16px;margin:24px auto}
+.ss16-wrap *{box-sizing:border-box}
+.ss16-wrap h2{font-size:24px;line-height:1.25;margin:0 0 8px}
+.ss16-wrap p{font-size:16px;line-height:1.5}
+.ss16-chip{display:inline-block;min-height:48px;padding:10px 14px;margin:5px;font-size:16px;font-weight:700;border-radius:10px;border:2px solid #0E5A50;background:#fff;color:#0E5A50;cursor:pointer}
+.ss16-chip.ss16-sel{background:#E9A13B;color:#222;outline:3px solid #0E5A50}
+.ss16-shelf{display:block;width:100%;text-align:left;border:3px solid #B8860B;border-radius:12px;padding:12px;margin:10px 0;background:#fff;cursor:pointer;min-height:64px}
+.ss16-shelf h3{margin:0 0 6px;font-size:18px;color:#0E5A50}
+.ss16-btn{min-height:48px;padding:12px 18px;font-size:16px;font-weight:800;border-radius:10px;border:2px solid #0E5A50;background:#0E5A50;color:#fff;cursor:pointer;margin-top:8px}
+.ss16-sum{border:3px solid #E9A13B;background:#FFF8E6;border-radius:12px;padding:16px;font-size:16px}
+</style>
+<h2>Sort-the-Room Shelf</h2>
+<p>Weekend project pieces, sorted by room role. Tap a piece to pick it up, then tap the shelf it belongs on — Living, Kitchen or Bath — until each shelf holds one coherent group.</p>
+<p id="ss16-status" aria-live="polite">Tap a piece to start sorting.</p>
+<div id="ss16-tray" aria-label="Unsorted pieces"></div>
+<div id="ss16-shelves"></div>
+<div id="ss16-summary"></div>
+<button type="button" class="ss16-btn" id="ss16-reset">Put everything back</button>
+<script>
+(function(){var K='sharperstandard_20261218_shelf';var PIECES=[{n:'Brass vase',g:0},{n:'Woven throw',g:0},{n:'Serving tray',g:0},{n:'Stoneware jar',g:1},{n:'Cutting board',g:1},{n:'Mixing bowl',g:1},{n:'Folded towels',g:2},{n:'Scented candle',g:2},{n:'Soap dish',g:2}];var SHELVES=['Living shelf','Kitchen shelf','Bath shelf'];
+var state={placed:{},sel:null};try{var s=JSON.parse(localStorage.getItem(K)||'null');if(s&&s.placed)state=s;}catch(e){}
+var tray=document.getElementById('ss16-tray'),shelvesEl=document.getElementById('ss16-shelves'),status=document.getElementById('ss16-status'),summary=document.getElementById('ss16-summary');
+function save(){try{localStorage.setItem(K,JSON.stringify(state));}catch(e){}}
+function chip(i){var b=document.createElement('button');b.type='button';b.className='ss16-chip'+(state.sel===i?' ss16-sel':'');b.textContent=PIECES[i].n;b.addEventListener('click',function(ev){ev.stopPropagation();state.sel=(state.sel===i?null:i);save();render();});return b;}
+function render(){tray.innerHTML='<h3 style="font-size:18px">Pieces still to sort</h3>';var any=false;PIECES.forEach(function(p,i){if(state.placed[i]===undefined){tray.appendChild(chip(i));any=true;}});if(!any)tray.innerHTML+='<p>Every piece is on a shelf.</p>';
+ shelvesEl.innerHTML='';SHELVES.forEach(function(name,si){var sh=document.createElement('div');sh.className='ss16-shelf';sh.setAttribute('role','button');sh.setAttribute('tabindex','0');var h=document.createElement('h3');h.textContent=name+' — tap to place the held piece here';sh.appendChild(h);PIECES.forEach(function(p,i){if(state.placed[i]===si)sh.appendChild(chip(i));});
+ function place(){if(state.sel===null){status.textContent='Pick up a piece first, then tap its shelf.';return;}state.placed[state.sel]=si;status.textContent=PIECES[state.sel].n+' is on the '+name+'.';state.sel=null;save();render();}
+ sh.addEventListener('click',place);shelvesEl.appendChild(sh);});
+ var done=Object.keys(state.placed).length===PIECES.length;var coherent=done&&SHELVES.every(function(_,si){return PIECES.every(function(p,i){return state.placed[i]!==si||p.g===si;});});
+ if(done&&coherent){summary.innerHTML='<div class="ss16-sum"><strong>Finished shelf:</strong> Living holds the vase, throw and tray; Kitchen holds the jar, board and bowl; Bath holds the towels, candle and soap dish. One coherent group per shelf — the room reads clean.</div>';status.textContent='Sorted. Every shelf holds one coherent group.';}
+ else if(done){summary.innerHTML='<div class="ss16-sum">Everything is shelved, but a shelf mixes room roles. Tap a piece on the wrong shelf to pick it back up and move it.</div>';}
+ else summary.innerHTML='';}
+document.getElementById('ss16-reset').addEventListener('click',function(){state={placed:{},sel:null};save();status.textContent='Everything is back in the tray.';render();});
+render();})();
+</script>
+</section>
+
+
+<!-- CF1 Sharper Standard #3 Guest-Week Room Skin (cosmetic only) -->
+<style id="cf1-style">
+#cf1-room.guest-skin-garden{background:linear-gradient(135deg,#eaf7e0,#fdf6d8)!important;border:3px solid #7fb069!important;border-radius:18px;box-shadow:0 0 0 4px #d9edc2,0 10px 24px rgba(90,140,60,.25)}
+#cf1-room.guest-skin-night{background:linear-gradient(135deg,#141b3d,#2b2a5e)!important;border:3px solid #8ea7e9!important;border-radius:18px;color:#eef1ff;box-shadow:0 0 0 4px #3a3f7a,0 10px 24px rgba(20,27,61,.4)}
+.cf1-wrap{max-width:960px;margin:24px auto;padding:16px}
+.cf1-btn{min-height:48px;padding:12px 20px;font-size:1rem;border-radius:12px;cursor:pointer}
+</style>
+<section class="cf1-wrap" id="cf1-sec" aria-label="Guest week room skin">
+<h2>Guest-Week Room Skin</h2>
+<p>This week the room box can wear a free guest skin — palette and frame only. Pieces and prices never change.</p>
+<label>Guest skin: <select id="cf1-select"><option value="">Original room</option><option value="garden">Garden Stones — garden light</option><option value="night">Starlight Leap — night sky</option></select></label>
+<button type="button" class="cf1-btn" id="cf1-toggle">Wear this week's free guest skin</button>
+<p id="cf1-status" aria-live="polite">Original room skin on.</p>
+<div id="cf1-room" data-prices="unchanged" data-pieces="unchanged" style="border:2px solid #999;padding:16px;margin-top:12px">
+<strong>Room box preview</strong><p>Same pieces, same prices — only the palette and frame change.</p><p class="cf1-price">Kit price snapshot: <span id="cf1-price">$0 — see room menu above (unchanged)</span></p>
+</div>
+</section>
+<script>(function(){var room=document.getElementById('cf1-room'),sel=document.getElementById('cf1-select'),st=document.getElementById('cf1-status'),priceBefore=document.getElementById('cf1-price').textContent;
+function apply(){var v=sel.value;room.classList.remove('guest-skin-garden','guest-skin-night');if(v==='garden')room.classList.add('guest-skin-garden');if(v==='night')room.classList.add('guest-skin-night');room.dataset.skin=v||'original';st.textContent=v?('Guest skin on: '+sel.options[sel.selectedIndex].text+'. Prices and pieces unchanged.'):'Original room skin on.';}
+sel.addEventListener('change',apply);
+document.getElementById('cf1-toggle').addEventListener('click',function(){if(!sel.value)sel.value='garden';apply();});
+// also restyle first real .room element if present (palette/frame only)
+var real=document.querySelector('#rooms .room, .menu-grid .room');if(real){sel.addEventListener('change',function(){real.style.outline=sel.value?'4px solid #7fb069':'';real.style.borderRadius=sel.value?'18px':'';});}
+window.__cf1={room:room,priceUnchanged:function(){return document.getElementById('cf1-price').textContent===priceBefore;}};
+})();</script>
+<!-- /CF1 -->
+
+<!-- SSRW: Sharper Standard Describe Room in Words -> First Draft (words-only local; prices and pieces unchanged) -->
+<style>
+.ssrw{max-width:720px;margin:28px auto;padding:20px;border:1px solid var(--line,#e3dcc9);border-radius:20px;background:var(--card,#fffdf8);color:var(--ink,#22271f);box-sizing:border-box}
+.ssrw *{box-sizing:border-box}
+.ssrw h2{margin:0 0 6px;font-size:1.35rem}
+.ssrw p{margin:0 0 12px;line-height:1.45}
+.ssrw label{font-weight:700;display:block;margin:10px 0 6px}
+.ssrw textarea{width:100%;min-height:64px;padding:12px;border:1px solid var(--line,#e3dcc9);border-radius:12px;font:inherit;background:#fff;color:var(--ink,#22271f)}
+.ssrw .ssrw-chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.ssrw .ssrw-chip{border:1px solid var(--line,#e3dcc9);background:var(--teal-tint,#dcebe4);color:var(--ink,#22271f);border-radius:999px;padding:8px 14px;font:inherit;cursor:pointer;min-height:40px}
+.ssrw .ssrw-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.ssrw .ssrw-btn{border:0;border-radius:12px;padding:12px 16px;font:inherit;font-weight:700;cursor:pointer;min-height:44px;background:var(--teal,#0e5a50);color:#fff}
+.ssrw .ssrw-btn.alt{background:var(--teal-tint,#dcebe4);color:var(--teal-dark,#093f38)}
+.ssrw .ssrw-draft{margin-top:16px;padding:18px;border-radius:14px;border:1px solid var(--line,#e3dcc9)}
+.ssrw .ssrw-swatches{display:flex;gap:8px;margin:8px 0}
+.ssrw .ssrw-sw{width:44px;height:44px;border-radius:12px;border:1px solid rgba(0,0,0,.15)}
+.ssrw .ssrw-pieces{list-style:none;margin:10px 0;padding:0}
+.ssrw .ssrw-pieces li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line,#e3dcc9)}
+.ssrw .ssrw-swap{border:1px solid var(--line,#e3dcc9);background:#fff;border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer;min-height:40px}
+.ssrw .ssrw-status{margin-top:10px;font-weight:700}
+@media(max-width:520px){.ssrw{margin:18px 10px;padding:16px}.ssrw .ssrw-btn{flex:1 1 46%}}
+</style>
+<section class="ssrw" id="ssrw" aria-label="Describe the room in words, get the first draft">
+  <h2>Describe the room in words — get the first draft</h2>
+  <p>Start the weekend project from a feeling you can say out loud. Sharper assembles a first room draft from its own style library — palette, light temperature, and anchor pieces — and you edit it piece by piece. Words only, all on this device. Menu prices and pieces don&rsquo;t change; this is just a starting draft.</p>
+  <label for="ssrw-words">Your sentence</label>
+  <textarea id="ssrw-words" placeholder="calm, low, lots of wood, good for reading" autocomplete="off"></textarea>
+  <div class="ssrw-chips" id="ssrw-chips" aria-label="Quick words"></div>
+  <div class="ssrw-row">
+    <button type="button" class="ssrw-btn" id="ssrw-build">Build my first draft</button>
+  </div>
+  <div id="ssrw-out" hidden>
+    <div class="ssrw-draft" id="ssrw-draft">
+      <strong id="ssrw-draftname"></strong>
+      <div class="ssrw-swatches" id="ssrw-swatches"></div>
+      <div id="ssrw-light"></div>
+      <ul class="ssrw-pieces" id="ssrw-pieces"></ul>
+    </div>
+    <div class="ssrw-row">
+      <button type="button" class="ssrw-btn alt" id="ssrw-tweak-pal">Another palette</button>
+      <button type="button" class="ssrw-btn alt" id="ssrw-tweak-light">Another light</button>
+      <button type="button" class="ssrw-btn" id="ssrw-save">Save this draft</button>
+    </div>
+    <div class="ssrw-status" id="ssrw-status" role="status"></div>
+  </div>
+</section>
+<script>
+(function(){
+"use strict";
+var KEY='sharper.describe.v1';
+var LIB=[
+ {name:'Calm Reading Nook',keys:['calm','reading','read','quiet','book','low'],palette:{wall:'#EFE9DC',accent:'#0e5a50',soft:'#dcebe4'},light:'2700K warm — low, shaded lamps',anchors:['Low lounge chair','Walnut side table','Arched floor lamp','Woven throw']},
+ {name:'Wood & Hearth',keys:['wood','warm','cosy','cozy','fire','rustic'],palette:{wall:'#F3E3CE',accent:'#8A5A2B',soft:'#EAD9BE'},light:'2400K amber — hearth-warm glow',anchors:['Oak console','Leather armchair','Iron lantern lamp','Chunky knit throw']},
+ {name:'Bright Work Studio',keys:['bright','work','desk','office','focus','daylight'],palette:{wall:'#FBF8F1',accent:'#0e5a50',soft:'#E7EFEA'},light:'4000K neutral — bright task light',anchors:['Wide work desk','Supportive desk chair','Adjustable task lamp','Open shelf unit']},
+ {name:'Green Calm',keys:['plant','plants','green','garden','fresh','breathe'],palette:{wall:'#EDF2E6',accent:'#3E7C59',soft:'#DDEBD2'},light:'3000K soft daylight — sheer curtains',anchors:['Plant stand cluster','Rattan chair','Linen cushion set','Bamboo side table']},
+ {name:'Low Lounge',keys:['low','lounge','movie','relax','evening','sink'],palette:{wall:'#E9E4DA',accent:'#4c554b',soft:'#D8D2C4'},light:'2200K dim — low side light only',anchors:['Deep low sofa','Floor cushions','Low media bench','Paper shade lamp']},
+ {name:'Clean Minimal',keys:['minimal','clean','simple','white','bare','calm'],palette:{wall:'#FAF6EE',accent:'#22271f',soft:'#EDE8DC'},light:'3500K clean — even, shadow-soft',anchors:['Single bench','Slim floor lamp','Plain wool rug','One framed print']},
+ {name:'Family Landing',keys:['kids','family','play','busy','together'],palette:{wall:'#FBF1DE',accent:'#E9A13B',soft:'#FBEED3'},light:'3000K warm-bright — easy on eyes',anchors:['Sturdy storage bench','Washable rug','Round side table','Basket set']},
+ {name:'Sharper Classic',keys:[],palette:{wall:'#faf6ee',accent:'#0e5a50',soft:'#dcebe4'},light:'2700K warm — the house standard',anchors:['Tailored armchair','Brass floor lamp','Walnut side table','Linen throw']}
+];
+var SWAP_POOL=['Walnut side table','Arched floor lamp','Woven throw','Leather armchair','Open shelf unit','Rattan chair','Floor cushions','Slim floor lamp','Storage bench','Plant stand cluster'];
+var CHIPWORDS=['calm','low','lots of wood','good for reading','bright','cosy','plants','good for work','family'];
+var state={words:'',style:LIB.length-1,pal:0,light:0,pieces:[],matched:[]};
+function load(){try{return JSON.parse(localStorage.getItem(KEY)||'null');}catch(e){return null;}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify({words:state.words,style:LIB[state.style].name,palette:LIB[state.pal].palette,light:LIB[state.light].light,pieces:state.pieces,savedAt:new Date().toISOString()}));}catch(e){}}
+function matchStyle(words){
+  var text=(' '+String(words||'').toLowerCase()+' '),best=LIB.length-1,bestScore=0,matched=[];
+  LIB.forEach(function(s,i){var sc=0,hit=[];s.keys.forEach(function(k){if(text.indexOf(k)>-1){sc++;hit.push(k);}});if(sc>bestScore){bestScore=sc;best=i;matched=hit;}});
+  return {idx:best,matched:matched};
+}
+function render(){
+  var st=LIB[state.style],pal=LIB[state.pal].palette;
+  document.getElementById('ssrw-draftname').textContent=st.name+' — first draft'+(state.matched.length?(' (from: '+state.matched.join(', ')+')'):' (house standard — add a feeling word to steer it)');
+  document.getElementById('ssrw-draft').style.background=pal.soft;
+  document.getElementById('ssrw-swatches').innerHTML=['wall','accent','soft'].map(function(k){return '<div class="ssrw-sw" title="'+k+': '+pal[k]+'" style="background:'+pal[k]+'"></div>';}).join('')+'<span style="align-self:center">Wall '+pal.wall+' · Accent '+pal.accent+'</span>';
+  document.getElementById('ssrw-light').textContent='Light: '+LIB[state.light].light;
+  var ul=document.getElementById('ssrw-pieces');ul.innerHTML='';
+  state.pieces.forEach(function(p,i){
+    var li=document.createElement('li');
+    var span=document.createElement('span');span.textContent=p;span.setAttribute('data-ssrw-piece',String(i));
+    var b=document.createElement('button');b.type='button';b.className='ssrw-swap';b.textContent='Swap piece';b.setAttribute('data-ssrw-swap',String(i));
+    b.addEventListener('click',function(){var cur=SWAP_POOL.indexOf(state.pieces[i]);state.pieces[i]=SWAP_POOL[(cur+1)%SWAP_POOL.length];render();});
+    li.appendChild(span);li.appendChild(b);ul.appendChild(li);
+  });
+  document.getElementById('ssrw-out').hidden=false;
+}
+function build(words){
+  state.words=String(words==null?document.getElementById('ssrw-words').value:words||'');
+  var m=matchStyle(state.words);
+  state.style=m.idx;state.pal=m.idx;state.light=m.idx;state.matched=m.matched;
+  state.pieces=LIB[m.idx].anchors.slice();
+  render();return current();
+}
+function current(){return {words:state.words,style:LIB[state.style].name,palette:LIB[state.pal].palette,light:LIB[state.light].light,pieces:state.pieces.slice(),matched:state.matched.slice()};}
+var chips=document.getElementById('ssrw-chips');
+CHIPWORDS.forEach(function(w){var b=document.createElement('button');b.type='button';b.className='ssrw-chip';b.textContent=w;b.addEventListener('click',function(){var t=document.getElementById('ssrw-words');t.value=t.value?(t.value.replace(/[\s,]+$/,'')+', '+w):w;});chips.appendChild(b);});
+document.getElementById('ssrw-build').addEventListener('click',function(){build();document.getElementById('ssrw-status').textContent='First draft built. Swap any piece, or save it as-is.';});
+document.getElementById('ssrw-tweak-pal').addEventListener('click',function(){state.pal=(state.pal+1)%LIB.length;render();});
+document.getElementById('ssrw-tweak-light').addEventListener('click',function(){state.light=(state.light+1)%LIB.length;render();});
+document.getElementById('ssrw-save').addEventListener('click',function(){save();document.getElementById('ssrw-status').textContent='Draft saved on this device — palette, light, and pieces kept.';});
+var prior=load();
+if(prior&&prior.words){document.getElementById('ssrw-words').value=prior.words;}
+window.__ssrw={build:build,current:current,library:LIB,load:load};
+})();
+</script>
+<!-- /SSRW -->
+
+<!-- D23D-SHARPER17: Sketch Flat, Lift It Into the Room (#17) — SG TREE ONLY -->
+<style>
+.d23s17{max-width:520px;margin:24px auto;padding:18px;border-radius:18px;background:#f7f4ee;color:#26221b;font-family:inherit;box-sizing:border-box;border:1px solid #ddd2bd}
+.d23s17 *{box-sizing:border-box}.d23s17 h2{font-size:22px;margin:0 0 6px}.d23s17 p{font-size:15px;line-height:1.5}
+.d23s17 button{min-height:48px;padding:12px 14px;border-radius:12px;border:0;background:#31572c;color:#fff;font-weight:700;font-size:15px;cursor:pointer}
+.d23s17 button.ghost{background:#fff;color:#26221b;border:2px solid #b9a888}
+.d23s17-row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.d23s17-row button{flex:1}
+.d23s17-scene{perspective:700px;margin:14px 0}
+.d23s17-room{position:relative;height:260px;background:linear-gradient(#e8dfc9 1px,transparent 1px),linear-gradient(90deg,#e8dfc9 1px,transparent 1px);background-size:26px 26px;background-color:#fbf8f0;border:2px solid #8a7a5c;border-radius:6px;transition:transform .7s ease;transform-origin:50% 90%}
+.d23s17-room.lifted{transform:rotateX(48deg) rotateZ(-8deg);box-shadow:0 30px 30px rgba(60,50,20,.25)}
+.d23s17-piece{position:absolute;padding:8px 10px;border-radius:8px;background:#31572c;color:#fff;font-size:14px;font-weight:700;box-shadow:0 4px 0 rgba(0,0,0,.2)}
+.d23s17-status{font-size:14px;color:#5c5138;min-height:20px}
+</style>
+<section class="d23s17" id="d23s17" aria-label="Sketch flat, lift it into the room">
+<h2>📐 Sketch Flat, Lift It Into the Room</h2>
+<p>Weekend project moment: start with a flat, top-down room sketch. Add pieces, then lift the sketch into a slight 3D tilt — the moment a plan gains depth is the moment it feels real.</p>
+<div class="d23s17-row" id="d23s17-add">
+<button type="button" data-piece="Sofa">+ Sofa</button>
+<button type="button" data-piece="Table">+ Table</button>
+<button type="button" data-piece="Plant">+ Plant</button>
+<button type="button" data-piece="Lamp">+ Lamp</button>
+</div>
+<div class="d23s17-scene"><div class="d23s17-room" id="d23s17-room"></div></div>
+<div class="d23s17-row">
+<button type="button" id="d23s17-lift">Lift it into the room ⤴</button>
+<button type="button" id="d23s17-clear" class="ghost">Clear sketch</button>
+</div>
+<p class="d23s17-status" id="d23s17-status" role="status"></p>
+</section>
+<script>
+(function(){
+var KEY='d23d_sharper_sketch_v1';
+var SPOTS={Sofa:{left:'8%',top:'58%'},Table:{left:'42%',top:'38%'},Plant:{left:'80%',top:'10%'},Lamp:{left:'82%',top:'62%'}};
+function load(){try{var d=JSON.parse(localStorage.getItem(KEY));if(d&&typeof d==='object')return{pieces:Array.isArray(d.pieces)?d.pieces:[],lifted:!!d.lifted};}catch(e){}return{pieces:[],lifted:false};}
+function store(d){try{localStorage.setItem(KEY,JSON.stringify(d));}catch(e){}}
+function render(){
+ var d=load(),room=document.getElementById('d23s17-room');
+ room.innerHTML='';room.className='d23s17-room'+(d.lifted?' lifted':'');
+ d.pieces.forEach(function(p){var el=document.createElement('div');el.className='d23s17-piece';el.textContent=p;el.style.left=(SPOTS[p]||{}).left||'10%';el.style.top=(SPOTS[p]||{}).top||'10%';room.appendChild(el);});
+ document.getElementById('d23s17-lift').textContent=d.lifted?'Lay it flat again ⤵':'Lift it into the room ⤴';
+ document.getElementById('d23s17-status').textContent=d.pieces.length?('Sketch has '+d.pieces.length+' piece(s)'+(d.lifted?', lifted into the room.':'. Tap Lift to see it in the room.')+' Saved on this device.'):'Flat sketch, no pieces yet. Add a piece to start.';
+ return d;
+}
+document.getElementById('d23s17-add').addEventListener('click',function(ev){
+ var b=ev.target.closest?ev.target.closest('button[data-piece]'):null;if(!b)return;
+ var p=b.getAttribute('data-piece'),d=load();
+ if(d.pieces.indexOf(p)===-1)d.pieces.push(p);
+ if(d.pieces.length>=2)d.lifted=true;
+ store(d);render();
+});
+document.getElementById('d23s17-lift').addEventListener('click',function(){var d=load();d.lifted=!d.lifted;store(d);render();});
+document.getElementById('d23s17-clear').addEventListener('click',function(){store({pieces:[],lifted:false});render();});
+var cur=render();
+window.__d23d_sharperstandard={key:KEY,load:load,render:render,spots:SPOTS};
+window.__d23d_sharper=window.__d23d_sharperstandard;
+})();
+</script>
+<!-- /D23D-SHARPER17 -->
+
+</body>
+</html>
